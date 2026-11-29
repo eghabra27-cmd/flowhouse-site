@@ -2665,3 +2665,70 @@ body.ex-modal-open { overflow: hidden; }
   .bf__deals { grid-template-columns: 1fr; }
   .bf-deal__btn { width: 100%; text-align: center; }
 }
+
+/* ---------- Gift cards (content/global/giftcards.yml) ---------- */
+/* slim top bar on every page */
+:root { --giftbar-h: 0px; }
+body:has(.gift-bar) { --giftbar-h: 38px; }
+.gift-bar { position: relative; z-index: 61; height: var(--giftbar-h); background: var(--c-walnut-deep); color: #efe5d7; display: flex; align-items: center; justify-content: center; padding: 0 1rem; }
+.gift-bar__link { display: inline-flex; align-items: center; gap: .9em; color: inherit; text-decoration: none; font-family: var(--ff-display); font-size: .74rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; white-space: nowrap; }
+.gift-bar__text { color: rgba(239,229,215,.82); }
+.gift-bar__cta { display: inline-flex; align-items: center; gap: .5em; color: var(--c-pink); border-bottom: 1px solid currentColor; padding-bottom: 1px; transition: color var(--t-fast); }
+.gift-bar__link:hover .gift-bar__cta, .gift-bar__link:focus-visible .gift-bar__cta { color: #f9f5f0; }
+@media (max-width: 420px) { .gift-bar__link { font-size: .68rem; letter-spacing: .12em; gap: .7em; } }
+/* overlay headers (homepage video, photo heroes) sit under the bar */
+.home-overlay .site-header, .page-overlay .site-header { top: var(--giftbar-h); }
+
+/* homepage band + gift-cards page hero */
+.gc { background: var(--c-pink); color: var(--c-ink); padding: clamp(5rem, 10vw, 8.5rem) 0 clamp(4.5rem, 9vw, 7.5rem); overflow: hidden; }
+.gc__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 6vw, 6rem); align-items: center; }
+.gc__eyebrow { font-family: var(--ff-display); font-size: var(--fs-tiny); font-weight: 600; text-transform: uppercase; letter-spacing: .24em; color: var(--c-oxblood); }
+.gc__title { font-family: var(--ff-display); font-weight: 500; text-transform: lowercase; font-size: clamp(2.6rem, 1.2rem + 4.6vw, 5.6rem); line-height: .94; letter-spacing: -0.045em; color: var(--c-ink); margin: var(--s-5, 1.25rem) 0 var(--s-6); max-width: 12ch; }
+.gc__body { font-family: var(--ff-serif); font-style: italic; font-size: clamp(1.35rem, 1.05rem + 1vw, 1.95rem); line-height: 1.25; color: var(--c-ink); margin: 0 0 var(--s-5, 1.25rem); max-width: 28ch; }
+.gc__details { font-size: var(--fs-body); line-height: 1.6; color: var(--c-ink-soft); margin: 0 0 var(--s-8); max-width: 44ch; }
+.gc__btn { display: inline-flex; align-items: center; gap: .6em; background: var(--c-oxblood); color: #fffdfb; text-decoration: none; font-family: var(--ff-display); font-weight: 600; text-transform: uppercase; letter-spacing: .16em; font-size: .78rem; padding: 1.15rem 1.6rem; transition: background var(--t-fast); }
+.gc__btn:hover, .gc__btn:focus-visible { background: var(--c-oxblood-hover); color: #fffdfb; }
+
+/* the card itself — pure CSS, no clip art */
+.gc-art { position: relative; width: min(100%, 520px); margin-inline: auto; aspect-ratio: 1.586 / 1; }
+.gc-art__card { position: absolute; inset: 0; background: var(--c-walnut-deep); border-radius: 18px; padding: clamp(1.25rem, 3.4vw, 2.2rem); display: grid; grid-template-rows: auto 1fr auto; grid-template-columns: 1fr auto; box-shadow: 0 30px 70px rgba(53,50,49,.28); transform: rotate(-4deg); transition: transform 900ms var(--ease); }
+.gc-art__card--back { background: var(--c-oxblood); transform: rotate(5deg) translate(4%, 3%); box-shadow: 0 20px 50px rgba(53,50,49,.18); }
+.gc:hover .gc-art__card:not(.gc-art__card--back) { transform: rotate(-2deg) translateY(-6px); }
+.gc-art__mark { grid-column: 1; grid-row: 1; height: clamp(22px, 3.4vw, 34px); aspect-ratio: 6.4 / 1; background: url('../brand/wordmark-tight.png') left center / contain no-repeat; filter: invert(1); opacity: .95; }
+.gc-art__label { grid-column: 2; grid-row: 1; font-family: var(--ff-display); font-weight: 600; text-transform: uppercase; letter-spacing: .22em; font-size: clamp(.58rem, .5rem + .3vw, .72rem); color: var(--c-pink); align-self: center; }
+.gc-art__line { grid-column: 1 / -1; grid-row: 3; font-family: var(--ff-serif); font-style: italic; font-size: clamp(1.4rem, 1rem + 1.6vw, 2.3rem); line-height: 1; color: #f9f5f0; }
+.gc-art__loc { grid-column: 1 / -1; grid-row: 2; align-self: end; margin-bottom: .55rem; font-family: var(--ff-display); font-size: .66rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: rgba(239,229,215,.55); }
+
+/* amounts */
+.gc__pick { font-family: var(--ff-display); font-size: var(--fs-tiny); font-weight: 600; text-transform: uppercase; letter-spacing: .24em; color: var(--c-ink); margin: 0 0 var(--s-4); }
+.gc-amounts { list-style: none; padding: 0; margin: clamp(3.5rem, 6vw, 5rem) 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid rgba(53,50,49,.35); }
+.gc--page .gc-amounts { margin-top: 0; }
+.gc-amounts li + li { border-left: 1px solid rgba(53,50,49,.35); }
+.gc-amount { display: flex; flex-direction: column; gap: .35rem; height: 100%; padding: clamp(1.5rem, 2.6vw, 2.25rem) clamp(1rem, 2vw, 1.75rem); color: var(--c-ink); text-decoration: none; transition: background var(--t); }
+.gc-amount:hover, .gc-amount:focus-visible { background: rgba(249,245,240,.45); }
+.gc-amount__price { font-family: var(--ff-serif); font-size: clamp(3rem, 2.2rem + 2.4vw, 4.6rem); line-height: 1; letter-spacing: -0.02em; }
+.gc-amount__note { font-size: var(--fs-sm); color: var(--c-ink-soft); flex: 1; margin-bottom: var(--s-4); }
+.gc-amount__cta { font-family: var(--ff-display); font-weight: 600; text-transform: uppercase; letter-spacing: .16em; font-size: .74rem; color: var(--c-oxblood); }
+@media (max-width: 900px) {
+  .gc__grid { grid-template-columns: 1fr; }
+  .gc__media { order: -1; padding: 0 6% 1rem; }
+  .gc-amounts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gc-amounts li:nth-child(3) { border-left: 0; }
+  .gc-amounts li:nth-child(n+3) { border-top: 1px solid rgba(53,50,49,.35); }
+}
+@media (max-width: 640px) { .gc__btn { width: 100%; justify-content: center; } }
+
+/* gift-cards page — how it works */
+.gc--page { padding-top: clamp(3.5rem, 8vw, 6.5rem); }
+.gc-how { background: var(--c-bg); padding: clamp(4.5rem, 9vw, 7.5rem) 0; }
+.gc-how__title { font-family: var(--ff-display); font-weight: 500; text-transform: lowercase; font-size: clamp(2.2rem, 1.2rem + 3.4vw, 4.2rem); line-height: .95; letter-spacing: -0.04em; margin: 0 0 clamp(2rem, 4vw, 3.5rem); }
+.gc-how__steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 2.5rem); }
+.gc-how__steps li { border-top: 1px solid var(--c-ink); padding-top: var(--s-5, 1.25rem); }
+.gc-how__no { font-family: var(--ff-serif); font-style: italic; font-size: 1.15rem; color: var(--c-oxblood); }
+.gc-how__steps h3 { font-family: var(--ff-display); font-weight: 600; font-size: 1.15rem; letter-spacing: -0.01em; line-height: 1.2; margin: var(--s-3) 0 var(--s-2); }
+.gc-how__steps p { color: var(--c-ink-soft); line-height: 1.6; margin: 0; }
+.gc-how__note { margin: clamp(2.5rem, 5vw, 4rem) 0 0; color: var(--c-ink-soft); }
+.gc-how__note a { color: var(--c-ink); text-decoration: underline; }
+@media (max-width: 900px) { .gc-how__steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .gc-how__steps { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .gc-art__card { transition: none; } }

@@ -1,0 +1,8 @@
+<ul class="gc-amounts" role="list">
+  {{#each global.giftcards.amounts}}<li><a class="gc-amount" href="{{ this.href }}">
+    <span class="gc-amount__price">{{ this.price }}</span>
+    <span class="gc-amount__note">{{ this.note }}</span>
+    <span class="gc-amount__cta">Give {{ this.price }} <span aria-hidden="true">→</span></span>
+  </a></li>
+  {{/each}}
+</ul>

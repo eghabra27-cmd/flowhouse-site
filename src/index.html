@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=6">
+<link rel="stylesheet" href="css/site.css?v=7">
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="brand/favicon-180.png">
@@ -52,6 +52,7 @@
 </head>
 <body class="home-overlay">
   <a href="#main" class="skip-link">Skip to content</a>
+{{> gift-bar }}
 <header class="site-header">
   <div class="container site-header__row">
     <a href="index.html" class="wordmark" aria-label="flowhouse home">flowhouse</a>
@@ -59,6 +60,7 @@
       <a href="new-here.html" data-nav="new-here">new here</a>
       <a href="schedule.html" data-nav="schedule">schedule</a>
       <a href="memberships.html" data-nav="memberships">memberships</a>
+      <a href="gift-cards.html" data-nav="gift-cards">gift cards</a>
       <a href="class-menu.html" data-nav="class-menu">class menu</a>
       <a href="reformer-yin.html" data-nav="reformer-yin">reformer yin</a>
       <a href="flowformer.html" data-nav="flowformer">flowformer</a>
@@ -89,6 +91,7 @@
     <a href="new-here.html">new here</a>
     <a href="schedule.html">schedule</a>
     <a href="memberships.html">memberships</a>
+    <a href="gift-cards.html">gift cards</a>
     <a href="class-menu.html">class menu</a>
     <a href="reformer-yin.html">reformer yin</a>
     <a href="flowformer.html">flowformer</a>
@@ -141,6 +144,21 @@
           {{/each}}
         </div>
       </div>
+    </section>{{/if}}
+
+    <!-- GIFT CARDS — homepage band. Copy + amounts + on/off switch: content/global/giftcards.yml -->
+    {{#if global.giftcards.home_enabled}}<section class="gc" id="gift-cards" aria-labelledby="gc-title">
+      <div class="container gc__grid">
+        <div class="gc__copy">
+          <span class="gc__eyebrow" data-reveal>{{ global.giftcards.eyebrow }}</span>
+          <h2 id="gc-title" class="gc__title" data-reveal>{{ global.giftcards.headline }}</h2>
+          <p class="gc__body" data-reveal>{{ global.giftcards.body }}</p>
+          <p class="gc__details" data-reveal>{{ global.giftcards.details }}</p>
+          <a href="gift-cards.html" class="gc__btn" data-reveal>{{ global.giftcards.button_label }} <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="gc__media" data-reveal>{{> gift-card-art }}</div>
+      </div>
+      <div class="container" data-reveal>{{> gift-amounts }}</div>
     </section>{{/if}}
 
     <!-- 03 · SANCTUARY INTRO — who we are, the equipment, the experience -->
@@ -367,6 +385,7 @@
         <h5>Visit</h5>
         <a href="schedule.html">Schedule &amp; booking</a>
         <a href="memberships.html">Memberships</a>
+        <a href="gift-cards.html">Gift cards</a>
         <a href="team.html">Team</a>
         <a href="franchising.html">Franchising</a>
         <a href="schedule.html#book">Book a class</a>

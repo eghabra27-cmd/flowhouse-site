@@ -1,0 +1,25 @@
+# Gift cards — used by the slim top bar (every page), the homepage gift section and gift-cards.html.
+# Turn the top bar off with `bar_enabled: false`. Turn the homepage section off with `home_enabled: false`.
+# Each `href` opens that exact email gift card on the memberships page (Mariana Tek).
+bar_enabled: true
+bar_text: Give the gift of movement.
+bar_link_label: Shop gift cards
+home_enabled: true
+eyebrow: flowhouse gift cards
+headline: give a little flowhouse.
+body: For their first class, their favorite routine, or a little time for themselves.
+details: Sent by email, with your own note. Schedule it for the right day, or send it right away. Good for classes, memberships and in-studio merch.
+button_label: Give the gift of movement
+amounts:
+  - price: "$30"
+    note: One class, on us
+    href: "memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Demailgiftcard-14895"
+  - price: "$60"
+    note: Two classes, or a little merch
+    href: "memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Demailgiftcard-14897"
+  - price: "$100"
+    note: A month of four classes
+    href: "memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Demailgiftcard-14899"
+  - price: "$150"
+    note: Toward a month of unlimited
+    href: "memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Demailgiftcard-14901"

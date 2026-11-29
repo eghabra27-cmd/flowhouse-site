@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#f9f5f0" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=7">
+<link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="brand/favicon-180.png">
+  <title>Gift Cards — Give the Gift of Movement · flowhouse Rehoboth Beach</title>
+  <meta name="description" content="flowhouse email gift cards in $30, $60, $100 and $150. Send one today or schedule it for the right day. Good for classes, memberships and in-studio merch in Rehoboth Beach.">
+  <meta property="og:title" content="flowhouse Gift Cards · Give the gift of movement">
+  <meta property="og:description" content="Email gift cards for classes, memberships and merch at flowhouse in Rehoboth Beach.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://flowhouserb.com/gift-cards.html">
+  <meta property="og:image" content="https://flowhouserb.com/images/v4/og-flowhouse.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://flowhouserb.com/images/v4/og-flowhouse.jpg">
+  <link rel="canonical" href="https://flowhouserb.com/gift-cards.html">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+{{> site-header }}
+{{> mobile-drawer }}
+
+  <main id="main">
+
+    <!-- GIFT CARDS page — copy + amounts: content/global/giftcards.yml -->
+    <section class="gc gc--page" aria-labelledby="gcp-title">
+      <div class="container gc__grid">
+        <div class="gc__copy">
+          <span class="gc__eyebrow" data-reveal>{{ global.giftcards.eyebrow }}</span>
+          <h1 id="gcp-title" class="gc__title" data-reveal>{{ global.giftcards.headline }}</h1>
+          <p class="gc__body" data-reveal>{{ global.giftcards.body }}</p>
+          <p class="gc__details" data-reveal>{{ global.giftcards.details }}</p>
+        </div>
+        <div class="gc__media" data-reveal>{{> gift-card-art }}</div>
+      </div>
+      <div class="container" data-reveal>
+        <p class="gc__pick">Choose an amount</p>
+        {{> gift-amounts }}
+      </div>
+    </section>
+
+    <section class="gc-how" aria-labelledby="gch-title">
+      <div class="container">
+        <h2 id="gch-title" class="gc-how__title" data-reveal>how it works.</h2>
+        <ol class="gc-how__steps" role="list">
+          <li data-reveal><span class="gc-how__no">01</span><h3>Pick an amount</h3><p>Choose $30, $60, $100 or $150 above.</p></li>
+          <li data-reveal><span class="gc-how__no">02</span><h3>Log in or create an account</h3><p>It takes a minute. Your purchase is saved to your flowhouse account.</p></li>
+          <li data-reveal><span class="gc-how__no">03</span><h3>Add their name, email and a note</h3><p>Send it now, or choose a date and time so it lands on the day.</p></li>
+          <li data-reveal><span class="gc-how__no">04</span><h3>They redeem it</h3><p>They enter the code in their account or at checkout, then book whatever they love.</p></li>
+        </ol>
+        <p class="gc-how__note" data-reveal>Prefer to buy in person? Ask at the front desk before or after class. Questions? Email <a href="mailto:{{ global.settings.email }}">{{ global.settings.email }}</a>.</p>
+      </div>
+    </section>
+
+  </main>
+
+{{> site-footer }}
+{{> book-bar }}
+<script src="js/site.js?v=5"></script>
+</body>
+</html>
