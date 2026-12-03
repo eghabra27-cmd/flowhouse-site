@@ -4,7 +4,7 @@
 bar_enabled: true
 bar_text: Give the gift of movement.
 bar_link_label: Shop gift cards
-home_enabled: true
+home_enabled: false
 eyebrow: flowhouse gift cards
 headline: give a little flowhouse.
 body: For their first class, their favorite routine, or a little time for themselves.

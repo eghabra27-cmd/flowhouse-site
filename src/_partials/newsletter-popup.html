@@ -1,0 +1,53 @@
+{{#if global.popup.enabled}}<!-- EMAIL SIGN-UP POPUP — copy + on/off: content/global/popup.yml -->
+<div class="nl-pop" data-nl-pop data-delay="{{ global.popup.delay_seconds }}" data-repeat="{{ global.popup.repeat_days }}" hidden>
+  <div class="nl-pop__scrim" data-nl-close></div>
+  <div class="nl-pop__dialog" role="dialog" aria-modal="true" aria-labelledby="nl-pop-title">
+    <button class="nl-pop__close" type="button" data-nl-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+    </button>
+    <img class="nl-pop__img" src="{{ global.popup.image }}" alt="{{ global.popup.image_alt }}" loading="lazy">
+    <div class="nl-pop__body" data-nl-form-wrap>
+      <span class="nl-pop__eyebrow">{{ global.popup.eyebrow }}</span>
+      <h2 id="nl-pop-title" class="nl-pop__title">{{ global.popup.title }}</h2>
+      <p class="nl-pop__text">{{ global.popup.body }}</p>
+      <form class="nl-pop__form" action="https://formspree.io/f/xnjyngdw" method="POST" data-nl-form novalidate>
+        <input type="hidden" name="form" value="Newsletter popup">
+        <input type="hidden" name="_subject" value="New flowhouse newsletter sign-up">
+        <label class="nl-pop__sr" for="nl-pop-email">Email</label>
+        <input id="nl-pop-email" class="nl-pop__input" type="email" name="email" placeholder="Email" autocomplete="email" required>
+        <button class="nl-pop__btn" type="submit">{{ global.popup.button_label }}</button>
+        <p class="nl-pop__err" data-nl-err hidden>Please enter a valid email.</p>
+      </form>
+      <p class="nl-pop__fine">{{ global.popup.fine_print_html | raw }}</p>
+    </div>
+    <div class="nl-pop__body nl-pop__done" data-nl-done hidden>
+      <h2 class="nl-pop__title">{{ global.popup.success_title }}</h2>
+      <p class="nl-pop__text">{{ global.popup.success_body }}</p>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var pop=document.querySelector('[data-nl-pop]'); if(!pop) return;
+  var KEY='fh_nl_pop', repeat=+pop.dataset.repeat||14, delay=(+pop.dataset.delay||6)*1000;
+  try{ var v=JSON.parse(localStorage.getItem(KEY)||'null'); if(v&&(v.done||Date.now()-v.t<repeat*864e5)) return; }catch(e){}
+  if(/[?&]nopopup/.test(location.search)) return;
+  var lastFocus;
+  function remember(done){ try{localStorage.setItem(KEY,JSON.stringify({t:Date.now(),done:!!done}))}catch(e){} }
+  function open(){ if(document.querySelector('.mobile-drawer.is-open,[data-drawer].is-open')) return setTimeout(open,4000); lastFocus=document.activeElement; pop.hidden=false; requestAnimationFrame(function(){pop.classList.add('is-open')}); document.documentElement.classList.add('nl-lock'); remember(false); setTimeout(function(){ var i=pop.querySelector('.nl-pop__input'); i&&i.focus({preventScroll:true}); },350); }
+  function close(){ pop.classList.remove('is-open'); document.documentElement.classList.remove('nl-lock'); setTimeout(function(){pop.hidden=true},300); lastFocus&&lastFocus.focus&&lastFocus.focus(); }
+  pop.querySelectorAll('[data-nl-close]').forEach(function(b){b.addEventListener('click',close)});
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!pop.hidden) close(); });
+  var form=pop.querySelector('[data-nl-form]'), err=pop.querySelector('[data-nl-err]');
+  form.addEventListener('submit',function(e){
+    e.preventDefault(); var email=form.email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ err.textContent='Please enter a valid email.'; err.hidden=false; return; }
+    err.hidden=true; var btn=form.querySelector('button'), lbl=btn.textContent; btn.disabled=true; btn.textContent='Sending…';
+    fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}}).then(function(r){
+      if(!r.ok) throw 0; remember(true);
+      pop.querySelector('[data-nl-form-wrap]').hidden=true; pop.querySelector('[data-nl-done]').hidden=false; setTimeout(close,3500);
+    }).catch(function(){ btn.disabled=false; btn.textContent=lbl; err.textContent='Something went wrong. Please try again, or email info@flowhouserb.com.'; err.hidden=false; });
+  });
+  setTimeout(open, delay);
+})();
+</script>{{/if}}
