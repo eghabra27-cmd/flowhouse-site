@@ -1,0 +1,102 @@
+# The workout page (class-menu.html): the FlowFormer, the exercises, class formats and terms.
+# Class descriptions live in content/classmenu/classes.yml. FlowFormer copy lives in content/flowformer/main.yml.
+
+hero:
+  title: The workout.
+  body: Get to know the FlowFormer, the movements and the classes behind every flowhouse session.
+  image: /images/v4/workout-hero.jpg
+  image_alt: A client balancing in a teaser on the FlowFormer, holding the straps, against the walnut slat wall.
+
+library:
+  title: Discover the exercises.
+  groups:
+    - id: core
+      label: Core
+      exercises:
+        - name: Kneeling crunch
+          image: /images/v4/workout/kneeling-crunch.jpg
+          body: Kneel on the carriage with your hands on the front platform. Round your spine and draw your knees in toward your hands, then let the carriage travel back with control.
+        - name: High bar pike
+          image: /images/v4/workout/high-bar-pike.jpg
+          body: Hands on the high bar, feet on the carriage in a long plank. Lift your hips toward the ceiling to pull the carriage in, then lower back to plank without letting the hips sag.
+        - name: Jack rabbit
+          image: /images/v4/workout/jack-rabbit.jpg
+          body: Start in a plank with your hands on the front platform. Drive both knees toward your chest as the carriage glides in, keeping your shoulders still, then extend back out slowly.
+        - name: Seated ab crunch
+          image: /images/v4/workout/seated-ab-crunch.jpg
+          body: Sit tall on the carriage and reach your arms forward. Curl back into a C-curve, ribs drawing down toward your hips, then rebuild your spine to tall one vertebra at a time.
+    - id: lower
+      label: Lower body
+      exercises:
+        - name: Power lunge
+          image: /images/v4/workout/power-lunge.jpg
+          body: Front foot on the platform, back knee on the carriage. Press the carriage back through your back leg, then drive through your front heel to pull it home with control.
+        - name: Floor lunge
+          image: /images/v4/workout/floor-lunge.jpg
+          body: One foot on the floor beside the FlowFormer, the other on the carriage. Bend your front knee as the carriage glides out, keep the knee over your ankle, and press up to return.
+        - name: Lateral lunge
+          image: /images/v4/workout/lateral-lunge.jpg
+          body: Stand with one foot on the platform and one on the carriage. Push the carriage out to the side as your standing knee bends, chest lifted, then squeeze your inner thighs to close.
+        - name: Hamstring curl
+          image: /images/v4/workout/hamstring-curl.jpg
+          body: Lie on your back with your heels on the platform and lift your hips. Curl your heels toward you to draw the carriage in, then lengthen your legs slowly without dropping your hips.
+    - id: obliques
+      label: Obliques
+      exercises:
+        - name: Side plank
+          image: /images/v4/workout/side-plank.jpg
+          body: One hand on the front platform, feet stacked on the carriage. Lift your hips into one long line from head to heel and hold, without rolling forward or back.
+        - name: Oblique twist
+          image: /images/v4/workout/oblique-twist.jpg
+          body: Kneel sideways on the carriage holding the strap at your chest. Rotate your ribs away from the FlowFormer while your hips stay still, then return slowly against the spring.
+        - name: Seated chop
+          image: /images/v4/workout/seated-chop.jpg
+          body: Sit on the carriage holding one strap low beside your hip. Pull it up and across your body on a diagonal, letting your obliques lead the rotation, then lower with control.
+        - name: Oblique mermaid
+          image: /images/v4/workout/oblique-mermaid.jpg
+          body: Seated at the front of the FlowFormer with your hands behind your head. Bend to the side, then use your obliques to lift back up to tall instead of relaxing into a stretch.
+    - id: upper
+      label: Upper body
+      exercises:
+        - name: Bicep curl
+          image: /images/v4/workout/bicep-curl.jpg
+          body: Kneel tall holding the straps, elbows pinned to your ribs. Curl your hands toward your shoulders, pause, then lower for two to three counts against the springs.
+        - name: Shoulder press
+          image: /images/v4/workout/shoulder-press.jpg
+          body: Kneel tall with the handles at shoulder height. Press both arms overhead without shrugging, then lower slowly, keeping your ribs stacked over your hips.
+        - name: Serve a tray
+          image: /images/v4/workout/serve-a-tray.jpg
+          body: Kneel facing the platform, elbows bent and palms up as if holding a tray. Press your arms forward and slightly up, shoulders down, then bend back in with control.
+        - name: Push-up
+          image: /images/v4/workout/push-up.jpg
+          body: Hands on the front platform, feet on the carriage in a long plank. Lower your chest toward the platform with elbows back at 45 degrees, then press up without letting the carriage roll.
+
+formats:
+  title: Class formats.
+  image: /images/v4/workout/formats.jpg
+  image_alt: Three clients in standing lunges on the FlowFormers in the flowhouse studio.
+
+flowformer:
+  title: The FlowFormer.
+  subtitle: Our custom reformer.
+  link_label: Start with Intro
+  link_href: new-here.html
+
+terms:
+  title: Terms to know.
+  image: /images/v4/workout/terms.jpg
+  image_alt: Four clients sitting and standing between the FlowFormers in the flowhouse studio.
+  items:
+    - name: Time under tension
+      body: Moving slowly so your muscles stay working through the whole movement, including the way back.
+    - name: Springs
+      body: The resistance on the FlowFormer. More springs aren't always harder; a lighter load often asks more of your core to stay controlled.
+    - name: Modification
+      body: An easier way to do the same exercise, with a shorter range, a different setup or more support.
+    - name: Progression
+      body: A harder way to do the same exercise, like a longer lever, a pause or a single leg.
+
+cta:
+  title: You'll feel stronger for it.
+  button_label: Book a class
+  button_href: schedule.html#book
