@@ -190,23 +190,7 @@
     </div>
   </section>{{/if}}
 
-  <!-- THE WORKOUT — big image cards -->
-  <section class="rd-sec rd-workout" id="the-workout" aria-labelledby="rd-workout-title">
-    <div class="rd-wrap">
-      <p class="rd-eyebrow" data-rv>{{ home.redesign.workout.eyebrow }}</p>
-      <h2 id="rd-workout-title" class="rd-h2" data-rv>{{ home.redesign.workout.headline }}</h2>
-      <div class="rd-workout__grid">
-        {{#each home.redesign.workout.items}}<a class="rd-wcard" href="{{ this.href }}" data-rv>
-          <img src="{{ this.image }}" alt="{{ this.image_alt }}" loading="lazy">
-          <span class="rd-wcard__shade" aria-hidden="true"></span>
-          <span class="rd-wcard__no">0{{ @index1 }}</span>
-          <span class="rd-wcard__txt"><span class="rd-wcard__name">{{ this.name }}</span><span class="rd-wcard__tag">{{ this.tag }}</span></span>
-          <span class="rd-wcard__go" aria-hidden="true">→</span>
-        </a>
-        {{/each}}
-      </div>
-    </div>
-  </section>
+  <!-- "Four ways to move" section removed Dec 2026; copy kept in content/home/redesign.yml (workout) -->
 
   <!-- THE FLOWHOUSE EXPERIENCE — story split -->
   <section class="rd-sec rd-split" id="experience" aria-labelledby="rd-story-title">
