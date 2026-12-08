@@ -2842,3 +2842,11 @@ html.nl-lock { overflow: hidden; }
 .nl-pop__fine a { color: inherit; }
 .nl-pop__done { padding: 2.25rem 2rem 2.5rem; }
 @media (max-width: 480px) { .nl-pop__body { padding: 1.5rem 1.25rem 1.6rem; } }
+
+/* Popup: portrait editorial photo beside the form */
+.nl-pop__img { object-position: 50% 18%; aspect-ratio: 4 / 3; }
+@media (min-width: 720px) {
+  .nl-pop__dialog { width: min(820px, 100%); display: grid; grid-template-columns: 1fr 1fr; }
+  .nl-pop__img { grid-column: 1; grid-row: 1 / span 2; width: 100%; height: 100%; aspect-ratio: auto; min-height: 520px; object-position: 50% 30%; }
+  .nl-pop__body { grid-column: 2; align-self: center; text-align: left; padding: 2.5rem 2.25rem; }
+}

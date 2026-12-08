@@ -12,25 +12,43 @@
   <a href="#main" class="skip-link">Skip to content</a>
 {{> rd-header }}
 <main id="main">
-  <section class="rd-page-hero rd-page-hero--ox" aria-labelledby="mu-title">
-    <img src="{{ music.main.image }}" alt="{{ music.main.image_alt }}" style="object-position:50% 35%">
-    <div class="rd-page-hero__shade" aria-hidden="true"></div>
+  <!-- THE MIXES — main flowhouse playlist (Spotify embed) -->
+  <section class="rd-sec rd-mixes" aria-labelledby="mu-title">
     <div class="rd-wrap">
-      <p class="rd-eyebrow rd-eyebrow--light"><span class="rd-bars is-live" aria-hidden="true"><i></i><i></i><i></i></span>{{ music.main.eyebrow }}</p>
-      <h1 id="mu-title" class="rd-h2">{{ music.main.headline }}</h1>
-      <p class="rd-lead">{{ music.main.lead }}</p>
+      <div class="rd-mixes__head">
+        <div>
+          <p class="rd-eyebrow" data-rv><span class="rd-bars is-live" aria-hidden="true"><i></i><i></i><i></i></span>{{ music.main.eyebrow }}</p>
+          <h1 id="mu-title" class="rd-h2" data-rv>{{ music.main.headline }}</h1>
+        </div>
+        <a href="{{ music.main.open_href }}" class="rd-btn rd-btn--ghost" target="_blank" rel="noopener" data-rv>{{ music.main.open_label }}</a>
+      </div>
+      <div class="rd-mixes__player" data-rv>
+        <iframe title="flowhouse playlist on Spotify" src="https://open.spotify.com/embed/playlist/{{ music.main.main_playlist_id }}?utm_source=generator&theme=0" width="100%" height="352" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      </div>
+      <p class="rd-mixes__cap" data-rv>{{ music.main.main_caption }}</p>
     </div>
   </section>
-  <div class="rd-marquee" aria-hidden="true">
-    <div class="rd-marquee__track">
-      <div class="rd-marquee__set">{{#each music.main.marquee}}<span>{{ this }}</span><b>•</b>{{/each}}</div>
-      <div class="rd-marquee__set">{{#each music.main.marquee}}<span>{{ this }}</span><b>•</b>{{/each}}</div>
+
+  <!-- MORE MIXES — one playlist per class -->
+  <section class="rd-sec rd-mixes-more" aria-labelledby="mu-more">
+    <div class="rd-wrap">
+      <p class="rd-eyebrow" data-rv>{{ music.main.more_eyebrow }}</p>
+      <h2 id="mu-more" class="rd-h3" data-rv>{{ music.main.more_headline }}</h2>
+      <div class="rd-mixes__grid">
+        {{#each music.main.more}}<div class="rd-mixes__item" data-rv>
+          <p class="rd-mixes__name">{{ this.name }}</p>
+          <iframe title="{{ this.name }} playlist on Spotify" src="https://open.spotify.com/embed/playlist/{{ this.id }}?utm_source=generator&theme=0" width="100%" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+        {{/each}}
+      </div>
     </div>
-  </div>
+  </section>
+
+  <!-- INSTRUCTOR PLAYLISTS — from content/home/house.yml -->
   <section class="rd-sec" aria-labelledby="mu-lists">
     <div class="rd-wrap">
-      <p class="rd-eyebrow" data-rv>{{ music.main.section_eyebrow }}</p>
-      <h2 id="mu-lists" class="rd-h2" data-rv>{{ music.main.section_headline }}</h2>
+      <p class="rd-eyebrow" data-rv>{{ music.main.team_eyebrow }}</p>
+      <h2 id="mu-lists" class="rd-h3" data-rv>{{ music.main.team_headline }}</h2>
       <div class="rd-lists">
         {{#each home.house.instructors}}{{#if this.playlist}}<a class="rd-pl" href="{{ this.playlist }}" target="_blank" rel="noopener" data-rv>
           <figure><img src="{{ this.image }}" alt="{{ this.name }}, flowhouse {{ this.role }}" loading="lazy"><span class="rd-pl__play" aria-hidden="true">▶</span></figure>
@@ -40,14 +58,21 @@
       </div>
     </div>
   </section>
-  <section class="rd-sec rd-split" aria-labelledby="mu-split">
-    <div class="rd-wrap rd-split__grid">
-      <figure class="rd-split__img" data-rv><img src="{{ music.main.split_image }}" alt="{{ music.main.split_image_alt }}" loading="lazy"></figure>
-      <div class="rd-split__copy">
-        <p class="rd-eyebrow" data-rv>{{ music.main.split_eyebrow }}</p>
-        <h2 id="mu-split" class="rd-h3" data-rv>{{ music.main.split_headline }}</h2>
-        <p data-rv>{{ music.main.split_body }}</p>
-        <a href="schedule.html#book" class="rd-btn rd-btn--light" data-rv>Book a class</a>
+
+  <!-- HEAR IT LIVE — oxblood split card -->
+  <section class="rd-sec" aria-labelledby="mu-live">
+    <div class="rd-wrap">
+      <div class="rd-live" data-rv>
+        <div class="rd-live__copy">
+          <p class="rd-eyebrow rd-eyebrow--light">{{ music.main.live_eyebrow }}</p>
+          <h2 id="mu-live" class="rd-h2">{{ music.main.live_headline }}</h2>
+          <p>{{ music.main.live_body }}</p>
+          <div class="rd-ctas">
+            <a href="{{ music.main.live_cta_primary_href }}" class="rd-btn rd-btn--light">{{ music.main.live_cta_primary_label }}</a>
+            <a href="{{ music.main.live_cta_secondary_href }}" class="rd-btn rd-btn--ghost">{{ music.main.live_cta_secondary_label }}</a>
+          </div>
+        </div>
+        <figure class="rd-live__img"><img src="{{ music.main.live_image }}" alt="{{ music.main.live_image_alt }}" loading="lazy"></figure>
       </div>
     </div>
   </section>

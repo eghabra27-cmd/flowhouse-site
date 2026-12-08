@@ -10,8 +10,8 @@ hero:
   line_2: the house.
   sub: Strength, with intention.
   body: 50 minutes. FlowFormer resistance. Barre burn. Coastal calm. All under one house.
-  image: /images/v5/hero-editorial.jpg
-  image_alt: An instructor leading a full studio class, arms open wide
+  image: /images/v5/hero-barre-wordmark.jpg
+  image_alt: A flowbarre class at flowhouse doing bridges on the mat with weighted balls overhead, the flowhouse wordmark across the photo
   cta_primary_label: Book a class
   cta_primary_href: "schedule.html#book"
   cta_secondary_label: First time? Start here
@@ -95,35 +95,34 @@ pricing:
   eyebrow: pricing
   headline: Choose your flow
   cards:
-    - label: New here
-      name: First flow
-      price: "$10"
-      unit: ""
-      body: Your first class. Come as you are.
-      button: Book your first class
-      href: "memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14820"
-    - label: Intro offer
-      name: Two weeks
-      price: "$69"
-      unit: unlimited
-      body: Two full weeks of unlimited classes. Find your rhythm.
-      button: Start your two weeks
-      href: "memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14695"
-      featured: true
     - label: For regulars
-      name: Memberships
-      price: Monthly
-      unit: ""
-      body: Monthly class plans and unlimited.
-      button: See what's included
-      href: memberships.html
+      name: Monthly Unlimited
+      price: "$189"
+      unit: month
+      body: Move with us as often as you'd like. Unlimited flowformer and flowbarre, every month.
+      button: Join unlimited
+      href: "memberships.html?_mt=%2Fbuy%2F48717"
+      featured: true
     - label: On your terms
-      name: Class packs
-      price: Packs
-      unit: ""
-      body: Drop-ins and class packs. No monthly commitment.
-      button: See class packs
-      href: memberships.html
+      name: Drop-in
+      price: "$30"
+      unit: class
+      body: One class, no commitment. Perfect for a spontaneous sweat.
+      button: Buy a drop-in
+      href: "memberships.html?_mt=%2Fbuy%2F48717"
+  note_html: 'New here? Your first class is $10, or try two weeks unlimited for $69. <a href="first-timers.html">First timers start here</a> · <a href="memberships.html">See all pricing</a>'
+
+founder:
+  eyebrow: meet the founder
+  headline_html: Meet <em>Sam.</em>
+  role: Founder & Lead Instructor
+  image: /images/v4/founder-sam-2026.jpg
+  image_alt: Sam, founder of flowhouse, in the studio, black and white
+  paras:
+    - With a background in pilates, yoga, holistic wellness, and mindful movement, Sam's vision was to create more than just a studio. She wanted to build a place people could return to, for ritual, connection, growth, and feeling good in their bodies.
+    - For Sam, movement has always been about more than fitness. It's about coming home to yourself.
+  cta_label: Read her story
+  cta_href: about.html
 
 story:
   eyebrow: the flowhouse experience
@@ -186,4 +185,4 @@ footer:
 # Floating Spotify player (top right, like TRAPHAUS).
 # Paste a studio playlist ID here (the part after open.spotify.com/playlist/) to show the real Spotify player.
 # While it's empty, the card links to instructor playlists instead.
-spotify_playlist_id: ""
+spotify_playlist_id: "0HWsCw9LBeZgxvHAl54iSQ"

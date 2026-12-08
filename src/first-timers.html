@@ -12,17 +12,46 @@
   <a href="#main" class="skip-link">Skip to content</a>
 {{> rd-header }}
 <main id="main">
-  <section class="rd-page-hero" aria-labelledby="ft-title">
-    <img src="/images/uploads/Tezza-0754.JPG" alt="A smiling member standing on the FlowFormer in the walnut-lined studio" style="object-position:50% 30%">
+  <!-- HERO — New to the house? -->
+  <section class="rd-page-hero rd-ft-hero" aria-labelledby="ft-title">
+    <img src="{{ newhere.main.ft_hero_image }}" alt="A smiling member standing on the FlowFormer in the walnut-lined studio" style="object-position:50% 30%">
     <div class="rd-page-hero__shade" aria-hidden="true"></div>
     <div class="rd-wrap">
-      <p class="rd-eyebrow rd-eyebrow--light">First timers</p>
-      <h1 id="ft-title" class="rd-h2">First time?<br>Start here.</h1>
-      <p class="rd-lead">{{ newhere.main.hero_lead }}</p>
-      <div class="rd-ctas"><a href="#offers" class="rd-btn rd-btn--light">See intro offers</a><a href="schedule.html#book" class="rd-btn rd-btn--ghost">Book a class</a></div>
+      <p class="rd-eyebrow rd-eyebrow--light">{{ newhere.main.ft_hero_eyebrow }}</p>
+      <h1 id="ft-title" class="rd-h2 rd-ft-hero__title">{{ newhere.main.ft_hero_title_html | raw }}</h1>
+      <p class="rd-lead">{{ newhere.main.ft_hero_lead }}</p>
+      <div class="rd-ctas"><a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14820" class="rd-btn rd-btn--light">Book your $10 class</a><a href="#offers" class="rd-btn rd-btn--ghost">See intro offers</a></div>
     </div>
   </section>
 
+  <!-- WELCOME — centered statement -->
+  <section class="rd-sec rd-ft-welcome" aria-labelledby="ft-welcome">
+    <div class="rd-wrap">
+      <h2 id="ft-welcome" class="rd-ft-statement" data-rv>{{ newhere.main.ft_welcome_title_html | raw }}</h2>
+      <p class="rd-lead" data-rv>{{ newhere.main.ft_welcome_body }}</p>
+    </div>
+  </section>
+
+  <!-- START WITH INTRO — the brand film beside the Intro class -->
+  <section class="rd-sec rd-ft-intro" aria-labelledby="ft-intro">
+    <div class="rd-wrap rd-ft-intro__grid">
+      <div class="rd-ft-intro__video" data-rv>
+        <video controls muted playsinline preload="metadata" poster="/images/video/hero-poster.jpg" aria-label="flowhouse brand film">
+          <source src="/videos/flowhouse-hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
+          <source src="/videos/flowhouse-hero.mp4" type="video/mp4">
+          <source src="/videos/flowhouse-hero.webm" type="video/webm">
+        </video>
+      </div>
+      <div class="rd-ft-intro__copy">
+        <p class="rd-eyebrow" data-rv>{{ newhere.main.ft_intro_eyebrow }}</p>
+        <h2 id="ft-intro" class="rd-h3" data-rv>{{ newhere.main.ft_intro_title }}</h2>
+        <p data-rv>{{ newhere.main.ft_intro_body }}</p>
+        <a href="{{ newhere.main.ft_intro_cta_href }}" class="rd-btn rd-btn--light" data-rv>{{ newhere.main.ft_intro_cta_label }}</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TWO WAYS IN -->
   <section class="rd-sec" id="offers" aria-labelledby="ft-offers">
     <div class="rd-wrap">
       <p class="rd-eyebrow" data-rv>{{ newhere.main.offers_eyebrow }}</p>
@@ -30,22 +59,23 @@
       <div class="rd-prices">
         <article class="rd-price" data-rv>
           <p class="rd-price__label">New here</p>
-          <h3 class="rd-price__name">First flow</h3>
+          <h3 class="rd-price__name">First class</h3>
           <p class="rd-price__fig">$10</p>
           <p class="rd-price__body">One class to feel it for yourself. Come as you are.</p>
           <a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14820" class="rd-btn rd-btn--ghost">Book your first class</a>
         </article>
-        {{#each home.redesign.pricing.cards}}{{#if this.unit}}<article class="rd-price is-featured" data-rv>
-          <p class="rd-price__label">{{ this.label }}</p>
-          <h3 class="rd-price__name">{{ this.name }}</h3>
-          <p class="rd-price__fig">{{ this.price }} <small>/ {{ this.unit }}</small></p>
-          <p class="rd-price__body">{{ this.body }}</p>
-          <a href="{{ this.href }}" class="rd-btn rd-btn--light">{{ this.button }}</a>
-        </article>{{/if}}{{/each}}
+        <article class="rd-price is-featured" data-rv>
+          <p class="rd-price__label">Intro offer</p>
+          <h3 class="rd-price__name">Two weeks</h3>
+          <p class="rd-price__fig">$69 <small>/ unlimited</small></p>
+          <p class="rd-price__body">Two full weeks of unlimited classes. Find your rhythm.</p>
+          <a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14695" class="rd-btn rd-btn--light">Start your two weeks</a>
+        </article>
       </div>
     </div>
   </section>
 
+  <!-- WHAT TO EXPECT -->
   <section class="rd-sec" aria-labelledby="ft-expect">
     <div class="rd-wrap">
       <p class="rd-eyebrow" data-rv>Your first class</p>
@@ -54,10 +84,10 @@
         {{#each newhere.main.expect_items}}<li data-rv><span>0{{ @index1 }}</span><p>{{ this }}</p></li>
         {{/each}}
       </ol>
-      <p class="rd-lead" style="margin-top:24px" data-rv>{{ newhere.main.expect_note }}</p>
     </div>
   </section>
 
+  <!-- WHAT TO KNOW -->
   <section class="rd-sec rd-split" aria-labelledby="ft-before">
     <div class="rd-wrap rd-split__grid">
       <figure class="rd-split__img" data-rv><img src="{{ newhere.main.welcome_image }}" alt="A flowbarre class working beneath the wooden barres" loading="lazy"></figure>
@@ -71,6 +101,7 @@
     </div>
   </section>
 
+  <!-- REVIEWS -->
   <section class="rd-sec" aria-labelledby="ft-reviews">
     <div class="rd-wrap">
       <p class="rd-eyebrow" data-rv>{{ newhere.main.reviews_eyebrow }}</p>
@@ -82,17 +113,18 @@
     </div>
   </section>
 
-  <section class="rd-sec" aria-labelledby="ft-faq">
-    <div class="rd-wrap rd-twocol">
-      <div>
-        <p class="rd-eyebrow" data-rv>{{ newhere.main.faq_eyebrow }}</p>
-        <h2 id="ft-faq" class="rd-h3" data-rv>Questions, answered</h2>
-        <p class="rd-lead" data-rv>{{ newhere.main.faq_aside }}</p>
-      </div>
+  <!-- FLOWHOUSE 101 — centered FAQ -->
+  <section class="rd-sec rd-ft-101" id="faq" aria-labelledby="ft-faq">
+    <div class="rd-wrap">
+      <h2 id="ft-faq" class="rd-ft-statement" data-rv>{{ newhere.main.ft_faq_title }}</h2>
+      <p class="rd-lead" data-rv>{{ newhere.main.ft_faq_sub }}</p>
       <div class="rd-faq">
+        {{#each newhere.main.ft_faqs_extra}}<details><summary>{{ this.question }}</summary><p>{{ this.answer }}</p></details>
+        {{/each}}
         {{#each newhere.main.faqs}}<details><summary>{{ this.question }}</summary><p>{{ this.answer }}</p></details>
         {{/each}}
       </div>
+      <p class="rd-ft-101__aside" data-rv>{{ newhere.main.faq_aside }}</p>
     </div>
   </section>
 

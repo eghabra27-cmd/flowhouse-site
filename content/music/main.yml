@@ -1,21 +1,30 @@
-# Music page (new). Playlists come from content/home/house.yml (instructors with a Spotify link).
-eyebrow: the music
-headline: Turn it up.
-lead: Every flowhouse class is built around a playlist. Your instructor picks the music, the tempo follows. Find the one that moves you.
-image: /images/uploads/private-events-hero.jpg
-image_alt: Members laughing and dancing together in the flowhouse studio
-marquee:
-  - flowformer
-  - press play
-  - flowbarre
-  - on the beat
-  - Fusion
-  - slow it down
-  - Reformer Yin
-section_eyebrow: the playlists
-section_headline: Press play
-split_eyebrow: the sound
-split_headline: The tempo is the teacher.
-split_body: Slow, controlled reps on the FlowFormer. A faster burn at the barre. Long, quiet holds in Reformer Yin. The music sets the pace for every format.
-split_image: /images/v4/class.png
-split_image_alt: Members working with the overhead straps on the FlowFormers
+# Music page. Playlists are flowhouse playlists on Spotify (from Sam's Spotify profile).
+# To change the main mix, swap main_playlist_id for another playlist ID (the part after /playlist/ in the Spotify link).
+eyebrow: press play
+headline: The mixes
+main_playlist_id: "0HWsCw9LBeZgxvHAl54iSQ"
+main_caption: The flowhouse playlist, streamed from Spotify.
+open_label: Open in Spotify
+open_href: "https://open.spotify.com/user/azt6cs2eihylfg05z1w55uhgf"
+more_eyebrow: by class
+more_headline: Pick your flow
+more:
+  - name: flowbarre
+    id: "7ce1Kgyh4iPA0nojnFPnPX"
+  - name: Fusion
+    id: "3MSLe8g61KmMp6qIwrpEMz"
+  - name: Reformer Yin
+    id: "1332Jh3by3NxEakLOrEHh7"
+  - name: Barre at the house
+    id: "7kxk9RtB5eF33SEtxg9T2M"
+team_eyebrow: the instructors
+team_headline: Their playlists
+live_eyebrow: hear it live
+live_headline: Find your spot
+live_body: Every class runs on the mix. Pick a class, pick your spot.
+live_image: /images/uploads/private-events-hero.jpg
+live_image_alt: Members laughing and dancing together in the flowhouse studio
+live_cta_primary_label: See this week
+live_cta_primary_href: "schedule.html#book"
+live_cta_secondary_label: First class FAQ
+live_cta_secondary_href: "first-timers.html#faq"

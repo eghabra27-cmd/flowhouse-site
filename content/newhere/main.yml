@@ -80,3 +80,25 @@ faqs:
     answer: "Our classes welcome every body, including post-partum. If you're pregnant, please check with your physician before starting a new exercise program, and always let your instructor know at the start of class so they can offer modifications throughout. Your safety is our priority."
   - question: Is flowformer suitable for beginners?
     answer: "Yes. flowformer is an all-levels class — our instructors offer modifications and progressions throughout, and there's standing work built in, so you can meet the class wherever you are. We simply recommend taking an Intro class first so you're comfortable with the FlowFormer setup and springs before you flow."
+
+# ---- First timers page (redesign), modeled on a "New to ___" page in the flowhouse vibe ----
+ft_hero_eyebrow: first timers
+ft_hero_title_html: New to <em>the house?</em>
+ft_hero_lead: Your first class is $10. Come as you are. We'll set you up on the FlowFormer, walk you through the springs and move with you the whole way.
+ft_hero_image: /images/uploads/Tezza-0754.JPG
+ft_welcome_title_html: Welcome to <em>flowhouse.</em>
+ft_welcome_body: Reformer strength, barre burn and coastal calm, all under one house. Everyone is welcome here, whether it's your first class or your five hundredth.
+ft_intro_eyebrow: start here
+ft_intro_title: Start with Intro.
+ft_intro_body: "Intro is a flowformer class paced and cued for first-time movers. You'll learn the FlowFormer, the springs and the foundations of a flowhouse class before anything else. From there, flowformer, flowbarre, Fusion and Reformer Yin are all open to you."
+ft_intro_cta_label: Find an Intro class
+ft_intro_cta_href: "schedule.html#book"
+ft_faq_title: flowhouse 101
+ft_faq_sub: Let's walk through the questions we hear most.
+ft_faqs_extra:
+  - question: What should I wear to class?
+    answer: Comfortable, fitted movement clothing you can move freely in. Grip socks are required for safety and hygiene, and they're available for purchase in the studio if you need a pair.
+  - question: What should I bring?
+    answer: Water and your grip socks. Phones stay silent and stored away so the room stays calm.
+  - question: What time should I arrive before my first class?
+    answer: About ten minutes early. That gives us time for a short orientation and FlowFormer setup. Your instructor will walk you through the carriage, platform, springs, straps and safety features.

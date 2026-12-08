@@ -7,8 +7,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=7">
-<link rel="stylesheet" href="css/rd.css?v=2">
+<link rel="stylesheet" href="css/site.css?v=8">
+<link rel="stylesheet" href="css/rd.css?v=7">
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="brand/favicon-180.png">
@@ -93,53 +93,32 @@
 </div>
 <aside class="rd-spot" data-rd-spot aria-label="flowhouse on Spotify">
   <button type="button" class="rd-spot__x" data-rd-spot-close aria-label="Close the music player">×</button>
+  <iframe class="rd-spot__embed" title="flowhouse playlist on Spotify" src="https://open.spotify.com/embed/playlist/0HWsCw9LBeZgxvHAl54iSQ?utm_source=generator&theme=0" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
   
-  <div class="rd-spot__card">
-    <div class="rd-spot__top">
-      <img src="/images/team/sam.jpg" alt="" class="rd-spot__art">
-      <div><p class="rd-spot__kicker"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1ed760"/><path d="M6.5 9.3c3.4-1 7.3-.7 10.6 1.1M7 12.4c2.8-.8 5.9-.5 8.4.9M7.5 15.3c2.2-.5 4.5-.3 6.5.8" stroke="#121212" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg> Spotify</p><p class="rd-spot__title">flowhouse playlists</p><p class="rd-spot__sub">By your instructors</p></div>
-    </div>
-    <ol class="rd-spot__list">
-      <li><a href="https://open.spotify.com/user/azt6cs2eihylfg05z1w55uhgf" target="_blank" rel="noopener"><span>01</span>Sam<em>Founder</em></a></li>
-      <li><a href="https://open.spotify.com/user/227wtn6o67pyj63lxobee7zhq" target="_blank" rel="noopener"><span>02</span>Lexi<em>flowformer</em></a></li>
-      <li><a href="https://open.spotify.com/user/31kqtepfoomovb2zxfv3lt6m3rwu" target="_blank" rel="noopener"><span>03</span>Kayla<em>flowbarre</em></a></li>
-    </ol>
-    <a href="music.html" class="rd-spot__all">All playlists <span aria-hidden="true">▶</span></a>
-  </div>
 </aside>
 
 
 <main id="main">
 
-  <!-- HERO — full-bleed editorial photo, TRAPHAUS-scale type -->
-  <section class="rd-hero" aria-labelledby="rd-hero-title">
-    <img class="rd-hero__img" src="/images/v5/hero-editorial.jpg" alt="An instructor leading a full studio class, arms open wide" fetchpriority="high">
-    <div class="rd-hero__shade" aria-hidden="true"></div>
-    <div class="rd-wrap rd-hero__copy">
-      <p class="rd-eyebrow rd-eyebrow--light"><span class="rd-bars" aria-hidden="true"><i></i><i></i><i></i></span>Reformer + barre · Rehoboth Beach</p>
-      <h1 id="rd-hero-title" class="rd-hero__title"><span>Welcome to</span> <span>the house.</span></h1>
-      <p class="rd-hero__sub">Strength, with intention.</p>
-      <p class="rd-hero__body">50 minutes. FlowFormer resistance. Barre burn. Coastal calm. All under one house.</p>
-      <div class="rd-ctas">
-        <a href="schedule.html#book" class="rd-btn rd-btn--light">Book a class</a>
-        <a href="first-timers.html" class="rd-btn rd-btn--ghost">First time? Start here</a>
+  <!-- HERO — split: TRAPHAUS-scale type left, studio photo (with wordmark) right -->
+  <section class="rd-hero rd-hero--split" aria-labelledby="rd-hero-title">
+    <div class="rd-hero__grid">
+      <div class="rd-hero__copy">
+        <p class="rd-eyebrow rd-eyebrow--light"><span class="rd-bars" aria-hidden="true"><i></i><i></i><i></i></span>Reformer + barre · Rehoboth Beach</p>
+        <h1 id="rd-hero-title" class="rd-hero__title"><span>Welcome to</span> <span>the house.</span></h1>
+        <p class="rd-hero__sub">Strength, with intention.</p>
+        <p class="rd-hero__body">50 minutes. FlowFormer resistance. Barre burn. Coastal calm. All under one house.</p>
+        <div class="rd-ctas">
+          <a href="schedule.html#book" class="rd-btn rd-btn--light">Book a class</a>
+          <a href="first-timers.html" class="rd-btn rd-btn--ghost">First time? Start here</a>
+        </div>
       </div>
+      <figure class="rd-hero__photo"><img class="rd-hero__img" src="/images/v5/hero-barre-wordmark.jpg" alt="A flowbarre class at flowhouse doing bridges on the mat with weighted balls overhead, the flowhouse wordmark across the photo" fetchpriority="high" width="1080" height="1350"></figure>
     </div>
   </section>
 
-  <!-- MARQUEE -->
-  <div class="rd-marquee" aria-label="flowhouse classes and terms">
-    <div class="rd-marquee__track">
-      <div class="rd-marquee__set"><span>flowformer</span><b aria-hidden="true">•</b><span>flowbarre</span><b aria-hidden="true">•</b><span>Fusion</span><b aria-hidden="true">•</b><span>Reformer Yin</span><b aria-hidden="true">•</b><span>50 min</span><b aria-hidden="true">•</b><span>time under tension</span><b aria-hidden="true">•</b><span>strength + softness</span><b aria-hidden="true">•</b><span>Coastal Highway</span><b aria-hidden="true">•</b></div>
-      <div class="rd-marquee__set" aria-hidden="true"><span>flowformer</span><b>•</b><span>flowbarre</span><b>•</b><span>Fusion</span><b>•</b><span>Reformer Yin</span><b>•</b><span>50 min</span><b>•</b><span>time under tension</span><b>•</b><span>strength + softness</span><b>•</b><span>Coastal Highway</span><b>•</b></div>
-    </div>
-  </div>
-
-  <!-- BLACK FRIDAY — seasonal band, kept. Copy + on/off switch: content/home/blackfriday.yml -->
-  
-
   <!-- THE LINEUP — live Mariana Tek schedule + class formats -->
-  <section class="rd-sec rd-lineup" id="lineup" aria-labelledby="rd-lineup-title">
+  <section class="rd-sec rd-lineup rd-lineup--top" id="lineup" aria-labelledby="rd-lineup-title">
     <div class="rd-wrap">
       <p class="rd-eyebrow" data-rv>this week</p>
       <h2 id="rd-lineup-title" class="rd-h2" data-rv>The lineup</h2>
@@ -221,6 +200,73 @@
     </div>
   </section>
 
+  <!-- PRICING -->
+  <section class="rd-sec rd-pricing rd-pricing--two" id="pricing" aria-labelledby="rd-pricing-title">
+    <div class="rd-wrap">
+      <p class="rd-eyebrow" data-rv>pricing</p>
+      <h2 id="rd-pricing-title" class="rd-h2" data-rv>Choose your flow</h2>
+      <div class="rd-prices">
+        <article class="rd-price is-featured" data-rv>
+          <p class="rd-price__label">For regulars</p>
+          <h3 class="rd-price__name">Monthly Unlimited</h3>
+          <p class="rd-price__fig">$189 <small>/ month</small></p>
+          <p class="rd-price__body">Move with us as often as you'd like. Unlimited flowformer and flowbarre, every month.</p>
+          <a href="memberships.html?_mt=%2Fbuy%2F48717" class="rd-btn rd-btn--light">Join unlimited</a>
+        </article>
+        <article class="rd-price" data-rv>
+          <p class="rd-price__label">On your terms</p>
+          <h3 class="rd-price__name">Drop-in</h3>
+          <p class="rd-price__fig">$30 <small>/ class</small></p>
+          <p class="rd-price__body">One class, no commitment. Perfect for a spontaneous sweat.</p>
+          <a href="memberships.html?_mt=%2Fbuy%2F48717" class="rd-btn rd-btn--ghost">Buy a drop-in</a>
+        </article>
+        
+      </div>
+      <p class="rd-prices__note" data-rv>New here? Your first class is $10, or try two weeks unlimited for $69. <a href="first-timers.html">First timers start here</a> · <a href="memberships.html">See all pricing</a></p>
+    </div>
+  </section>
+
+  <!-- BRAND FILM — the exact existing homepage video, on its own -->
+  <section class="rd-film" id="film" aria-label="flowhouse brand film">
+    <div class="rd-wrap">
+      <div class="rd-film__frame" data-rv>
+        <video class="rd-film__video" id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="images/video/hero-poster.jpg" aria-label="flowhouse brand film" disablepictureinpicture disableremoteplayback>
+          <source src="videos/flowhouse-hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
+          <source src="videos/flowhouse-hero.mp4" type="video/mp4">
+          <source src="videos/flowhouse-hero.webm" type="video/webm">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEET THE FOUNDER — black and white. Copy: content/home/redesign.yml (founder) -->
+  <section class="rd-sec rd-split rd-founder" id="founder" aria-labelledby="rd-founder-title">
+    <div class="rd-wrap rd-split__grid">
+      <figure class="rd-split__img rd-bw" data-rv><img src="/images/v4/founder-sam-2026.jpg" alt="Sam, founder of flowhouse, in the studio, black and white" loading="lazy"></figure>
+      <div class="rd-split__copy">
+        <p class="rd-eyebrow" data-rv>meet the founder</p>
+        <h2 id="rd-founder-title" class="rd-h2" data-rv>Meet <em>Sam.</em></h2>
+        <p class="rd-founder__role" data-rv>Founder &amp; Lead Instructor</p>
+        <p data-rv>With a background in pilates, yoga, holistic wellness, and mindful movement, Sam's vision was to create more than just a studio. She wanted to build a place people could return to, for ritual, connection, growth, and feeling good in their bodies.</p>
+        <p data-rv>For Sam, movement has always been about more than fitness. It's about coming home to yourself.</p>
+        
+        <a href="about.html" class="rd-btn rd-btn--ghost" data-rv>Read her story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="rd-marquee" aria-label="flowhouse classes and terms">
+    <div class="rd-marquee__track">
+      <div class="rd-marquee__set"><span>flowformer</span><b aria-hidden="true">•</b><span>flowbarre</span><b aria-hidden="true">•</b><span>Fusion</span><b aria-hidden="true">•</b><span>Reformer Yin</span><b aria-hidden="true">•</b><span>50 min</span><b aria-hidden="true">•</b><span>time under tension</span><b aria-hidden="true">•</b><span>strength + softness</span><b aria-hidden="true">•</b><span>Coastal Highway</span><b aria-hidden="true">•</b></div>
+      <div class="rd-marquee__set" aria-hidden="true"><span>flowformer</span><b>•</b><span>flowbarre</span><b>•</b><span>Fusion</span><b>•</b><span>Reformer Yin</span><b>•</b><span>50 min</span><b>•</b><span>time under tension</span><b>•</b><span>strength + softness</span><b>•</b><span>Coastal Highway</span><b>•</b></div>
+    </div>
+  </div>
+
+
+  <!-- BLACK FRIDAY — seasonal band, kept. Copy + on/off switch: content/home/blackfriday.yml -->
+  
+
   <!-- THE WORKOUT — big image cards -->
   <section class="rd-sec rd-workout" id="the-workout" aria-labelledby="rd-workout-title">
     <div class="rd-wrap">
@@ -256,58 +302,6 @@
           <span class="rd-wcard__go" aria-hidden="true">→</span>
         </a>
         
-      </div>
-    </div>
-  </section>
-
-  <!-- PRICING -->
-  <section class="rd-sec rd-pricing" id="pricing" aria-labelledby="rd-pricing-title">
-    <div class="rd-wrap">
-      <p class="rd-eyebrow" data-rv>pricing</p>
-      <h2 id="rd-pricing-title" class="rd-h2" data-rv>Choose your flow</h2>
-      <div class="rd-prices">
-        <article class="rd-price" data-rv>
-          <p class="rd-price__label">New here</p>
-          <h3 class="rd-price__name">First flow</h3>
-          <p class="rd-price__fig">$10</p>
-          <p class="rd-price__body">Your first class. Come as you are.</p>
-          <a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14820" class="rd-btn rd-btn--ghost">Book your first class</a>
-        </article>
-        <article class="rd-price is-featured" data-rv>
-          <p class="rd-price__label">Intro offer</p>
-          <h3 class="rd-price__name">Two weeks</h3>
-          <p class="rd-price__fig">$69 <small>/ unlimited</small></p>
-          <p class="rd-price__body">Two full weeks of unlimited classes. Find your rhythm.</p>
-          <a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14695" class="rd-btn rd-btn--light">Start your two weeks</a>
-        </article>
-        <article class="rd-price" data-rv>
-          <p class="rd-price__label">For regulars</p>
-          <h3 class="rd-price__name">Memberships</h3>
-          <p class="rd-price__fig">Monthly</p>
-          <p class="rd-price__body">Monthly class plans and unlimited.</p>
-          <a href="memberships.html" class="rd-btn rd-btn--ghost">See what's included</a>
-        </article>
-        <article class="rd-price" data-rv>
-          <p class="rd-price__label">On your terms</p>
-          <h3 class="rd-price__name">Class packs</h3>
-          <p class="rd-price__fig">Packs</p>
-          <p class="rd-price__body">Drop-ins and class packs. No monthly commitment.</p>
-          <a href="memberships.html" class="rd-btn rd-btn--ghost">See class packs</a>
-        </article>
-        
-      </div>
-    </div>
-  </section>
-
-  <!-- BRAND FILM — the exact existing homepage video, on its own -->
-  <section class="rd-film" id="film" aria-label="flowhouse brand film">
-    <div class="rd-wrap">
-      <div class="rd-film__frame" data-rv>
-        <video class="rd-film__video" id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="images/video/hero-poster.jpg" aria-label="flowhouse brand film" disablepictureinpicture disableremoteplayback>
-          <source src="videos/flowhouse-hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
-          <source src="videos/flowhouse-hero.mp4" type="video/mp4">
-          <source src="videos/flowhouse-hero.webm" type="video/webm">
-        </video>
       </div>
     </div>
   </section>
@@ -585,7 +579,7 @@
     <button class="nl-pop__close" type="button" data-nl-close aria-label="Close">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
     </button>
-    <img class="nl-pop__img" src="/images/v4/popup-community.jpg" alt="flowhouse clients chatting beside their FlowFormers before class." loading="lazy">
+    <img class="nl-pop__img" src="/images/v5/popup-barre-editorial.jpg" alt="Two women at a wooden barre in front of a warm taupe backdrop, one leaning on the barre and one in a wide plié with arms overhead." loading="lazy">
     <div class="nl-pop__body" data-nl-form-wrap>
       <span class="nl-pop__eyebrow">the flowhouse community</span>
       <h2 id="nl-pop-title" class="nl-pop__title">Join the flowhouse community.</h2>

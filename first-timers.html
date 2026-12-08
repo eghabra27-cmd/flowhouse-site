@@ -7,8 +7,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=7">
-<link rel="stylesheet" href="css/rd.css?v=2">
+<link rel="stylesheet" href="css/site.css?v=8">
+<link rel="stylesheet" href="css/rd.css?v=7">
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="brand/favicon-180.png">
@@ -58,33 +58,51 @@
 </div>
 <aside class="rd-spot" data-rd-spot aria-label="flowhouse on Spotify">
   <button type="button" class="rd-spot__x" data-rd-spot-close aria-label="Close the music player">×</button>
+  <iframe class="rd-spot__embed" title="flowhouse playlist on Spotify" src="https://open.spotify.com/embed/playlist/0HWsCw9LBeZgxvHAl54iSQ?utm_source=generator&theme=0" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
   
-  <div class="rd-spot__card">
-    <div class="rd-spot__top">
-      <img src="/images/team/sam.jpg" alt="" class="rd-spot__art">
-      <div><p class="rd-spot__kicker"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1ed760"/><path d="M6.5 9.3c3.4-1 7.3-.7 10.6 1.1M7 12.4c2.8-.8 5.9-.5 8.4.9M7.5 15.3c2.2-.5 4.5-.3 6.5.8" stroke="#121212" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg> Spotify</p><p class="rd-spot__title">flowhouse playlists</p><p class="rd-spot__sub">By your instructors</p></div>
-    </div>
-    <ol class="rd-spot__list">
-      <li><a href="https://open.spotify.com/user/azt6cs2eihylfg05z1w55uhgf" target="_blank" rel="noopener"><span>01</span>Sam<em>Founder</em></a></li>
-      <li><a href="https://open.spotify.com/user/227wtn6o67pyj63lxobee7zhq" target="_blank" rel="noopener"><span>02</span>Lexi<em>flowformer</em></a></li>
-      <li><a href="https://open.spotify.com/user/31kqtepfoomovb2zxfv3lt6m3rwu" target="_blank" rel="noopener"><span>03</span>Kayla<em>flowbarre</em></a></li>
-    </ol>
-    <a href="music.html" class="rd-spot__all">All playlists <span aria-hidden="true">▶</span></a>
-  </div>
 </aside>
 
 <main id="main">
-  <section class="rd-page-hero" aria-labelledby="ft-title">
+  <!-- HERO — New to the house? -->
+  <section class="rd-page-hero rd-ft-hero" aria-labelledby="ft-title">
     <img src="/images/uploads/Tezza-0754.JPG" alt="A smiling member standing on the FlowFormer in the walnut-lined studio" style="object-position:50% 30%">
     <div class="rd-page-hero__shade" aria-hidden="true"></div>
     <div class="rd-wrap">
-      <p class="rd-eyebrow rd-eyebrow--light">First timers</p>
-      <h1 id="ft-title" class="rd-h2">First time?<br>Start here.</h1>
-      <p class="rd-lead">The Flowhouse experience blends contemporary Pilates with modern strength training on the FlowFormer — our custom reformer. Slow tempo, time under tension, breath, precision, and control, sequenced into one continuous flow.</p>
-      <div class="rd-ctas"><a href="#offers" class="rd-btn rd-btn--light">See intro offers</a><a href="schedule.html#book" class="rd-btn rd-btn--ghost">Book a class</a></div>
+      <p class="rd-eyebrow rd-eyebrow--light">first timers</p>
+      <h1 id="ft-title" class="rd-h2 rd-ft-hero__title">New to <em>the house?</em></h1>
+      <p class="rd-lead">Your first class is $10. Come as you are. We'll set you up on the FlowFormer, walk you through the springs and move with you the whole way.</p>
+      <div class="rd-ctas"><a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14820" class="rd-btn rd-btn--light">Book your $10 class</a><a href="#offers" class="rd-btn rd-btn--ghost">See intro offers</a></div>
     </div>
   </section>
 
+  <!-- WELCOME — centered statement -->
+  <section class="rd-sec rd-ft-welcome" aria-labelledby="ft-welcome">
+    <div class="rd-wrap">
+      <h2 id="ft-welcome" class="rd-ft-statement" data-rv>Welcome to <em>flowhouse.</em></h2>
+      <p class="rd-lead" data-rv>Reformer strength, barre burn and coastal calm, all under one house. Everyone is welcome here, whether it's your first class or your five hundredth.</p>
+    </div>
+  </section>
+
+  <!-- START WITH INTRO — the brand film beside the Intro class -->
+  <section class="rd-sec rd-ft-intro" aria-labelledby="ft-intro">
+    <div class="rd-wrap rd-ft-intro__grid">
+      <div class="rd-ft-intro__video" data-rv>
+        <video controls muted playsinline preload="metadata" poster="/images/video/hero-poster.jpg" aria-label="flowhouse brand film">
+          <source src="/videos/flowhouse-hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
+          <source src="/videos/flowhouse-hero.mp4" type="video/mp4">
+          <source src="/videos/flowhouse-hero.webm" type="video/webm">
+        </video>
+      </div>
+      <div class="rd-ft-intro__copy">
+        <p class="rd-eyebrow" data-rv>start here</p>
+        <h2 id="ft-intro" class="rd-h3" data-rv>Start with Intro.</h2>
+        <p data-rv>Intro is a flowformer class paced and cued for first-time movers. You'll learn the FlowFormer, the springs and the foundations of a flowhouse class before anything else. From there, flowformer, flowbarre, Fusion and Reformer Yin are all open to you.</p>
+        <a href="schedule.html#book" class="rd-btn rd-btn--light" data-rv>Find an Intro class</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TWO WAYS IN -->
   <section class="rd-sec" id="offers" aria-labelledby="ft-offers">
     <div class="rd-wrap">
       <p class="rd-eyebrow" data-rv>first-time specials</p>
@@ -92,7 +110,7 @@
       <div class="rd-prices">
         <article class="rd-price" data-rv>
           <p class="rd-price__label">New here</p>
-          <h3 class="rd-price__name">First flow</h3>
+          <h3 class="rd-price__name">First class</h3>
           <p class="rd-price__fig">$10</p>
           <p class="rd-price__body">One class to feel it for yourself. Come as you are.</p>
           <a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14820" class="rd-btn rd-btn--ghost">Book your first class</a>
@@ -108,6 +126,7 @@
     </div>
   </section>
 
+  <!-- WHAT TO EXPECT -->
   <section class="rd-sec" aria-labelledby="ft-expect">
     <div class="rd-wrap">
       <p class="rd-eyebrow" data-rv>Your first class</p>
@@ -119,10 +138,10 @@
         <li data-rv><span>04</span><p>A final core push, then a slow stretch and cool down — you'll walk out taller than you came in.</p></li>
         
       </ol>
-      <p class="rd-lead" style="margin-top:24px" data-rv>First time on the reformer? Start with an Intro class — paced and cued for first-time movers, the place to learn the reformer before anything else.</p>
     </div>
   </section>
 
+  <!-- WHAT TO KNOW -->
   <section class="rd-sec rd-split" aria-labelledby="ft-before">
     <div class="rd-wrap rd-split__grid">
       <figure class="rd-split__img" data-rv><img src="/images/uploads/Tezza-1149.JPG" alt="A flowbarre class working beneath the wooden barres" loading="lazy"></figure>
@@ -139,6 +158,7 @@
     </div>
   </section>
 
+  <!-- REVIEWS -->
   <section class="rd-sec" aria-labelledby="ft-reviews">
     <div class="rd-wrap">
       <p class="rd-eyebrow" data-rv>in their words</p>
@@ -152,14 +172,16 @@
     </div>
   </section>
 
-  <section class="rd-sec" aria-labelledby="ft-faq">
-    <div class="rd-wrap rd-twocol">
-      <div>
-        <p class="rd-eyebrow" data-rv>questions, answered</p>
-        <h2 id="ft-faq" class="rd-h3" data-rv>Questions, answered</h2>
-        <p class="rd-lead" data-rv>Can't find your question? Email info@flowhouserb.com — we read everything.</p>
-      </div>
+  <!-- FLOWHOUSE 101 — centered FAQ -->
+  <section class="rd-sec rd-ft-101" id="faq" aria-labelledby="ft-faq">
+    <div class="rd-wrap">
+      <h2 id="ft-faq" class="rd-ft-statement" data-rv>flowhouse 101</h2>
+      <p class="rd-lead" data-rv>Let's walk through the questions we hear most.</p>
       <div class="rd-faq">
+        <details><summary>What should I wear to class?</summary><p>Comfortable, fitted movement clothing you can move freely in. Grip socks are required for safety and hygiene, and they're available for purchase in the studio if you need a pair.</p></details>
+        <details><summary>What should I bring?</summary><p>Water and your grip socks. Phones stay silent and stored away so the room stays calm.</p></details>
+        <details><summary>What time should I arrive before my first class?</summary><p>About ten minutes early. That gives us time for a short orientation and FlowFormer setup. Your instructor will walk you through the carriage, platform, springs, straps and safety features.</p></details>
+        
         <details><summary>Where should I start?</summary><p>Start with an Intro class if you're new to reformer pilates — it's paced and cued for first-timers so you learn the FlowFormer setup and springs before anything else. From there, flowformer, Reformer Yin and flowbarre are all open to you. flowformer is all levels: our instructors give modifications and progressions throughout, and there's standing work built in.</p></details>
         <details><summary>I've never done pilates. Is this for me?</summary><p>Yes — and especially yes. Reformer pilates is one of the most beginner-friendly strength practices because the machine supports you while it challenges you.</p></details>
         <details><summary>How fit do I need to be to start?</summary><p>Not fit at all. We program for every body — including people coming back from injury, post-partum, or who haven't moved in years. Just tell your instructor at check-in.</p></details>
@@ -168,6 +190,7 @@
         <details><summary>Is flowformer suitable for beginners?</summary><p>Yes. flowformer is an all-levels class — our instructors offer modifications and progressions throughout, and there's standing work built in, so you can meet the class wherever you are. We simply recommend taking an Intro class first so you're comfortable with the FlowFormer setup and springs before you flow.</p></details>
         
       </div>
+      <p class="rd-ft-101__aside" data-rv>Can't find your question? Email info@flowhouserb.com — we read everything.</p>
     </div>
   </section>
 
@@ -242,7 +265,7 @@
     <button class="nl-pop__close" type="button" data-nl-close aria-label="Close">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
     </button>
-    <img class="nl-pop__img" src="/images/v4/popup-community.jpg" alt="flowhouse clients chatting beside their FlowFormers before class." loading="lazy">
+    <img class="nl-pop__img" src="/images/v5/popup-barre-editorial.jpg" alt="Two women at a wooden barre in front of a warm taupe backdrop, one leaning on the barre and one in a wide plié with arms overhead." loading="lazy">
     <div class="nl-pop__body" data-nl-form-wrap>
       <span class="nl-pop__eyebrow">the flowhouse community</span>
       <h2 id="nl-pop-title" class="nl-pop__title">Join the flowhouse community.</h2>
