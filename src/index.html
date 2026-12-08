@@ -49,7 +49,7 @@
 
 <main id="main">
 
-  <!-- HERO — split: TRAPHAUS-scale type left, studio photo (with wordmark) right -->
+  <!-- HERO — full-cover studio photo with text over it -->
   <section class="rd-hero rd-hero--cover" aria-labelledby="rd-hero-title">
     <img class="rd-hero__img" src="{{ home.redesign.hero.image }}" alt="{{ home.redesign.hero.image_alt }}" fetchpriority="high" width="1080" height="1350">
     <div class="rd-hero__shade" aria-hidden="true"></div>
@@ -136,11 +136,7 @@
     </div>
   </section>
 
-  <!-- EDITORIAL SPREAD — two photos, no copy. Widths 37.5/62.5 keep 4:5 + 4:3 at equal height, no cropping -->
-  <section class="rd-spread" id="editorial" aria-label="flowhouse editorial photos">
-    <figure class="rd-spread__a"><img src="/images/v5/editorial-wordmark.jpg" alt="Black and white close-up of a woman in a flowhouse sports bra under the flowhouse wordmark" width="1080" height="1350" loading="lazy" decoding="async"></figure>
-    <figure class="rd-spread__b"><img src="/images/v5/editorial-duo.jpg" alt="Two women in matching brown ribbed activewear, one in a side lunge stretch, one in a wide stance" width="1440" height="1080" loading="lazy" decoding="async"></figure>
-  </section>
+  <!-- Editorial photo spread section removed Dec 2026 (content kept in content/home/redesign.yml) -->
 
   <!-- MEET THE FOUNDER — black and white. Copy: content/home/redesign.yml (founder) -->
   <section class="rd-sec rd-split rd-founder" id="founder" aria-labelledby="rd-founder-title">
@@ -192,19 +188,7 @@
 
   <!-- "Four ways to move" section removed Dec 2026; copy kept in content/home/redesign.yml (workout) -->
 
-  <!-- THE FLOWHOUSE EXPERIENCE — story split -->
-  <section class="rd-sec rd-split" id="experience" aria-labelledby="rd-story-title">
-    <div class="rd-wrap rd-split__grid">
-      <figure class="rd-split__img" data-rv><img src="{{ home.redesign.story.image }}" alt="{{ home.redesign.story.image_alt }}" loading="lazy"></figure>
-      <div class="rd-split__copy">
-        <p class="rd-eyebrow" data-rv>{{ home.redesign.story.eyebrow }}</p>
-        <h2 id="rd-story-title" class="rd-h3" data-rv>{{ home.redesign.story.headline }}</h2>
-        {{#each home.redesign.story.paras}}<p data-rv>{{ this }}</p>
-        {{/each}}
-        <a href="{{ home.redesign.story.cta_href }}" class="rd-btn rd-btn--ghost" data-rv>{{ home.redesign.story.cta_label }}</a>
-      </div>
-    </div>
-  </section>
+  <!-- "More than a workout" section removed Dec 2026 (content kept in content/home/redesign.yml) -->
 
   <!-- THE MUSIC -->
   <section class="rd-music" id="music" aria-labelledby="rd-music-title">
@@ -272,21 +256,7 @@
     </div>
   </section>
 
-  <!-- BEYOND THE STUDIO — Education, On Demand, Flowwear -->
-  <section class="rd-sec rd-beyond" id="beyond" aria-labelledby="rd-beyond-title">
-    <div class="rd-wrap">
-      <p class="rd-eyebrow" data-rv>{{ home.redesign.beyond.eyebrow }}</p>
-      <h2 id="rd-beyond-title" class="rd-h2" data-rv>{{ home.redesign.beyond.headline }}</h2>
-      <div class="rd-beyond__grid">
-        {{#each home.redesign.beyond.items}}<article class="rd-tile" data-rv>
-          <figure><img src="{{ this.image }}" alt="{{ this.image_alt }}" loading="lazy"><span class="rd-tile__status">{{ this.status }}</span></figure>
-          <p class="rd-tile__tag">{{ this.tag }}</p>
-          <h3 class="rd-tile__name">{{#if this.href}}<a href="{{ this.href }}">{{ this.name }}</a>{{/if}}{{#unless this.href}}{{ this.name }}{{/unless}}</h3>
-        </article>
-        {{/each}}
-      </div>
-    </div>
-  </section>
+  <!-- "The house, extended" section removed Dec 2026 (content kept in content/home/redesign.yml) -->
 
 </main>
 
