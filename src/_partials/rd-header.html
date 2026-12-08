@@ -1,0 +1,51 @@
+<div class="rd-banner" role="note"><span>{{ home.redesign.banner_html | raw }}</span>{{#if global.giftcards.bar_enabled}}<span class="rd-banner__gift"><i aria-hidden="true">·</i>{{ global.giftcards.bar_text }} <a href="gift-cards.html">{{ global.giftcards.bar_link_label }}</a></span>{{/if}}</div>
+<header class="rd-nav" data-rd-nav>
+  <div class="rd-nav__row">
+    <a href="index.html" class="rd-nav__logo" aria-label="flowhouse home"><span class="wordmark">flowhouse</span></a>
+    <nav class="rd-nav__links" aria-label="Primary">
+      <a href="schedule.html" data-nav="schedule">Schedule</a>
+      <a href="class-menu.html" data-nav="classes">Classes</a>
+      <a href="memberships.html" data-nav="pricing">Pricing</a>
+      <a href="music.html" data-nav="music">Music</a>
+      <a href="about.html" data-nav="about">About</a>
+      <a href="first-timers.html" data-nav="first-timers">First timers</a>
+    </nav>
+    <div class="rd-nav__right">
+      <a href="account.html" class="rd-nav__login">Sign in</a>
+      <a href="schedule.html#book" class="rd-btn rd-btn--light rd-btn--sm">Book a class</a>
+      <button class="rd-nav__menu" type="button" data-rd-menu aria-expanded="false" aria-controls="rd-menu" aria-label="Open menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<div class="rd-menu" id="rd-menu" data-rd-menu-panel aria-hidden="true">
+  <nav class="rd-menu__links" aria-label="Mobile">
+    <a href="schedule.html">Schedule</a>
+    <a href="class-menu.html">Classes</a>
+    <a href="memberships.html">Pricing</a>
+    <a href="music.html">Music</a>
+    <a href="about.html">About</a>
+    <a href="first-timers.html">First timers</a>
+  </nav>
+  <div class="rd-menu__meta">
+    <a href="schedule.html#book" class="rd-btn rd-btn--light">Book a class</a>
+    <a href="account.html">Sign in</a>
+    <a href="{{ global.settings.app_store_url }}" target="_blank" rel="noopener">Get the app ↗</a>
+    <a href="tel:{{ global.settings.phone_tel }}">{{ global.settings.phone_display }}</a>
+  </div>
+</div>
+<aside class="rd-spot" data-rd-spot aria-label="flowhouse on Spotify">
+  <button type="button" class="rd-spot__x" data-rd-spot-close aria-label="Close the music player">×</button>
+  {{#if home.redesign.spotify_playlist_id}}<iframe class="rd-spot__embed" title="flowhouse playlist on Spotify" src="https://open.spotify.com/embed/playlist/{{ home.redesign.spotify_playlist_id }}?utm_source=generator&theme=0" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>{{/if}}
+  {{#unless home.redesign.spotify_playlist_id}}<div class="rd-spot__card">
+    <div class="rd-spot__top">
+      <img src="/images/team/sam.jpg" alt="" class="rd-spot__art">
+      <div><p class="rd-spot__kicker"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1ed760"/><path d="M6.5 9.3c3.4-1 7.3-.7 10.6 1.1M7 12.4c2.8-.8 5.9-.5 8.4.9M7.5 15.3c2.2-.5 4.5-.3 6.5.8" stroke="#121212" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg> Spotify</p><p class="rd-spot__title">flowhouse playlists</p><p class="rd-spot__sub">By your instructors</p></div>
+    </div>
+    <ol class="rd-spot__list">
+      <li><a href="https://open.spotify.com/user/azt6cs2eihylfg05z1w55uhgf" target="_blank" rel="noopener"><span>01</span>Sam<em>Founder</em></a></li>
+      <li><a href="https://open.spotify.com/user/227wtn6o67pyj63lxobee7zhq" target="_blank" rel="noopener"><span>02</span>Lexi<em>flowformer</em></a></li>
+      <li><a href="https://open.spotify.com/user/31kqtepfoomovb2zxfv3lt6m3rwu" target="_blank" rel="noopener"><span>03</span>Kayla<em>flowbarre</em></a></li>
+    </ol>
+    <a href="music.html" class="rd-spot__all">All playlists <span aria-hidden="true">▶</span></a>
+  </div>{{/unless}}
+</aside>

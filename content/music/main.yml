@@ -1,0 +1,21 @@
+# Music page (new). Playlists come from content/home/house.yml (instructors with a Spotify link).
+eyebrow: the music
+headline: Turn it up.
+lead: Every flowhouse class is built around a playlist. Your instructor picks the music, the tempo follows. Find the one that moves you.
+image: /images/uploads/private-events-hero.jpg
+image_alt: Members laughing and dancing together in the flowhouse studio
+marquee:
+  - flowformer
+  - press play
+  - flowbarre
+  - on the beat
+  - Fusion
+  - slow it down
+  - Reformer Yin
+section_eyebrow: the playlists
+section_headline: Press play
+split_eyebrow: the sound
+split_headline: The tempo is the teacher.
+split_body: Slow, controlled reps on the FlowFormer. A faster burn at the barre. Long, quiet holds in Reformer Yin. The music sets the pace for every format.
+split_image: /images/v4/class.png
+split_image_alt: Members working with the overhead straps on the FlowFormers

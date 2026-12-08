@@ -1,0 +1,54 @@
+<footer class="rd-foot">
+  <div class="rd-wrap rd-foot__top">
+    <div class="rd-foot__news">
+      <h2>{{ home.redesign.footer.newsletter_headline }}</h2>
+      <p>{{ home.redesign.footer.newsletter_body }}</p>
+      <form class="rd-foot__form" action="https://formspree.io/f/xnjyngdw" method="POST" data-fh-form novalidate>
+        <input type="hidden" name="form" value="Footer sign-up">
+        <input type="hidden" name="_subject" value="New flowhouse newsletter sign-up">
+        <label class="sr-only" for="rd-foot-email">Email</label>
+        <input id="rd-foot-email" type="email" name="email" placeholder="Email address" autocomplete="email" required>
+        <button type="submit">{{ home.redesign.footer.newsletter_button }}</button>
+        <p class="rd-foot__err" data-fh-error hidden>That didn’t go through. Check your email address, or write to us at {{ global.settings.email }}.</p>
+      </form>
+      <hr>
+      <p>{{ home.redesign.footer.app_line }}</p>
+      <a href="{{ global.settings.app_store_url }}" class="rd-appbadge" target="_blank" rel="noopener" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg><span><small>Download on the</small>App Store</span></a>
+    </div>
+    <div class="rd-foot__col">
+      <h3>Visit</h3>
+      <p>18585 Coastal Highway, Unit 22<br>Rehoboth Beach, DE 19971</p>
+      <a href="tel:{{ global.settings.phone_tel }}">{{ global.settings.phone_display }}</a>
+      <a href="mailto:{{ global.settings.email }}">{{ global.settings.email }}</a>
+      <div class="rd-foot__social"><a href="{{ global.settings.instagram_url }}" target="_blank" rel="noopener" aria-label="flowhouse on Instagram"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></div>
+    </div>
+    <div class="rd-foot__col">
+      <h3>Studio</h3>
+      <a href="about.html">About</a>
+      <a href="class-menu.html">Classes</a>
+      <a href="memberships.html">Pricing</a>
+      <a href="music.html">Music</a>
+      <a href="first-timers.html">First timers</a>
+      <a href="team.html">Team</a>
+    </div>
+    <div class="rd-foot__col">
+      <h3>More</h3>
+      <a href="gift-cards.html">Gift cards</a>
+      <a href="private-events.html">Private events</a>
+      <a href="merch.html">flowwear</a>
+      <a href="teach.html">Teach with us</a>
+      <a href="franchising.html">Franchising</a>
+      <a href="account.html">Sign in</a>
+    </div>
+  </div>
+  <p class="rd-wrap rd-foot__statement">{{ home.redesign.footer.statement_line_1 }}<br>{{ home.redesign.footer.statement_line_2 }}</p>
+  <div class="rd-wrap rd-foot__bottom">
+    <span>{{ global.settings.copyright }}</span>
+    <nav aria-label="Legal"><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="sms-terms.html">SMS Terms</a> · <a href="policies.html">Policies</a></nav>
+  </div>
+</footer>
+{{> book-bar }}
+{{> newsletter-popup }}
+<script src="js/site.js?v=5"></script>
+<script src="js/rd.js?v=2"></script>
+{{> mariana-script }}

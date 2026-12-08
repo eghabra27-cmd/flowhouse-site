@@ -1,219 +1,189 @@
-# Homepage redesign (editorial preview). Every line of copy on the new homepage lives here.
+# Homepage redesign (v2, modeled on the TRAPHAUS structure, in the flowhouse brand).
+# Every line of copy on the new homepage lives here.
 # Class names follow house style: flowformer, flowbarre, Fusion, Reformer Yin.
 
+banner_html: "Your first class is $10. <a href=\"first-timers.html\">First timers start here</a>"
+
 hero:
-  eyebrow: Reformer · Barre · Rehoboth Beach
-  line_1: move with
-  line_2: intention.
-  sub: Strength training on the FlowFormer, built on Pilates principles.
+  eyebrow: Reformer + barre · Rehoboth Beach
+  line_1: Welcome to
+  line_2: the house.
+  sub: Strength, with intention.
+  body: 50 minutes. FlowFormer resistance. Barre burn. Coastal calm. All under one house.
+  image: /images/v5/hero-editorial.jpg
+  image_alt: An instructor leading a full studio class, arms open wide
   cta_primary_label: Book a class
   cta_primary_href: "schedule.html#book"
   cta_secondary_label: First time? Start here
-  cta_secondary_href: new-here.html
-  images:
-    - src: /images/uploads/Tezza-7995-2.jpg
-      alt: A member leaning over a FlowFormer beneath the studio's sphere pendant lights
-    - src: /images/uploads/Tezza-3712-2.jpg
-      alt: Members working at the wooden barre against the walnut wall
-    - src: /images/uploads/Tezza-4228.JPG
-      alt: A full class moving between FlowFormers in the walnut-lined studio
+  cta_secondary_href: first-timers.html
 
 marquee:
-  - text: flowformer
-  - text: flowbarre
-    serif: true
-  - text: Fusion
-  - text: Reformer Yin
-    serif: true
-  - text: time under tension
-  - text: 50 minutes
-    serif: true
-  - text: strength + softness
-  - text: Coastal Highway
-    serif: true
-  - text: move with intention
+  - flowformer
+  - flowbarre
+  - Fusion
+  - Reformer Yin
+  - 50 min
+  - time under tension
+  - strength + softness
+  - Coastal Highway
 
 lineup:
   eyebrow: this week
-  headline: the lineup.
-  note: Tap a class to book. Full classes have a waitlist, and we'll text you when a spot opens.
-  side_eyebrow: the formats
-  side_headline_html: Five classes. <span class="serif-italic">One house.</span>
+  headline: The lineup
+  note: Tap a class to book. Times are Eastern. Prefer the app?
+  side_eyebrow: Five classes, one house
   more_label: More about the classes
   more_href: class-menu.html
   formats:
-    - name: Intro
-      meta: reformer · 50 min · your first class
-      body: Learn the FlowFormer and the foundations of a flowhouse class from the ground up.
-      image: /images/uploads/Tezza-0754.JPG
-      href: class-menu.html#intro
     - name: flowformer
-      meta: reformer · 50 min · all levels
-      body: The flagship reformer class. Contemporary Pilates and modern strength, together.
+      meta: FlowFormer · all levels
+      body: The flagship class. Contemporary Pilates and modern strength on our custom FlowFormer.
       image: /images/uploads/Tezza-7995-2.jpg
       href: class-menu.html#signature
+      foot: 50 min · Grip socks required
     - name: flowbarre
-      meta: barre · 45 min · all levels
+      meta: Barre · all levels
       body: A modern barre class inspired by the original Lotte Berk method.
-      image: /images/uploads/barre-studio.jpg
+      image: /images/uploads/Tezza-3712-2.jpg
       href: class-menu.html#barre
+      foot: 45 min · Grip socks required
     - name: Fusion
-      meta: barre + flowformer · 50 min
+      meta: Barre + FlowFormer
       body: The best of both worlds. Barre and FlowFormer in one full-body workout.
       image: /images/uploads/Tezza-4228.JPG
       href: class-menu.html#fusion
+      foot: 50 min · Grip socks required
     - name: Reformer Yin
-      meta: reformer · 50 min · recovery
+      meta: FlowFormer · recovery
       body: A restorative reformer experience built on mobility, breath and release.
       image: /images/uploads/reformer-yin-hero.jpg
       href: reformer-yin.html
+      foot: 50 min · Grip socks required
+    - name: Intro
+      meta: FlowFormer · your first class
+      body: Learn the FlowFormer, the springs and the foundations of a flowhouse class.
+      image: /images/uploads/Tezza-0754.JPG
+      href: first-timers.html
+      foot: 50 min · Start here
 
 workout:
   eyebrow: the workout
-  headline_html: four ways <span class="serif-italic">to move.</span>
+  headline: Four ways to move
   items:
-    - no: "01"
-      name: flowformer
-      tag: Reformer, reworked.
-      body: Time under tension, continuous movement and breath-led pacing on our custom FlowFormer.
-      meta: 50 min · all levels
+    - name: flowformer
+      tag: Reformer, refined.
       image: /images/v4/workout-hero.jpg
       image_alt: A member holding a long-lever core position on the FlowFormer
       href: class-menu.html#signature
-      label: Explore flowformer
-    - no: "02"
-      name: flowbarre
-      tag: The burn, refined.
-      body: Alignment, muscular endurance and a full-body burn, without high-impact stress.
-      meta: 45 min · all levels
+    - name: flowbarre
+      tag: The burn, elevated.
       image: /images/uploads/Tezza-1149.jpg
       image_alt: A flowbarre class working with hand weights beneath the wooden barres
       href: class-menu.html#barre
-      label: Explore flowbarre
-    - no: "03"
-      name: Fusion
+    - name: Fusion
       tag: Both worlds, one hour.
-      body: Barre and FlowFormer in one full-body workout.
-      meta: 50 min · barre + flowformer
       image: /images/v4/class.png
       image_alt: Members working with the overhead straps on the FlowFormers
       href: class-menu.html#fusion
-      label: Explore Fusion
-    - no: "04"
-      name: Reformer Yin
+    - name: Reformer Yin
       tag: Slow is the strength.
-      body: Long holds, mobility and breath on the reformer. Recovery, made intentional.
-      meta: 50 min · recovery
       image: /images/uploads/reformer-yin-hero.jpg
       image_alt: A slow, supported Reformer Yin stretch on the FlowFormer
       href: reformer-yin.html
-      label: Explore Reformer Yin
 
 pricing:
-  eyebrow: memberships + pricing
-  headline_html: find your <span class="serif-italic">way in.</span>
-  sub: Start with an intro offer, then choose how often you want to show up.
+  eyebrow: pricing
+  headline: Choose your flow
   cards:
-    - label: new here
-      name: The First Flow
+    - label: New here
+      name: First flow
       price: "$10"
-      unit: first class
-      body: A little introduction to your new favorite place.
+      unit: ""
+      body: Your first class. Come as you are.
       button: Book your first class
       href: "memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14820"
-    - label: most popular start
-      name: Two Weeks at the House
+    - label: Intro offer
+      name: Two weeks
       price: "$69"
-      unit: 14 days unlimited
-      body: Two weeks. Unlimited movement. Your new routine starts here.
+      unit: unlimited
+      body: Two full weeks of unlimited classes. Find your rhythm.
       button: Start your two weeks
       href: "memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14695"
       featured: true
-    - label: for regulars
+    - label: For regulars
       name: Memberships
       price: Monthly
-      unit: monthly class plans + unlimited
-      body: A standing place on the schedule, billed monthly.
-      button: View memberships
+      unit: ""
+      body: Monthly class plans and unlimited.
+      button: See what's included
       href: memberships.html
-    - label: on your terms
-      name: Class Packs
+    - label: On your terms
+      name: Class packs
       price: Packs
-      unit: drop-ins + class packs
-      body: Come when it suits you. No monthly commitment.
-      button: View class packs
+      unit: ""
+      body: Drop-ins and class packs. No monthly commitment.
+      button: See class packs
       href: memberships.html
-  footnote: Memberships, packs and intro offers are purchased securely through Mariana Tek.
 
-film:
-  eyebrow: the film
-  headline_html: flowhouse, <span class="serif-italic">in motion.</span>
-  caption_left: Rehoboth Beach, Delaware
-  caption_right: Book with us
-  caption_href: "schedule.html#book"
-
-experience:
+story:
   eyebrow: the flowhouse experience
-  quote_html: more than <span class="serif-italic">a workout.</span>
-  pillars:
-    - no: "01"
-      title: The room
-      body: Walnut walls, sphere pendant light and a calm coastal palette.
-    - no: "02"
-      title: The ritual
-      body: Every class closes with a slow stretch. Walk out taller than you came in.
-    - no: "03"
-      title: The people
-      body: Then stay. Grab a juice, catch up, linger in the calm.
+  headline: More than a workout.
+  paras:
+    - Walnut walls, sphere pendant light and a calm coastal palette. A room built for focus.
+    - Every class closes with a slow stretch. You walk out taller than you came in. Then stay, grab a juice and linger.
+  image: /images/v4/community.png
+  image_alt: Three flowhouse members laughing together against the walnut wall
   cta_label: What to expect
   cta_href: what-to-expect.html
-  image_large: /images/v4/community.png
-  image_large_alt: Three flowhouse members laughing together against the walnut wall
-  image_small: /images/uploads/Tezza-4146.JPG
-  image_small_alt: Members relaxing and talking on the FlowFormers after class
-  image_wide: /images/v4/studio-real-pendants.jpg
-  image_wide_alt: The flowhouse studio with its sphere pendant lights
+
+music:
+  eyebrow: the music
+  headline: Turn it up.
+  body: Every instructor builds their own playlist. Find the one that moves you.
+  image: /images/v4/experience-hero-community.jpg
+  image_alt: Members laughing and high-fiving together after class against the walnut wall
+  cta_label: Hear the playlists
+  cta_href: music.html
+
+app:
+  eyebrow: the flowhouse app
+  headline: The house, in your pocket.
+  body: Book, buy and manage your classes. Join waitlists and get a text when a spot opens.
+  image: /images/uploads/Tezza-1839.JPG
+  image_alt: A flowhouse member holding a flowhouse mat overhead on the beach
 
 beyond:
   eyebrow: beyond the studio
-  headline_html: the house, <span class="serif-italic">extended.</span>
+  headline: The house, extended
   items:
     - name: flowhouse education
       tag: Teacher training
-      body: The FlowFormer Method, taught to the next generation of instructors.
       status: Coming soon
       image: /images/uploads/flowformer-studio-3-4.jpg
       image_alt: An instructor standing among the FlowFormers in the walnut-lined studio
       href: teach.html
-      label: Teach with us
     - name: flowhouse on demand
       tag: Stream the method
-      body: flowhouse classes, wherever you are.
       status: Coming soon
-      image: /images/uploads/Tezza-1839.JPG
-      image_alt: A flowhouse member balancing a flowhouse mat overhead on the beach
+      image: /images/v4/flowhouse-share-original.jpg
+      image_alt: A member stretching on the FlowFormer in black and white
       href: ""
-      label: ""
     - name: flowwear
       tag: Clothing + lifestyle
-      body: Pieces made for the studio and everything after.
-      status: Shop merch
+      status: Shop now
       image: /images/v4/merch-wrap-taupe.png
       image_alt: A taupe flowhouse wrap top
       href: merch.html
-      label: Shop flowwear
-  links:
-    - label: Private events
-      href: private-events.html
-    - label: Gift cards
-      href: gift-cards.html
-    - label: Franchising
-      href: franchising.html
 
 footer:
-  newsletter_eyebrow: the flowhouse edit
-  newsletter_headline: Join the house list.
-  newsletter_body: Class news, new formats and first looks. One email a month, max.
+  newsletter_headline: Join the house list
+  newsletter_body: Class news, new formats and first looks.
   newsletter_button: Sign up
-  statement_line_1: find your
+  app_line: Book, buy and manage your classes in the app.
+  statement_line_1: Find your
   statement_line_2: flow.
+
+# Floating Spotify player (top right, like TRAPHAUS).
+# Paste a studio playlist ID here (the part after open.spotify.com/playlist/) to show the real Spotify player.
+# While it's empty, the card links to instructor playlists instead.
+spotify_playlist_id: ""

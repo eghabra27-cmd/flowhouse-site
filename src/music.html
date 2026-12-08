@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{> rd-head }}
+  <title>Music — flowhouse · Rehoboth Beach</title>
+  <meta name="description" content="Instructor playlists from flowhouse, the reformer and barre studio in Rehoboth Beach. Find the music that moves you.">
+  <meta property="og:title" content="Music — flowhouse">
+  <meta property="og:image" content="https://flowhouserb.com/images/v4/og-flowhouse.jpg">
+  <link rel="canonical" href="https://flowhouserb.com/music.html">
+</head>
+<body class="rd rd-dark" data-fh-no-fallback data-page="music">
+  <a href="#main" class="skip-link">Skip to content</a>
+{{> rd-header }}
+<main id="main">
+  <section class="rd-page-hero rd-page-hero--ox" aria-labelledby="mu-title">
+    <img src="{{ music.main.image }}" alt="{{ music.main.image_alt }}" style="object-position:50% 35%">
+    <div class="rd-page-hero__shade" aria-hidden="true"></div>
+    <div class="rd-wrap">
+      <p class="rd-eyebrow rd-eyebrow--light"><span class="rd-bars is-live" aria-hidden="true"><i></i><i></i><i></i></span>{{ music.main.eyebrow }}</p>
+      <h1 id="mu-title" class="rd-h2">{{ music.main.headline }}</h1>
+      <p class="rd-lead">{{ music.main.lead }}</p>
+    </div>
+  </section>
+  <div class="rd-marquee" aria-hidden="true">
+    <div class="rd-marquee__track">
+      <div class="rd-marquee__set">{{#each music.main.marquee}}<span>{{ this }}</span><b>•</b>{{/each}}</div>
+      <div class="rd-marquee__set">{{#each music.main.marquee}}<span>{{ this }}</span><b>•</b>{{/each}}</div>
+    </div>
+  </div>
+  <section class="rd-sec" aria-labelledby="mu-lists">
+    <div class="rd-wrap">
+      <p class="rd-eyebrow" data-rv>{{ music.main.section_eyebrow }}</p>
+      <h2 id="mu-lists" class="rd-h2" data-rv>{{ music.main.section_headline }}</h2>
+      <div class="rd-lists">
+        {{#each home.house.instructors}}{{#if this.playlist}}<a class="rd-pl" href="{{ this.playlist }}" target="_blank" rel="noopener" data-rv>
+          <figure><img src="{{ this.image }}" alt="{{ this.name }}, flowhouse {{ this.role }}" loading="lazy"><span class="rd-pl__play" aria-hidden="true">▶</span></figure>
+          <span class="rd-pl__txt"><b>{{ this.name }}</b><span>{{ this.classes }}</span></span>
+        </a>{{/if}}
+        {{/each}}
+      </div>
+    </div>
+  </section>
+  <section class="rd-sec rd-split" aria-labelledby="mu-split">
+    <div class="rd-wrap rd-split__grid">
+      <figure class="rd-split__img" data-rv><img src="{{ music.main.split_image }}" alt="{{ music.main.split_image_alt }}" loading="lazy"></figure>
+      <div class="rd-split__copy">
+        <p class="rd-eyebrow" data-rv>{{ music.main.split_eyebrow }}</p>
+        <h2 id="mu-split" class="rd-h3" data-rv>{{ music.main.split_headline }}</h2>
+        <p data-rv>{{ music.main.split_body }}</p>
+        <a href="schedule.html#book" class="rd-btn rd-btn--light" data-rv>Book a class</a>
+      </div>
+    </div>
+  </section>
+</main>
+{{> rd-footer }}
+</body>
+</html>

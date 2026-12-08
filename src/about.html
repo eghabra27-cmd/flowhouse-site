@@ -1,110 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#f9f5f0" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=7">
-<link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="brand/favicon-180.png">
-  <title>Meet Sam — The Founder of flowhouse · Rehoboth Beach Pilates</title>
-  <meta name="description" content="Meet Sam, founder of flowhouse — a coastal movement sanctuary in Rehoboth Beach blending reformer pilates, barre, and yoga. A studio built on intention, strength, and softness.">
-  <meta property="og:title" content="Meet Sam — The Founder of flowhouse">
-  <meta property="og:description" content="flowhouse was created by Sam as a modern movement space designed to feel grounding, intentional, and inspiring.">
-  <meta property="og:type" content="profile">
-  <meta property="og:url" content="https://flowhouserb.com/about.html">
+{{> rd-head }}
+  <title>About — flowhouse · Meet Sam &amp; the team</title>
+  <meta name="description" content="flowhouse was created by Sam as a modern movement space in Rehoboth Beach — grounding, intentional and inspiring. Meet the founder and the instructors.">
+  <meta property="og:title" content="About flowhouse — Meet Sam &amp; the team">
   <meta property="og:image" content="https://flowhouserb.com/images/v4/og-flowhouse.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://flowhouserb.com/images/v4/og-flowhouse.jpg">
   <link rel="canonical" href="https://flowhouserb.com/about.html">
 </head>
-<body>
+<body class="rd rd-dark" data-fh-no-fallback data-page="about">
   <a href="#main" class="skip-link">Skip to content</a>
-{{> site-header }}
-{{> mobile-drawer }}
-
-  <main id="main">
-
-    <!-- HERO — editorial founder split -->
-    <section class="hero">
-      <div class="container">
-        <div class="hero__grid">
-          <div class="hero__copy" data-reveal>
-            <span class="eyebrow">{{ about.main.hero_eyebrow }}</span>
-            <h1>{{ about.main.hero_headline_html | raw }}</h1>
-            <p class="lead">{{ about.main.hero_lead }}</p>
-            <div class="hero__cta-row">
-              <a href="schedule.html#book" class="btn btn--primary">Book a class</a>
-              <a href="new-here.html" class="btn btn--ghost">New here</a>
-            </div>
-          </div>
-          <div class="hero__image-frame" data-reveal>
-            <img src="{{ about.main.hero_image }}" alt="{{ about.main.hero_image_alt }}" loading="eager" fetchpriority="high">
-            <span class="hero__image-badge">{{ about.main.hero_badge }}</span>
-          </div>
-        </div>
+{{> rd-header }}
+<main id="main">
+  <section class="rd-sec rd-split rd-about-hero" aria-labelledby="ab-title">
+    <div class="rd-wrap rd-split__grid">
+      <div class="rd-split__copy">
+        <p class="rd-eyebrow">{{ about.main.hero_eyebrow }}</p>
+        <h1 id="ab-title" class="rd-h2">Meet Sam.</h1>
+        <p class="rd-lead">{{ about.main.hero_lead }}</p>
+        <div class="rd-ctas"><a href="#team" class="rd-btn rd-btn--light">Meet the team</a><a href="schedule.html#book" class="rd-btn rd-btn--ghost">Book a class</a></div>
       </div>
-    </section>
-
-    <!-- FOUNDER STORY -->
-    <section class="section section--soft">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-head__title" data-reveal>
-            <span class="eyebrow">{{ about.main.story_eyebrow }}</span>
-            <h2>{{ about.main.story_headline }}</h2>
-          </div>
-          <div class="section-head__aside" data-reveal>
-            <p>{{ about.main.story_p1 }}</p>
-          </div>
-        </div>
-        <div class="container-narrow" style="margin-inline:0;">
-          <p class="lead" data-reveal style="margin-bottom: var(--s-6);">{{ about.main.story_p2 }}</p>
-          <p class="lead" data-reveal>{{ about.main.story_p3 }}</p>
-          <p class="founder-signature" data-reveal>{{ about.main.signature }}</p>
-        </div>
+      <figure class="rd-split__img rd-bw"><img src="/images/v4/hero-sam-portrait.jpg" alt="Sam, founder of flowhouse, holding hand weights overhead in a black and white portrait" style="object-position:50% 78%"></figure>
+    </div>
+  </section>
+  <section class="rd-sec rd-split" aria-labelledby="ab-story">
+    <div class="rd-wrap rd-split__grid">
+      <figure class="rd-split__img rd-bw" data-rv><img src="/images/v4/founder-sam-2026.jpg" alt="Sam in the flowhouse studio" loading="lazy"></figure>
+      <div class="rd-split__copy">
+        <p class="rd-eyebrow" data-rv>{{ about.main.story_eyebrow }}</p>
+        <h2 id="ab-story" class="rd-h3" data-rv>{{ about.main.story_headline }}</h2>
+        <p data-rv>{{ about.main.story_p1 }}</p>
+        <p data-rv>{{ about.main.story_p2 }}</p>
+        <p data-rv>{{ about.main.story_p3 }}</p>
       </div>
-    </section>
-
-    <!-- PHILOSOPHY PULL QUOTE -->
-    <section class="section section--walnut">
-      <div class="container container-narrow" style="text-align:center;">
-        <span class="eyebrow" data-reveal>rooted in strength &amp; softness</span>
-        <p class="pull-quote" data-reveal style="margin-top: var(--s-6); color:#f4ebe5;">Movement, for Sam, has always been about <em>more than fitness.</em></p>
+    </div>
+  </section>
+  <section class="rd-sec" aria-labelledby="ab-values">
+    <div class="rd-wrap">
+      <p class="rd-eyebrow" data-rv>{{ about.main.values_eyebrow }}</p>
+      <h2 id="ab-values" class="rd-h2" data-rv>What guides us</h2>
+      <div class="rd-values">
+        {{#each about.main.values}}<article data-rv><span>0{{ @index1 }}</span><h3>{{ this.title }}</h3><p>{{ this.body }}</p></article>
+        {{/each}}
       </div>
-    </section>
-
-    <!-- VALUES -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-head__title" data-reveal>
-            <span class="eyebrow">{{ about.main.values_eyebrow }}</span>
-            <h2>{{ about.main.values_headline }}</h2>
-          </div>
-        </div>
-        <div class="class-grid">
-          {{#each about.main.values}}
-          <div class="quote-card" data-reveal>
-            <strong style="font-family: var(--ff-display); font-weight: 700; font-size: 1.2rem; letter-spacing: -0.01em;">{{ this.title }}</strong>
-            <p style="color: var(--c-ink-soft);">{{ this.body }}</p>
-          </div>
-          {{/each}}
-        </div>
+    </div>
+  </section>
+  <section class="rd-sec" id="team" aria-labelledby="ab-team">
+    <div class="rd-wrap">
+      <p class="rd-eyebrow" data-rv>{{ home.house.sub }}</p>
+      <h2 id="ab-team" class="rd-h2" data-rv>Meet the team</h2>
+      <div class="rd-team">
+        {{#each home.house.instructors}}<figure class="rd-look" data-rv>
+          <div class="rd-look__photo"><img src="{{ this.image }}" alt="{{ this.name }}, flowhouse {{ this.role }}" loading="lazy"></div>
+          <figcaption>
+            <span class="rd-look__role">{{ this.role }}</span>
+            <h3 class="rd-look__name">{{ this.name }}</h3>
+            <p class="rd-look__classes">{{ this.classes }}</p>
+            <p class="rd-look__links">{{#if this.playlist}}<a href="{{ this.playlist }}" target="_blank" rel="noopener">Playlist ↗</a>{{/if}}{{#if this.instagram}}<a href="{{ this.instagram }}" target="_blank" rel="noopener">Instagram ↗</a>{{/if}}</p>
+          </figcaption>
+        </figure>
+        {{/each}}
       </div>
-    </section>
-
-  </main>
-
-{{> site-footer }}
-{{> book-bar }}
-{{> newsletter-popup }}
-<script src="js/site.js?v=5"></script>
+    </div>
+  </section>
+  <section class="rd-sec rd-cta-band" aria-labelledby="ab-cta">
+    <div class="rd-wrap">
+      <p class="rd-eyebrow" data-rv>{{ about.main.cta_eyebrow }}</p>
+      <h2 id="ab-cta" class="rd-h2" data-rv>Find your place in the house.</h2>
+      <div class="rd-ctas" data-rv><a href="schedule.html#book" class="rd-btn rd-btn--light">Book a class</a><a href="first-timers.html" class="rd-btn rd-btn--ghost">First time? Start here</a></div>
+    </div>
+  </section>
+</main>
+{{> rd-footer }}
 </body>
 </html>
