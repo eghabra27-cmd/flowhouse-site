@@ -6,22 +6,24 @@
 <meta name="theme-color" content="#f9f5f0" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css?v=7">
+<link rel="stylesheet" href="css/rd.css?v=1">
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="brand/favicon-180.png">
-  <title>flowhouse — Reformer Pilates &amp; Barre in Rehoboth Beach, DE · Opening September 1</title>
-  <meta name="description" content="Contemporary reformer pilates and barre rooted in intentional movement, strength, alignment, and full-body longevity. A coastal movement sanctuary opening September 1 in Rehoboth Beach.">
-  <meta property="og:title" content="flowhouse — Opening September 1 · Rehoboth Beach">
-  <meta property="og:description" content="A new movement space in Rehoboth. Contemporary reformer pilates and barre. Now booking — book a class today.">
+<link rel="preload" as="image" href="images/uploads/Tezza-7995-2.jpg">
+  <title>flowhouse — Reformer Pilates &amp; Barre in Rehoboth Beach, DE</title>
+  <meta name="description" content="Contemporary reformer pilates and barre in Rehoboth Beach. Strength training on the custom FlowFormer, built on Pilates principles: flowformer, flowbarre, Fusion and Reformer Yin. Book a class today.">
+  <meta property="og:title" content="flowhouse — Reformer Pilates &amp; Barre · Rehoboth Beach">
+  <meta property="og:description" content="A coastal movement sanctuary in Rehoboth. Contemporary reformer pilates and barre on the custom FlowFormer. Now booking — book a class today.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://flowhouserb.com/">
   <meta property="og:image" content="https://flowhouserb.com/images/v4/og-flowhouse.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="flowhouse — Opening September 1 · Rehoboth Beach">
+  <meta name="twitter:title" content="flowhouse — Reformer Pilates &amp; Barre · Rehoboth Beach">
   <meta name="twitter:description" content="A coastal movement sanctuary. Contemporary reformer pilates and barre on the custom FlowFormer. Now booking.">
   <meta name="twitter:image" content="https://flowhouserb.com/images/v4/og-flowhouse.jpg">
   <link rel="canonical" href="https://flowhouserb.com/">
@@ -32,10 +34,11 @@
     "@id": "https://flowhouserb.com/#studio",
     "name": "flowhouse",
     "alternateName": "Flow House",
-    "description": "A boutique coastal pilates and barre studio in Rehoboth Beach, Delaware. Contemporary reformer pilates, barre, and yin on our custom Flowformer reformer. Opening September 1.",
+    "description": "A boutique coastal pilates and barre studio in Rehoboth Beach, Delaware. Contemporary reformer pilates, barre, and yin on our custom Flowformer reformer.",
     "image": "https://flowhouserb.com/images/v4/studio.png",
     "url": "https://flowhouserb.com/",
     "email": "info@flowhouserb.com",
+    "telephone": "+1-302-217-4299",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "18585 Coastal Highway, Unit 22",
@@ -50,461 +53,557 @@
   }
   </script>
 </head>
-<body class="home-overlay">
+<body class="rd" data-fh-no-fallback>
   <a href="#main" class="skip-link">Skip to content</a>
 <div class="gift-bar" role="region" aria-label="Gift cards">
   <a href="gift-cards.html" class="gift-bar__link"><span class="gift-bar__text">Give the gift of movement.</span> <span class="gift-bar__cta">Shop gift cards<svg viewBox="0 0 8 12" width="6" height="9" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 6 6l-4.5 4.5"/></svg></span></a>
 </div>
 
-<header class="site-header">
-  <div class="container site-header__row">
-    <a href="index.html" class="wordmark" aria-label="flowhouse home">flowhouse</a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="new-here.html" data-nav="new-here">new here</a>
-      <a href="schedule.html" data-nav="schedule">schedule</a>
-      <a href="class-menu.html" data-nav="class-menu">the workout</a>
-      <a href="memberships.html" data-nav="memberships">memberships</a>
+
+<!-- HEADER — transparent over the hero, sand once you scroll. Hides on scroll down, returns on scroll up. -->
+<header class="rd-nav" data-rd-nav>
+  <div class="rd-nav__row">
+    <a href="index.html" class="rd-nav__logo" aria-label="flowhouse home"><span class="wordmark">flowhouse</span></a>
+    <nav class="rd-nav__links" aria-label="Primary">
+      <a href="schedule.html">schedule</a>
+      <a href="class-menu.html">the workout</a>
+      <a href="memberships.html">memberships</a>
+      <a href="new-here.html">new here</a>
     </nav>
-    <div class="header-actions">
-      <a href="account.html" class="header-login" data-nav="account">Login</a>
-      <a href="schedule.html" class="btn btn--ghost btn--sm" data-nav-cta>Book</a>
-      <a href="schedule.html#book" class="btn btn--primary btn--sm">Book a class</a>
-      <button class="nav-toggle" data-drawer-toggle aria-label="Open menu">
-        <svg viewBox="0 0 30 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><line x1="1" y1="2" x2="29" y2="2"/><line x1="1" y1="10" x2="29" y2="10"/><line x1="1" y1="18" x2="29" y2="18"/></svg>
-      </button>
+    <div class="rd-nav__right">
+      <a href="account.html" class="rd-nav__login">Login</a>
+      <a href="schedule.html#book" class="rd-btn rd-btn--solid rd-btn--sm">Book a class</a>
+      <button class="rd-nav__menu" type="button" data-rd-menu aria-expanded="false" aria-controls="rd-menu"><span class="rd-nav__menu-open">Menu</span><span class="rd-nav__menu-close">Close</span></button>
     </div>
   </div>
 </header>
 
-<aside class="mobile-drawer" data-drawer aria-label="Mobile navigation">
-  <div class="drawer-head">
-    <span class="wordmark">flowhouse</span>
-    <button class="nav-toggle" data-drawer-toggle aria-label="Close menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
-    </button>
-  </div>
-  <nav>
-    <a href="new-here.html">new here</a>
-    <a href="schedule.html">schedule</a>
-    <a href="class-menu.html">the workout</a>
-    <a href="memberships.html">memberships</a>
+<!-- FULL-SCREEN MENU (phones + tablets) -->
+<div class="rd-menu" id="rd-menu" data-rd-menu-panel aria-hidden="true">
+  <nav class="rd-menu__links" aria-label="Mobile">
+    <a href="schedule.html"><span>01</span>schedule</a>
+    <a href="class-menu.html"><span>02</span>the workout</a>
+    <a href="memberships.html"><span>03</span>memberships</a>
+    <a href="new-here.html"><span>04</span>new here</a>
+    <a href="team.html"><span>05</span>the team</a>
   </nav>
-  <div class="drawer-cta">
-    <a href="account.html" class="btn btn--ghost btn--full">Login</a>
-    <a href="schedule.html#book" class="btn btn--primary btn--full">Book a class</a>
+  <div class="rd-menu__meta">
+    <a href="account.html">Login</a>
+    <a href="gift-cards.html">Gift cards</a>
+    <a href="private-events.html">Private events</a>
+    <a href="tel:+13022174299">(302) 217-4299</a>
+    <a href="mailto:info@flowhouserb.com">info@flowhouserb.com</a>
   </div>
-</aside>
+</div>
 
-  <main id="main">
+<main id="main">
 
-    <!-- 00 · VIDEO HERO — full-bleed autoplay loop (modeled on clubreformer.com) -->
-    <section class="video-hero" aria-label="flowhouse in motion">
-      <h1 class="video-hero__title">flowhouse — high intensity reformer &amp; barre in Rehoboth Beach</h1>
-      <video class="video-hero__video" id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/video/hero-poster.jpg" aria-hidden="true" disablepictureinpicture disableremoteplayback>
+  <!-- 01 · HERO — photography-led, oversized type -->
+  <section class="rd-hero" aria-labelledby="rd-hero-title">
+    <div class="rd-hero__media" aria-hidden="false">
+      <figure class="rd-hero__frame rd-hero__frame--1"><img src="/images/uploads/Tezza-7995-2.jpg" alt="A member leaning over a FlowFormer beneath the studio's sphere pendant lights" fetchpriority="high"></figure><figure class="rd-hero__frame rd-hero__frame--2"><img src="/images/uploads/Tezza-3712-2.jpg" alt="Members working at the wooden barre against the walnut wall" ></figure><figure class="rd-hero__frame rd-hero__frame--3"><img src="/images/uploads/Tezza-4228.JPG" alt="A full class moving between FlowFormers in the walnut-lined studio" ></figure>
+    </div>
+    <div class="rd-hero__shade" aria-hidden="true"></div>
+    <div class="rd-hero__copy">
+      <p class="rd-eyebrow rd-hero__eyebrow"><span class="rd-dot" aria-hidden="true"></span>Reformer · Barre · Rehoboth Beach</p>
+      <h1 id="rd-hero-title" class="rd-hero__title">
+        <span class="rd-line"><span>move with</span></span>
+        <span class="rd-line rd-line--serif"><span>intention.</span></span>
+        <span class="sr-only"> — reformer pilates and barre in Rehoboth Beach</span>
+      </h1>
+      <div class="rd-hero__foot">
+        <p class="rd-hero__sub">Strength training on the FlowFormer, built on Pilates principles.</p>
+        <div class="rd-ctas">
+          <a href="schedule.html#book" class="rd-btn rd-btn--light">Book a class</a>
+          <a href="new-here.html" class="rd-btn rd-btn--ghost-light">First time? Start here</a>
+        </div>
+      </div>
+    </div>
+    <a href="#lineup" class="rd-hero__scroll" aria-label="Scroll to this week's schedule"><span>scroll</span><i aria-hidden="true"></i></a>
+  </section>
+
+  <!-- 02 · MARQUEE -->
+  <div class="rd-marquee" aria-label="flowhouse classes and terms">
+    <div class="rd-marquee__track">
+      <div class="rd-marquee__set"><span class="rd-marquee__word">flowformer</span><span class="rd-marquee__dot" aria-hidden="true">✦</span><span class="rd-marquee__word is-serif">flowbarre</span><span class="rd-marquee__dot" aria-hidden="true">✦</span><span class="rd-marquee__word">Fusion</span><span class="rd-marquee__dot" aria-hidden="true">✦</span><span class="rd-marquee__word is-serif">Reformer Yin</span><span class="rd-marquee__dot" aria-hidden="true">✦</span><span class="rd-marquee__word">time under tension</span><span class="rd-marquee__dot" aria-hidden="true">✦</span><span class="rd-marquee__word is-serif">50 minutes</span><span class="rd-marquee__dot" aria-hidden="true">✦</span><span class="rd-marquee__word">strength + softness</span><span class="rd-marquee__dot" aria-hidden="true">✦</span><span class="rd-marquee__word is-serif">Coastal Highway</span><span class="rd-marquee__dot" aria-hidden="true">✦</span><span class="rd-marquee__word">move with intention</span><span class="rd-marquee__dot" aria-hidden="true">✦</span></div>
+      <div class="rd-marquee__set" aria-hidden="true"><span class="rd-marquee__word">flowformer</span><span class="rd-marquee__dot">✦</span><span class="rd-marquee__word is-serif">flowbarre</span><span class="rd-marquee__dot">✦</span><span class="rd-marquee__word">Fusion</span><span class="rd-marquee__dot">✦</span><span class="rd-marquee__word is-serif">Reformer Yin</span><span class="rd-marquee__dot">✦</span><span class="rd-marquee__word">time under tension</span><span class="rd-marquee__dot">✦</span><span class="rd-marquee__word is-serif">50 minutes</span><span class="rd-marquee__dot">✦</span><span class="rd-marquee__word">strength + softness</span><span class="rd-marquee__dot">✦</span><span class="rd-marquee__word is-serif">Coastal Highway</span><span class="rd-marquee__dot">✦</span><span class="rd-marquee__word">move with intention</span><span class="rd-marquee__dot">✦</span></div>
+    </div>
+  </div>
+
+  <!-- BLACK FRIDAY — seasonal band, kept. Copy + on/off switch: content/home/blackfriday.yml -->
+  
+
+  <!-- 03 · THE LINEUP — live Mariana Tek schedule + class formats -->
+  <section class="rd-lineup" id="lineup" aria-labelledby="rd-lineup-title">
+    <div class="rd-wrap">
+      <header class="rd-head">
+        <p class="rd-eyebrow" data-rv>this week</p>
+        <h2 id="rd-lineup-title" class="rd-display" data-rv>the lineup.</h2>
+      </header>
+      <div class="rd-lineup__grid">
+        <div class="rd-lineup__schedule" data-rv>
+          <div class="rd-lineup__card mt-embed-wrap">
+            <div data-mariana-integrations="/schedule/daily/48541?locations=48717" data-mariana-no-fallback>
+              <div class="mt-fallback">
+                <span class="mt-loading">Loading the live schedule…</span>
+                <p class="text-sm" style="max-width: 46ch;">If the schedule doesn’t appear, please enable JavaScript or <a href="https://flowhouse.marianatek.com" target="_blank" rel="noopener" style="text-decoration:underline;">open booking in a new tab</a>.</p>
+              </div>
+            </div>
+          </div>
+          <p class="rd-lineup__note">Tap a class to book. Full classes have a waitlist, and we'll text you when a spot opens. Prefer the app? <a href="https://apps.apple.com/app/flow-house/id6786468913" target="_blank" rel="noopener">Download on the App Store ↗</a></p>
+        </div>
+        <aside class="rd-lineup__side" aria-labelledby="rd-formats-title">
+          <p class="rd-eyebrow" data-rv>the formats</p>
+          <h3 id="rd-formats-title" class="rd-h3" data-rv>Five classes. <span class="serif-italic">One house.</span></h3>
+          <div class="rd-acc" data-rd-acc>
+            <div class="rd-acc__item" data-rv>
+              <button type="button" class="rd-acc__btn" aria-expanded="false">
+                <img src="/images/uploads/Tezza-0754.JPG" alt="" loading="lazy">
+                <span class="rd-acc__name">Intro</span>
+                <span class="rd-acc__meta">reformer · 50 min · your first class</span>
+                <i class="rd-acc__icon" aria-hidden="true"></i>
+              </button>
+              <div class="rd-acc__panel"><div>
+                <p>Learn the FlowFormer and the foundations of a flowhouse class from the ground up.</p>
+                <a href="class-menu.html#intro" class="rd-link">Learn more <span aria-hidden="true">→</span></a>
+              </div></div>
+            </div>
+            <div class="rd-acc__item" data-rv>
+              <button type="button" class="rd-acc__btn" aria-expanded="false">
+                <img src="/images/uploads/Tezza-7995-2.jpg" alt="" loading="lazy">
+                <span class="rd-acc__name">flowformer</span>
+                <span class="rd-acc__meta">reformer · 50 min · all levels</span>
+                <i class="rd-acc__icon" aria-hidden="true"></i>
+              </button>
+              <div class="rd-acc__panel"><div>
+                <p>The flagship reformer class. Contemporary Pilates and modern strength, together.</p>
+                <a href="class-menu.html#signature" class="rd-link">Learn more <span aria-hidden="true">→</span></a>
+              </div></div>
+            </div>
+            <div class="rd-acc__item" data-rv>
+              <button type="button" class="rd-acc__btn" aria-expanded="false">
+                <img src="/images/uploads/barre-studio.jpg" alt="" loading="lazy">
+                <span class="rd-acc__name">flowbarre</span>
+                <span class="rd-acc__meta">barre · 45 min · all levels</span>
+                <i class="rd-acc__icon" aria-hidden="true"></i>
+              </button>
+              <div class="rd-acc__panel"><div>
+                <p>A modern barre class inspired by the original Lotte Berk method.</p>
+                <a href="class-menu.html#barre" class="rd-link">Learn more <span aria-hidden="true">→</span></a>
+              </div></div>
+            </div>
+            <div class="rd-acc__item" data-rv>
+              <button type="button" class="rd-acc__btn" aria-expanded="false">
+                <img src="/images/uploads/Tezza-4228.JPG" alt="" loading="lazy">
+                <span class="rd-acc__name">Fusion</span>
+                <span class="rd-acc__meta">barre + flowformer · 50 min</span>
+                <i class="rd-acc__icon" aria-hidden="true"></i>
+              </button>
+              <div class="rd-acc__panel"><div>
+                <p>The best of both worlds. Barre and FlowFormer in one full-body workout.</p>
+                <a href="class-menu.html#fusion" class="rd-link">Learn more <span aria-hidden="true">→</span></a>
+              </div></div>
+            </div>
+            <div class="rd-acc__item" data-rv>
+              <button type="button" class="rd-acc__btn" aria-expanded="false">
+                <img src="/images/uploads/reformer-yin-hero.jpg" alt="" loading="lazy">
+                <span class="rd-acc__name">Reformer Yin</span>
+                <span class="rd-acc__meta">reformer · 50 min · recovery</span>
+                <i class="rd-acc__icon" aria-hidden="true"></i>
+              </button>
+              <div class="rd-acc__panel"><div>
+                <p>A restorative reformer experience built on mobility, breath and release.</p>
+                <a href="reformer-yin.html" class="rd-link">Learn more <span aria-hidden="true">→</span></a>
+              </div></div>
+            </div>
+            
+          </div>
+          <a href="class-menu.html" class="rd-btn rd-btn--outline" data-rv>More about the classes</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 · THE WORKOUT — large editorial image-led sections -->
+  <section class="rd-workout" id="the-workout" aria-labelledby="rd-workout-title">
+    <div class="rd-wrap">
+      <header class="rd-head rd-head--split">
+        <p class="rd-eyebrow" data-rv>the workout</p>
+        <h2 id="rd-workout-title" class="rd-display" data-rv>four ways <span class="serif-italic">to move.</span></h2>
+      </header>
+    </div>
+    <article class="rd-class rd-class--1">
+      <figure class="rd-class__media" data-rv-img><img src="/images/v4/workout-hero.jpg" alt="A member holding a long-lever core position on the FlowFormer" loading="lazy"></figure>
+      <div class="rd-class__copy">
+        <span class="rd-class__no" data-rv>01</span>
+        <h3 class="rd-class__name" data-rv>flowformer</h3>
+        <p class="rd-class__tag" data-rv>Reformer, reworked.</p>
+        <p class="rd-class__body" data-rv>Time under tension, continuous movement and breath-led pacing on our custom FlowFormer.</p>
+        <p class="rd-class__meta" data-rv>50 min · all levels</p>
+        <a href="class-menu.html#signature" class="rd-link rd-link--lg" data-rv>Explore flowformer <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="rd-class rd-class--2">
+      <figure class="rd-class__media" data-rv-img><img src="/images/uploads/Tezza-1149.jpg" alt="A flowbarre class working with hand weights beneath the wooden barres" loading="lazy"></figure>
+      <div class="rd-class__copy">
+        <span class="rd-class__no" data-rv>02</span>
+        <h3 class="rd-class__name" data-rv>flowbarre</h3>
+        <p class="rd-class__tag" data-rv>The burn, refined.</p>
+        <p class="rd-class__body" data-rv>Alignment, muscular endurance and a full-body burn, without high-impact stress.</p>
+        <p class="rd-class__meta" data-rv>45 min · all levels</p>
+        <a href="class-menu.html#barre" class="rd-link rd-link--lg" data-rv>Explore flowbarre <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="rd-class rd-class--3">
+      <figure class="rd-class__media" data-rv-img><img src="/images/v4/class.png" alt="Members working with the overhead straps on the FlowFormers" loading="lazy"></figure>
+      <div class="rd-class__copy">
+        <span class="rd-class__no" data-rv>03</span>
+        <h3 class="rd-class__name" data-rv>Fusion</h3>
+        <p class="rd-class__tag" data-rv>Both worlds, one hour.</p>
+        <p class="rd-class__body" data-rv>Barre and FlowFormer in one full-body workout.</p>
+        <p class="rd-class__meta" data-rv>50 min · barre + flowformer</p>
+        <a href="class-menu.html#fusion" class="rd-link rd-link--lg" data-rv>Explore Fusion <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    <article class="rd-class rd-class--4">
+      <figure class="rd-class__media" data-rv-img><img src="/images/uploads/reformer-yin-hero.jpg" alt="A slow, supported Reformer Yin stretch on the FlowFormer" loading="lazy"></figure>
+      <div class="rd-class__copy">
+        <span class="rd-class__no" data-rv>04</span>
+        <h3 class="rd-class__name" data-rv>Reformer Yin</h3>
+        <p class="rd-class__tag" data-rv>Slow is the strength.</p>
+        <p class="rd-class__body" data-rv>Long holds, mobility and breath on the reformer. Recovery, made intentional.</p>
+        <p class="rd-class__meta" data-rv>50 min · recovery</p>
+        <a href="reformer-yin.html" class="rd-link rd-link--lg" data-rv>Explore Reformer Yin <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    
+  </section>
+
+  <!-- 05 · MEMBERSHIPS + PRICING -->
+  <section class="rd-pricing" id="memberships" aria-labelledby="rd-pricing-title">
+    <div class="rd-wrap">
+      <header class="rd-head rd-head--row">
+        <div>
+          <p class="rd-eyebrow" data-rv>memberships + pricing</p>
+          <h2 id="rd-pricing-title" class="rd-display" data-rv>find your <span class="serif-italic">way in.</span></h2>
+        </div>
+        <p class="rd-head__aside" data-rv>Start with an intro offer, then choose how often you want to show up.</p>
+      </header>
+      <div class="rd-prices">
+        <article class="rd-price" data-rv>
+          <p class="rd-price__label"><span>01</span>new here</p>
+          <h3 class="rd-price__name">The First Flow</h3>
+          <p class="rd-price__fig">$10</p>
+          <p class="rd-price__unit">first class</p>
+          <p class="rd-price__body">A little introduction to your new favorite place.</p>
+          <a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14820" class="rd-btn rd-btn--outline rd-btn--block">Book your first class</a>
+        </article>
+        <article class="rd-price is-featured" data-rv>
+          <p class="rd-price__label"><span>02</span>most popular start</p>
+          <h3 class="rd-price__name">Two Weeks at the House</h3>
+          <p class="rd-price__fig">$69</p>
+          <p class="rd-price__unit">14 days unlimited</p>
+          <p class="rd-price__body">Two weeks. Unlimited movement. Your new routine starts here.</p>
+          <a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14695" class="rd-btn rd-btn--light rd-btn--block">Start your two weeks</a>
+        </article>
+        <article class="rd-price" data-rv>
+          <p class="rd-price__label"><span>03</span>for regulars</p>
+          <h3 class="rd-price__name">Memberships</h3>
+          <p class="rd-price__fig">Monthly</p>
+          <p class="rd-price__unit">monthly class plans + unlimited</p>
+          <p class="rd-price__body">A standing place on the schedule, billed monthly.</p>
+          <a href="memberships.html" class="rd-btn rd-btn--outline rd-btn--block">View memberships</a>
+        </article>
+        <article class="rd-price" data-rv>
+          <p class="rd-price__label"><span>04</span>on your terms</p>
+          <h3 class="rd-price__name">Class Packs</h3>
+          <p class="rd-price__fig">Packs</p>
+          <p class="rd-price__unit">drop-ins + class packs</p>
+          <p class="rd-price__body">Come when it suits you. No monthly commitment.</p>
+          <a href="memberships.html" class="rd-btn rd-btn--outline rd-btn--block">View class packs</a>
+        </article>
+        
+      </div>
+      <p class="rd-pricing__foot" data-rv>Memberships, packs and intro offers are purchased securely through Mariana Tek. <a href="policies.html">Studio policies</a> · <a href="account.html">Manage your account</a></p>
+    </div>
+  </section>
+
+  <!-- 06 · BRAND FILM — the exact existing homepage video, relocated -->
+  <section class="rd-film" id="film" aria-labelledby="rd-film-title">
+    <div class="rd-wrap rd-film__head">
+      <p class="rd-eyebrow" data-rv>the film</p>
+      <h2 id="rd-film-title" class="rd-h2" data-rv>flowhouse, <span class="serif-italic">in motion.</span></h2>
+    </div>
+    <div class="rd-film__frame" data-rv-img>
+      <video class="rd-film__video" id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="images/video/hero-poster.jpg" aria-label="flowhouse brand film" disablepictureinpicture disableremoteplayback>
         <source src="videos/flowhouse-hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
         <source src="videos/flowhouse-hero.mp4" type="video/mp4">
         <source src="videos/flowhouse-hero.webm" type="video/webm">
       </video>
-      <a href="schedule.html#book" class="video-hero__btn">BOOK WITH US<svg viewBox="0 0 8 12" width="7" height="11" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 6 6l-4.5 4.5"/></svg></a>
-    </section>
+    </div>
+    <div class="rd-wrap rd-film__caption">
+      <span>Rehoboth Beach, Delaware</span>
+      <span class="rd-film__rule" aria-hidden="true"></span>
+      <a href="schedule.html#book">Book with us <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
 
-    <!-- BLACK FRIDAY — seasonal deals band. Copy + on/off switch: content/home/blackfriday.yml -->
-    
+  <!-- 07 · THE FLOWHOUSE EXPERIENCE -->
+  <section class="rd-exp" id="experience" aria-labelledby="rd-exp-title">
+    <div class="rd-wrap rd-exp__grid">
+      <div class="rd-exp__lead">
+        <p class="rd-eyebrow" data-rv>the flowhouse experience</p>
+        <h2 id="rd-exp-title" class="rd-display" data-rv>more than <span class="serif-italic">a workout.</span></h2>
+      </div>
+      <figure class="rd-exp__img rd-exp__img--large" data-rv-img><img src="/images/v4/community.png" alt="Three flowhouse members laughing together against the walnut wall" loading="lazy"></figure>
+      <figure class="rd-exp__img rd-exp__img--small" data-rv-img><img src="/images/uploads/Tezza-4146.JPG" alt="Members relaxing and talking on the FlowFormers after class" loading="lazy"></figure>
+      <ol class="rd-exp__pillars">
+        <li data-rv><span>01</span><h3>The room</h3><p>Walnut walls, sphere pendant light and a calm coastal palette.</p></li>
+        <li data-rv><span>02</span><h3>The ritual</h3><p>Every class closes with a slow stretch. Walk out taller than you came in.</p></li>
+        <li data-rv><span>03</span><h3>The people</h3><p>Then stay. Grab a juice, catch up, linger in the calm.</p></li>
+        
+      </ol>
+      <a href="what-to-expect.html" class="rd-btn rd-btn--outline rd-exp__cta" data-rv>What to expect</a>
+    </div>
+    <figure class="rd-exp__wide" data-rv-img><img src="/images/v4/studio-real-pendants.jpg" alt="The flowhouse studio with its sphere pendant lights" loading="lazy"></figure>
+  </section>
 
-    <!-- GIFT CARDS — homepage band. Copy + amounts + on/off switch: content/global/giftcards.yml -->
-    
-
-    <!-- 03 · SANCTUARY INTRO — who we are, the equipment, the experience -->
-    <section class="section sanctuary" id="sanctuary">
-      <div class="container">
-        <div class="sanct-row sanct-row--intro">
-          <div class="sanct-copy" data-reveal>
-            <span class="eyebrow">Rehoboth Beach · Coastal Highway</span>
-            <h2>Your local <span class="serif-italic">movement sanctuary.</span></h2>
-            <p class="sanct-lead">flowhouse is a coastal movement sanctuary blending reformer pilates, barre, and intentional strength — designed to feel equal parts grounding, elevated, and alive.</p>
-            <p>Our 50-minute reformer classes are sequenced for time under tension, continuous movement, and breath-led pacing — low-impact strength that supports the body long-term. Barre 45 rounds out the week with alignment, muscular endurance, and a full-body burn without high-impact stress.</p>
-            <a class="btn btn--oxblood sanct-cta" href="new-here.html">New here? Start here<svg viewBox="0 0 8 12" width="7" height="11" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-left:.6em"><path d="M1.5 1.5 6 6l-4.5 4.5"/></svg></a>
-          </div>
-          <div class="sanct-duo" data-reveal>
-            <img class="sanct-duo__small" src="/images/uploads/Tezza-3712-2.jpg" alt="Members working at the wooden barre against the walnut wall at flowhouse" loading="lazy">
-            <img class="sanct-duo__large" src="/images/uploads/Tezza-7995-2.jpg" alt="A member on a FlowFormer reformer beneath the studio's sphere pendant lights" loading="lazy">
-          </div>
-        </div>
-
-        <div class="sanct-row sanct-row--flip">
-          <div class="sanct-media" data-reveal>
-            <img src="/images/uploads/flowformer-studio-3-4.jpg" alt="A member standing among the FlowFormer reformers in the walnut-lined flowhouse studio" loading="lazy">
-          </div>
-          <div class="sanct-copy" data-reveal>
-            <span class="eyebrow">the equipment</span>
-            <h3 class="sanct-h3">The FlowFormer.</h3>
-            <p>Every reformer class is taught on the FlowFormer — our custom reformer and the foundation of the Flowhouse Method, developed specifically for the way we teach. The studio holds ten of them, with matte-black frames, the flowhouse wordmark on the side rail, and overhead cable straps for long-lever upper-body work.</p>
-            <p>Alongside them, two barre walls — solid wood barres on minimal black hardware. One is for our Barre 45 classes, with fifteen spots; the other is for warmups and stretch.</p>
-            <p class="sanct-note">New to the reformer? Start with an Intro class — paced and cued for first-time movers, the place to learn the reformer before anything else.</p>
-            <a class="sanct-link" href="flowformer.html">Meet the FlowFormer <span aria-hidden="true">→</span></a>
-          </div>
-        </div>
-
-        <div class="sanct-row">
-          <div class="sanct-copy" data-reveal>
-            <span class="eyebrow">the experience</span>
-            <h3 class="sanct-h3">More than a workout.</h3>
-            <p>Warm walnut feature walls, large sphere pendant lighting, and a calm coastal palette — designed to slow you down the moment you walk in. Every class closes with a slow stretch and cool down, so you walk out taller than you came in.</p>
-            <p>Then stay. Grab a juice, chat with the community, and linger in the calm. The hour on the FlowFormer is the start of the ritual — not the end of it.</p>
-            <a class="btn btn--ghost sanct-cta" href="what-to-expect.html">What to expect</a>
-          </div>
-          <div class="sanct-media" data-reveal>
-            <img src="/images/uploads/Tezza-4146.JPG" alt="flowhouse members relaxing and talking on the reformers after class" loading="lazy">
-          </div>
+  <!-- 08 · MEET THE HOUSE — editorial lookbook. Instructors: content/home/house.yml -->
+  <section class="rd-house" id="meet-the-house" aria-labelledby="rd-house-title">
+    <div class="rd-wrap rd-house__head">
+      <div>
+        <p class="rd-eyebrow" data-rv>the lookbook</p>
+        <h2 id="rd-house-title" class="rd-display" data-rv>Meet the house.</h2>
+      </div>
+      <div class="rd-house__side">
+        <p data-rv>The people behind the movement.</p>
+        <div class="rd-house__nav">
+          <button type="button" class="rd-arrow" data-house-prev aria-label="Previous instructors">&larr;</button>
+          <button type="button" class="rd-arrow" data-house-next aria-label="Next instructors">&rarr;</button>
         </div>
       </div>
-    </section>
+    </div>
+    <div class="rd-house__rail" data-house-rail tabindex="0" aria-label="Instructor lookbook — scroll sideways">
+      <figure class="rd-look house-card">
+        <div class="rd-look__photo"><img src="/images/team/sam.jpg" alt="Sam, flowhouse Founder" loading="lazy"><span class="rd-look__no">1</span></div>
+        <figcaption>
+          <span class="rd-look__role">Founder</span>
+          <h3 class="rd-look__name">Sam</h3>
+          <p class="rd-look__classes">flowformer · flowbarre · Fusion · Reformer Yin · Intro</p>
+          <p class="rd-look__detail">Off the mat — the ocean, a good book, friends and family.</p>
+          <p class="rd-look__links"><a href="https://open.spotify.com/user/azt6cs2eihylfg05z1w55uhgf" target="_blank" rel="noopener">Playlist ↗</a><a href="https://www.instagram.com/samghabraa" target="_blank" rel="noopener">Instagram ↗</a></p>
+        </figcaption>
+      </figure>
+      <figure class="rd-look house-card">
+        <div class="rd-look__photo"><img src="/images/team/alexis.jpg" alt="Alexis, flowhouse Instructor" loading="lazy"><span class="rd-look__no">2</span></div>
+        <figcaption>
+          <span class="rd-look__role">Instructor</span>
+          <h3 class="rd-look__name">Alexis</h3>
+          <p class="rd-look__classes">flowformer</p>
+          <p class="rd-look__detail">Registered nurse with a deep appreciation for how the body moves.</p>
+          <p class="rd-look__links"><a href="https://open.spotify.com/user/alexisporohnavi" target="_blank" rel="noopener">Playlist ↗</a><a href="https://www.instagram.com/Alexisporohnavi" target="_blank" rel="noopener">Instagram ↗</a></p>
+        </figcaption>
+      </figure>
+      <figure class="rd-look house-card">
+        <div class="rd-look__photo"><img src="/images/team/brittany.jpg" alt="Brittany, flowhouse Instructor" loading="lazy"><span class="rd-look__no">3</span></div>
+        <figcaption>
+          <span class="rd-look__role">Instructor</span>
+          <h3 class="rd-look__name">Brittany</h3>
+          <p class="rd-look__classes">flowformer · Intro</p>
+          <p class="rd-look__detail">Former soccer and volleyball coach. Challenging flows, fun music.</p>
+          <p class="rd-look__links"><a href="https://open.spotify.com/user/brittcastig-us" target="_blank" rel="noopener">Playlist ↗</a><a href="https://www.instagram.com/__brittanycastiglione__" target="_blank" rel="noopener">Instagram ↗</a></p>
+        </figcaption>
+      </figure>
+      <figure class="rd-look house-card">
+        <div class="rd-look__photo"><img src="/images/team/hannah.jpg" alt="Hannah, flowhouse Instructor" loading="lazy"><span class="rd-look__no">4</span></div>
+        <figcaption>
+          <span class="rd-look__role">Instructor</span>
+          <h3 class="rd-look__name">Hannah</h3>
+          <p class="rd-look__classes">flowformer</p>
+          <p class="rd-look__detail">Obsessed with her son, cold brew, and Beyoncé.</p>
+          <p class="rd-look__links"><a href="https://www.instagram.com/hannahreginach" target="_blank" rel="noopener">Instagram ↗</a></p>
+        </figcaption>
+      </figure>
+      <figure class="rd-look house-card">
+        <div class="rd-look__photo"><img src="/images/team/jillian.jpg" alt="Jillian, flowhouse Instructor" loading="lazy"><span class="rd-look__no">5</span></div>
+        <figcaption>
+          <span class="rd-look__role">Instructor</span>
+          <h3 class="rd-look__name">Jillian</h3>
+          <p class="rd-look__classes">flowformer</p>
+          <p class="rd-look__detail">Pilates meets strength training — upbeat, challenging, approachable.</p>
+          <p class="rd-look__links"><a href="https://open.spotify.com/user/jilliancorsiglia" target="_blank" rel="noopener">Playlist ↗</a><a href="https://www.instagram.com/jilliancorsiglia" target="_blank" rel="noopener">Instagram ↗</a></p>
+        </figcaption>
+      </figure>
+      <figure class="rd-look house-card">
+        <div class="rd-look__photo"><img src="/images/team/lexi.jpg" alt="Lexi, flowhouse Instructor" loading="lazy"><span class="rd-look__no">6</span></div>
+        <figcaption>
+          <span class="rd-look__role">Instructor</span>
+          <h3 class="rd-look__name">Lexi</h3>
+          <p class="rd-look__classes">flowformer</p>
+          <p class="rd-look__detail">Good music and just the right amount of &quot;you've got one more.&quot;</p>
+          <p class="rd-look__links"><a href="https://open.spotify.com/user/227wtn6o67pyj63lxobee7zhq" target="_blank" rel="noopener">Playlist ↗</a><a href="https://www.instagram.com/lexiorf" target="_blank" rel="noopener">Instagram ↗</a></p>
+        </figcaption>
+      </figure>
+      <figure class="rd-look house-card">
+        <div class="rd-look__photo"><img src="/images/team/maggie.jpg" alt="Maggie, flowhouse Instructor" loading="lazy"><span class="rd-look__no">7</span></div>
+        <figcaption>
+          <span class="rd-look__role">Instructor</span>
+          <h3 class="rd-look__name">Maggie</h3>
+          <p class="rd-look__classes">flowformer</p>
+          <p class="rd-look__detail">Training for her first marathon.</p>
+          <p class="rd-look__links"><a href="https://www.instagram.com/_maggiemurphyyy" target="_blank" rel="noopener">Instagram ↗</a></p>
+        </figcaption>
+      </figure>
+      <figure class="rd-look house-card">
+        <div class="rd-look__photo"><img src="/images/team/meredith.jpg" alt="Meredith, flowhouse Instructor" loading="lazy"><span class="rd-look__no">8</span></div>
+        <figcaption>
+          <span class="rd-look__role">Instructor</span>
+          <h3 class="rd-look__name">Meredith</h3>
+          <p class="rd-look__classes">flowformer · Reformer Yin</p>
+          <p class="rd-look__detail">Rehoboth native, interior designer, three-time marathoner.</p>
+          <p class="rd-look__links"><a href="https://www.instagram.com/meredithlockwood" target="_blank" rel="noopener">Instagram ↗</a></p>
+        </figcaption>
+      </figure>
+      <figure class="rd-look house-card">
+        <div class="rd-look__photo"><img src="/images/team/tricia.jpg" alt="Tricia, flowhouse Instructor" loading="lazy"><span class="rd-look__no">9</span></div>
+        <figcaption>
+          <span class="rd-look__role">Instructor</span>
+          <h3 class="rd-look__name">Tricia</h3>
+          <p class="rd-look__classes">flowbarre</p>
+          <p class="rd-look__detail">Fashion stylist and yoga practitioner of 18 years.</p>
+          <p class="rd-look__links"><a href="https://open.spotify.com/user/tricia.irwin" target="_blank" rel="noopener">Playlist ↗</a><a href="https://www.instagram.com/_triciaelkins" target="_blank" rel="noopener">Instagram ↗</a></p>
+        </figcaption>
+      </figure>
+      <figure class="rd-look house-card">
+        <div class="rd-look__photo"><img src="/images/team/kayla.jpg" alt="Kayla, flowhouse Instructor" loading="lazy"><span class="rd-look__no">10</span></div>
+        <figcaption>
+          <span class="rd-look__role">Instructor</span>
+          <h3 class="rd-look__name">Kayla</h3>
+          <p class="rd-look__classes">flowbarre</p>
+          <p class="rd-look__detail">Intensity with intention — and always a 10/10 playlist.</p>
+          <p class="rd-look__links"><a href="https://open.spotify.com/user/31kqtepfoomovb2zxfv3lt6m3rwu" target="_blank" rel="noopener">Playlist ↗</a><a href="https://www.instagram.com/kaylaburkentine" target="_blank" rel="noopener">Instagram ↗</a></p>
+        </figcaption>
+      </figure>
+      <figure class="rd-look house-card">
+        <div class="rd-look__photo"><img src="/images/team/key.jpg" alt="Key, flowhouse Instructor" loading="lazy"><span class="rd-look__no">11</span></div>
+        <figcaption>
+          <span class="rd-look__role">Instructor</span>
+          <h3 class="rd-look__name">Key</h3>
+          <p class="rd-look__classes">flowformer</p>
+          <p class="rd-look__detail">Found Xformer Pilates in her late 30s — proof it's never too late.</p>
+          <p class="rd-look__links"><a href="https://open.spotify.com/user/k5wc55829kx5bipcf518xqls8" target="_blank" rel="noopener">Playlist ↗</a><a href="https://www.instagram.com/eastandlane" target="_blank" rel="noopener">Instagram ↗</a></p>
+        </figcaption>
+      </figure>
+      
+    </div>
+    <div class="rd-wrap rd-house__foot">
+      <a href="team.html" class="rd-link rd-link--lg">Meet the full team <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
 
-    <!-- 03a · NEW HERE? YOU'RE INVITED — first-timer offers, editorial invitation -->
-    <section class="invite" id="invited" aria-labelledby="invite-title">
-      <div class="container">
-        <header class="invite__head" data-reveal>
-          <h2 id="invite-title" class="invite__title">New here? <span class="serif-italic">You're invited.</span></h2>
-          <p class="invite__sub">Your place at the house is waiting.</p>
-        </header>
-        <div class="invite__cards">
-          <article class="invite-card" data-reveal>
-            <span class="invite-card__no">No. 01</span>
-            <h3 class="invite-card__title">The First Flow</h3>
-            <p class="invite-card__offer">First Class — $10</p>
-            <span class="invite-card__rule" aria-hidden="true"></span>
-            <p class="invite-card__body">A little introduction to your new favorite place.</p>
-            <a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14820" class="invite-card__btn">Book your first class</a>
-          </article>
-          <article class="invite-card" data-reveal>
-            <span class="invite-card__no">No. 02</span>
-            <h3 class="invite-card__title">Two Weeks at the House</h3>
-            <p class="invite-card__offer">14 Days Unlimited — $69</p>
-            <span class="invite-card__rule" aria-hidden="true"></span>
-            <p class="invite-card__body">Two weeks. Unlimited movement. Your new routine starts here.</p>
-            <a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14695" class="invite-card__btn">Start your two weeks</a>
-          </article>
+  <!-- 09 · BEYOND THE STUDIO — Education, On Demand, Flowwear -->
+  <section class="rd-beyond" id="beyond" aria-labelledby="rd-beyond-title">
+    <div class="rd-wrap">
+      <header class="rd-head">
+        <p class="rd-eyebrow" data-rv>beyond the studio</p>
+        <h2 id="rd-beyond-title" class="rd-display" data-rv>the house, <span class="serif-italic">extended.</span></h2>
+      </header>
+      <div class="rd-beyond__grid">
+        <article class="rd-tile rd-tile--1" data-rv>
+          <figure class="rd-tile__media"><img src="/images/uploads/flowformer-studio-3-4.jpg" alt="An instructor standing among the FlowFormers in the walnut-lined studio" loading="lazy"><span class="rd-tile__status">Coming soon</span></figure>
+          <p class="rd-tile__tag">Teacher training</p>
+          <h3 class="rd-tile__name">flowhouse education</h3>
+          <p class="rd-tile__body">The FlowFormer Method, taught to the next generation of instructors.</p>
+          <a href="teach.html" class="rd-link">Teach with us <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="rd-tile rd-tile--2" data-rv>
+          <figure class="rd-tile__media"><img src="/images/uploads/Tezza-1839.JPG" alt="A flowhouse member balancing a flowhouse mat overhead on the beach" loading="lazy"><span class="rd-tile__status">Coming soon</span></figure>
+          <p class="rd-tile__tag">Stream the method</p>
+          <h3 class="rd-tile__name">flowhouse on demand</h3>
+          <p class="rd-tile__body">flowhouse classes, wherever you are.</p>
           
-        </div>
-      </div>
-    </section>
-
-    <!-- 03b · APP DOWNLOAD — red band with phones (modeled on purebarre.com) -->
-    <section class="app-band-wrap" id="app">
-      <div class="app-band">
-        <div class="container app-band__inner">
-          <div class="app-band__copy" data-reveal>
-            <h2>Download <span class="serif-italic">our app</span></h2>
-            <p>Book classes, manage your membership, and stay connected — all in one place.</p>
-            <a href="https://apps.apple.com/app/flow-house/id6786468913" class="appstore-badge" target="_blank" rel="noopener" aria-label="Download the Flow House app on the App Store"><svg class="appstore-badge__logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a>
-          </div>
-          <div class="app-band__phones" aria-hidden="true">
-            <div class="app-phone app-phone--back"><img src="images/app/app-screen-achievements.jpg" alt=""></div>
-            <div class="app-phone app-phone--front"><img src="images/app/app-screen-schedule.jpg" alt=""></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 04 · THE MENU — class columns (modeled on thestokeoc.com/the-gym) -->
-    <section class="section section--soft" id="classes">
-      <div class="container">
-        <div class="menu-head" data-reveal>
-          <span class="eyebrow">our classes</span>
-          <h2>The menu.</h2>
-          <p>An elevated movement studio — a fusion of contemporary pilates and modern movement across reformer and barre, designed to support the body long-term through posture, alignment, mobility, core strength, and mind-body connection.</p>
-        </div>
-        <div class="menu-cols">
-          <article class="menu-col" data-reveal>
-            <h3>Intro</h3>
-            <p class="menu-col__tag">reformer · 50 min · your first class</p>
-            <p class="menu-col__bio">Learn the FlowFormer and the foundations of a flowhouse class from the ground up.</p>
-            <a class="menu-col__link" href="class-menu.html#intro">Learn more <span aria-hidden="true">→</span></a>
-          </article>
-          <article class="menu-col" data-reveal>
-            <h3>flowformer</h3>
-            <p class="menu-col__tag">reformer · 50 min · all levels</p>
-            <p class="menu-col__bio">The flagship reformer class — contemporary Pilates and modern strength, together.</p>
-            <a class="menu-col__link" href="class-menu.html#signature">Learn more <span aria-hidden="true">→</span></a>
-          </article>
-          <article class="menu-col" data-reveal>
-            <h3>flowbarre</h3>
-            <p class="menu-col__tag">barre · 45 min · all levels</p>
-            <p class="menu-col__bio">A modern barre class inspired by the original Lotte Berk method.</p>
-            <a class="menu-col__link" href="class-menu.html#barre">Learn more <span aria-hidden="true">→</span></a>
-          </article>
-          <article class="menu-col" data-reveal>
-            <h3>Fusion</h3>
-            <p class="menu-col__tag">barre + flowformer · 50 min</p>
-            <p class="menu-col__bio">The best of both worlds — Barre and FlowFormer in one full-body workout.</p>
-            <a class="menu-col__link" href="class-menu.html#fusion">Learn more <span aria-hidden="true">→</span></a>
-          </article>
-          <article class="menu-col" data-reveal>
-            <h3>Reformer Yin</h3>
-            <p class="menu-col__tag">reformer · 50 min · recovery</p>
-            <p class="menu-col__bio">A restorative reformer experience built on mobility, breath, and release.</p>
-            <a class="menu-col__link" href="class-menu.html#yin">Learn more <span aria-hidden="true">→</span></a>
-          </article>
-          
-        </div>
-        <div class="menu-ctas" data-reveal>
-          <a href="memberships.html" class="btn btn--ghost">Pricing</a>
-          <a href="schedule.html#book" class="btn btn--primary">Book a class</a>
-        </div>
+        </article>
+        <article class="rd-tile rd-tile--3" data-rv>
+          <figure class="rd-tile__media"><img src="/images/v4/merch-wrap-taupe.png" alt="A taupe flowhouse wrap top" loading="lazy"><span class="rd-tile__status">Shop merch</span></figure>
+          <p class="rd-tile__tag">Clothing + lifestyle</p>
+          <h3 class="rd-tile__name">flowwear</h3>
+          <p class="rd-tile__body">Pieces made for the studio and everything after.</p>
+          <a href="merch.html" class="rd-link">Shop flowwear <span aria-hidden="true">→</span></a>
+        </article>
         
       </div>
-    </section>
+      <nav class="rd-beyond__links" aria-label="More from flowhouse" data-rv>
+        <a href="private-events.html">Private events <span aria-hidden="true">↗</span></a><a href="gift-cards.html">Gift cards <span aria-hidden="true">↗</span></a><a href="franchising.html">Franchising <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </section>
 
+  <!-- INSTAGRAM STRIP — auto-scrolling photos linking to @myflowhouse -->
+  <section class="rd-ig" aria-label="flowhouse on Instagram">
+    <div class="rd-wrap rd-ig__head">
+      <p class="rd-eyebrow">follow along</p>
+      <a href="https://instagram.com/myflowhouse" target="_blank" rel="noopener" class="rd-link">@myflowhouse ↗</a>
+    </div>
+    <div class="ig-marquee">
+      <div class="ig-track">
+        <div class="ig-set"><a class="ig-tile" href="https://www.instagram.com/p/Dej5cUaxukA/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-01-Dej5cUaxukA.jpg" alt="flowhouse cork block and pilates balls" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DehH52qEYBN/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-02-DehH52qEYBN.jpg" alt="First timers: 2 weeks unlimited for $69" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DeE_4ThRkir/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-03-DeE_4ThRkir.jpg" alt="The flowhouse storefront in Rehoboth Beach" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/Dd9laAKsqqR/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-04-Dd9laAKsqqR.jpg" alt="First class $10 — flowhouse on a vintage TV" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/Dd2Dcf-lkBn/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-05-Dd2Dcf-lkBn.jpg" alt="Clients at the barre in the flowhouse studio" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdrPHVkkdEL/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-06-DdrPHVkkdEL.jpg" alt="Life at the house lately — clients at the barre" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdZQ0F-RWAI/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-07-DdZQ0F-RWAI.jpg" alt="The flowhouse wordmark" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdXBkXYMqvb/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-08-DdXBkXYMqvb.jpg" alt="flowhouse window sign: reformer, high intensity, barre, yin + restore" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdUI9XwRQyx/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-09-DdUI9XwRQyx.jpg" alt="Celebrating two weeks of flowhouse in the studio" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdMlt_JkSgc/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-10-DdMlt_JkSgc.jpg" alt="FlowFormers lined up in the studio" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/Dc59C9eRSI3/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-11-Dc59C9eRSI3.jpg" alt="The post-class ritual with Pressed Juicery" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DczhLkqtydM/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-12-DczhLkqtydM.jpg" alt="The flowhouse wordmark on the studio wall" loading="lazy"></a></div>
+        <div class="ig-set" aria-hidden="true"><a class="ig-tile" href="https://www.instagram.com/p/Dej5cUaxukA/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-01-Dej5cUaxukA.jpg" alt="flowhouse cork block and pilates balls" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DehH52qEYBN/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-02-DehH52qEYBN.jpg" alt="First timers: 2 weeks unlimited for $69" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DeE_4ThRkir/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-03-DeE_4ThRkir.jpg" alt="The flowhouse storefront in Rehoboth Beach" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/Dd9laAKsqqR/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-04-Dd9laAKsqqR.jpg" alt="First class $10 — flowhouse on a vintage TV" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/Dd2Dcf-lkBn/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-05-Dd2Dcf-lkBn.jpg" alt="Clients at the barre in the flowhouse studio" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdrPHVkkdEL/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-06-DdrPHVkkdEL.jpg" alt="Life at the house lately — clients at the barre" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdZQ0F-RWAI/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-07-DdZQ0F-RWAI.jpg" alt="The flowhouse wordmark" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdXBkXYMqvb/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-08-DdXBkXYMqvb.jpg" alt="flowhouse window sign: reformer, high intensity, barre, yin + restore" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdUI9XwRQyx/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-09-DdUI9XwRQyx.jpg" alt="Celebrating two weeks of flowhouse in the studio" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdMlt_JkSgc/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-10-DdMlt_JkSgc.jpg" alt="FlowFormers lined up in the studio" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/Dc59C9eRSI3/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-11-Dc59C9eRSI3.jpg" alt="The post-class ritual with Pressed Juicery" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DczhLkqtydM/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-12-DczhLkqtydM.jpg" alt="The flowhouse wordmark on the studio wall" loading="lazy"></a></div>
+      </div>
+    </div>
+  </section>
 
-    <!-- 04a · MEET THE HOUSE — editorial instructor gallery -->
-    <section class="house" id="meet-the-house" aria-labelledby="house-title">
-      <div class="container house__head" data-reveal>
-        <div>
-          <h2 id="house-title" class="house__title">Meet the house.</h2>
-          <p class="house__sub">The people behind the movement.</p>
-        </div>
-        <div class="house__nav">
-          <button type="button" class="house__arrow" data-house-prev aria-label="Previous instructors">&larr;</button>
-          <button type="button" class="house__arrow" data-house-next aria-label="Next instructors">&rarr;</button>
-        </div>
-      </div>
-      <div class="house__rail" data-house-rail tabindex="0" aria-label="Instructor gallery — scroll sideways">
-        <figure class="house-card">
-          <div class="house-card__photo"><img src="/images/team/sam.jpg" alt="Sam, flowhouse Founder" loading="lazy"><span class="house-card__index">1</span></div>
-          <figcaption>
-            <span class="house-card__role">Founder</span>
-            <h3 class="house-card__name">Sam</h3>
-            <p class="house-card__classes">Signature · Barre · Fusion · Reformer Yin · Intro</p>
-            <p class="house-card__detail">Off the mat — the ocean, a good book, friends and family.</p>
-            
-            <p class="house-card__links"><a href="https://open.spotify.com/user/azt6cs2eihylfg05z1w55uhgf" target="_blank" rel="noopener">Her playlist ↗</a><a href="https://www.instagram.com/samghabraa" target="_blank" rel="noopener">Instagram ↗</a></p>
-          </figcaption>
-        </figure>
-        <figure class="house-card">
-          <div class="house-card__photo"><img src="/images/team/alexis.jpg" alt="Alexis, flowhouse Instructor" loading="lazy"><span class="house-card__index">2</span></div>
-          <figcaption>
-            <span class="house-card__role">Instructor</span>
-            <h3 class="house-card__name">Alexis</h3>
-            <p class="house-card__classes">Signature</p>
-            <p class="house-card__detail">Registered nurse with a deep appreciation for how the body moves.</p>
-            
-            <p class="house-card__links"><a href="https://open.spotify.com/user/alexisporohnavi" target="_blank" rel="noopener">Her playlist ↗</a><a href="https://www.instagram.com/Alexisporohnavi" target="_blank" rel="noopener">Instagram ↗</a></p>
-          </figcaption>
-        </figure>
-        <figure class="house-card">
-          <div class="house-card__photo"><img src="/images/team/brittany.jpg" alt="Brittany, flowhouse Instructor" loading="lazy"><span class="house-card__index">3</span></div>
-          <figcaption>
-            <span class="house-card__role">Instructor</span>
-            <h3 class="house-card__name">Brittany</h3>
-            <p class="house-card__classes">Signature · Intro</p>
-            <p class="house-card__detail">Former soccer and volleyball coach. Challenging flows, fun music.</p>
-            
-            <p class="house-card__links"><a href="https://open.spotify.com/user/brittcastig-us" target="_blank" rel="noopener">Her playlist ↗</a><a href="https://www.instagram.com/__brittanycastiglione__" target="_blank" rel="noopener">Instagram ↗</a></p>
-          </figcaption>
-        </figure>
-        <figure class="house-card">
-          <div class="house-card__photo"><img src="/images/team/hannah.jpg" alt="Hannah, flowhouse Instructor" loading="lazy"><span class="house-card__index">4</span></div>
-          <figcaption>
-            <span class="house-card__role">Instructor</span>
-            <h3 class="house-card__name">Hannah</h3>
-            <p class="house-card__classes">Signature</p>
-            <p class="house-card__detail">Obsessed with her son, cold brew, and Beyoncé.</p>
-            
-            <p class="house-card__links"><a href="https://www.instagram.com/hannahreginach" target="_blank" rel="noopener">Instagram ↗</a></p>
-          </figcaption>
-        </figure>
-        <figure class="house-card">
-          <div class="house-card__photo"><img src="/images/team/jillian.jpg" alt="Jillian, flowhouse Instructor" loading="lazy"><span class="house-card__index">5</span></div>
-          <figcaption>
-            <span class="house-card__role">Instructor</span>
-            <h3 class="house-card__name">Jillian</h3>
-            <p class="house-card__classes">Signature</p>
-            <p class="house-card__detail">Pilates meets strength training — upbeat, challenging, approachable.</p>
-            
-            <p class="house-card__links"><a href="https://open.spotify.com/user/jilliancorsiglia" target="_blank" rel="noopener">Her playlist ↗</a><a href="https://www.instagram.com/jilliancorsiglia" target="_blank" rel="noopener">Instagram ↗</a></p>
-          </figcaption>
-        </figure>
-        <figure class="house-card">
-          <div class="house-card__photo"><img src="/images/team/lexi.jpg" alt="Lexi, flowhouse Instructor" loading="lazy"><span class="house-card__index">6</span></div>
-          <figcaption>
-            <span class="house-card__role">Instructor</span>
-            <h3 class="house-card__name">Lexi</h3>
-            <p class="house-card__classes">Signature</p>
-            <p class="house-card__detail">Good music and just the right amount of &quot;you've got one more.&quot;</p>
-            
-            <p class="house-card__links"><a href="https://open.spotify.com/user/227wtn6o67pyj63lxobee7zhq" target="_blank" rel="noopener">Her playlist ↗</a><a href="https://www.instagram.com/lexiorf" target="_blank" rel="noopener">Instagram ↗</a></p>
-          </figcaption>
-        </figure>
-        <figure class="house-card">
-          <div class="house-card__photo"><img src="/images/team/maggie.jpg" alt="Maggie, flowhouse Instructor" loading="lazy"><span class="house-card__index">7</span></div>
-          <figcaption>
-            <span class="house-card__role">Instructor</span>
-            <h3 class="house-card__name">Maggie</h3>
-            <p class="house-card__classes">Signature</p>
-            <p class="house-card__detail">Training for her first marathon.</p>
-            
-            <p class="house-card__links"><a href="https://www.instagram.com/_maggiemurphyyy" target="_blank" rel="noopener">Instagram ↗</a></p>
-          </figcaption>
-        </figure>
-        <figure class="house-card">
-          <div class="house-card__photo"><img src="/images/team/meredith.jpg" alt="Meredith, flowhouse Instructor" loading="lazy"><span class="house-card__index">8</span></div>
-          <figcaption>
-            <span class="house-card__role">Instructor</span>
-            <h3 class="house-card__name">Meredith</h3>
-            <p class="house-card__classes">Signature · Reformer Yin</p>
-            <p class="house-card__detail">Rehoboth native, interior designer, three-time marathoner.</p>
-            
-            <p class="house-card__links"><a href="https://www.instagram.com/meredithlockwood" target="_blank" rel="noopener">Instagram ↗</a></p>
-          </figcaption>
-        </figure>
-        <figure class="house-card">
-          <div class="house-card__photo"><img src="/images/team/tricia.jpg" alt="Tricia, flowhouse Instructor" loading="lazy"><span class="house-card__index">9</span></div>
-          <figcaption>
-            <span class="house-card__role">Instructor</span>
-            <h3 class="house-card__name">Tricia</h3>
-            <p class="house-card__classes">Barre</p>
-            <p class="house-card__detail">Fashion stylist and yoga practitioner of 18 years.</p>
-            
-            <p class="house-card__links"><a href="https://open.spotify.com/user/tricia.irwin" target="_blank" rel="noopener">Her playlist ↗</a><a href="https://www.instagram.com/_triciaelkins" target="_blank" rel="noopener">Instagram ↗</a></p>
-          </figcaption>
-        </figure>
-        <figure class="house-card">
-          <div class="house-card__photo"><img src="/images/team/kayla.jpg" alt="Kayla, flowhouse Instructor" loading="lazy"><span class="house-card__index">10</span></div>
-          <figcaption>
-            <span class="house-card__role">Instructor</span>
-            <h3 class="house-card__name">Kayla</h3>
-            <p class="house-card__classes">Barre</p>
-            <p class="house-card__detail">Intensity with intention — and always a 10/10 playlist.</p>
-            
-            <p class="house-card__links"><a href="https://open.spotify.com/user/31kqtepfoomovb2zxfv3lt6m3rwu" target="_blank" rel="noopener">Her playlist ↗</a><a href="https://www.instagram.com/kaylaburkentine" target="_blank" rel="noopener">Instagram ↗</a></p>
-          </figcaption>
-        </figure>
-        <figure class="house-card">
-          <div class="house-card__photo"><img src="/images/team/key.jpg" alt="Key, flowhouse Instructor" loading="lazy"><span class="house-card__index">11</span></div>
-          <figcaption>
-            <span class="house-card__role">Instructor</span>
-            <h3 class="house-card__name">Key</h3>
-            <p class="house-card__classes">Signature</p>
-            <p class="house-card__detail">Found Xformer Pilates in her late 30s — proof it's never too late.</p>
-            
-            <p class="house-card__links"><a href="https://open.spotify.com/user/k5wc55829kx5bipcf518xqls8" target="_blank" rel="noopener">Her playlist ↗</a><a href="https://www.instagram.com/eastandlane" target="_blank" rel="noopener">Instagram ↗</a></p>
-          </figcaption>
-        </figure>
-        
-      </div>
-      <div class="container house__foot" data-reveal>
-        <a href="team.html" class="house__more">Meet the full team <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
+</main>
 
-    <!-- PRIVATE EVENTS teaser — copy: content/home/private.yml -->
-    <section class="home-private" id="private-events" aria-labelledby="hp-title">
-      <div class="container home-private__grid">
-        <div class="home-private__copy">
-          <span class="home-private__eyebrow" data-reveal>Private affairs at flowhouse.</span>
-          <h2 id="hp-title" class="home-private__title" data-reveal>some things are better when the house is yours.</h2>
-          <p class="home-private__body" data-reveal>Private flows, good company, and a little something to celebrate.</p>
-          <a href="private-events.html" class="pe-btn" data-reveal>Explore private events <span aria-hidden="true">↗</span></a>
-        </div>
-        <figure class="home-private__media" data-reveal><img src="/images/uploads/private-events-home.jpg" alt="A group of friends relaxing and chatting on the FlowFormer reformers after class." loading="lazy"></figure>
+<!-- FOOTER -->
+<footer class="rd-foot">
+  <div class="rd-wrap">
+    <div class="rd-foot__top">
+      <div class="rd-foot__news">
+        <p class="rd-eyebrow">the flowhouse edit</p>
+        <h2 class="rd-h3">Join the house list.</h2>
+        <p>Class news, new formats and first looks. One email a month, max.</p>
+        <form class="rd-foot__form" action="https://formspree.io/f/xnjyngdw" method="POST" data-fh-form novalidate>
+          <input type="hidden" name="form" value="Homepage footer sign-up">
+          <input type="hidden" name="_subject" value="New flowhouse newsletter sign-up">
+          <label class="sr-only" for="rd-foot-email">Email</label>
+          <input id="rd-foot-email" type="email" name="email" placeholder="Email address" autocomplete="email" required>
+          <button type="submit">Sign up</button>
+          <p class="rd-foot__err" data-fh-error hidden>That didn’t go through. Check your email address, or write to us at info@flowhouserb.com.</p>
+        </form>
+        <a href="https://apps.apple.com/app/flow-house/id6786468913" class="rd-foot__app" target="_blank" rel="noopener">Download the app ↗</a>
       </div>
-    </section>
-
-    <!-- FRANCHISING band — copy: content/home/franchise.yml -->
-    <section class="home-franchise" id="franchising" aria-labelledby="hf-title">
-      <div class="home-franchise__media" data-reveal>
-        <img src="/images/uploads/franchise-studio.jpg" alt="The flowhouse studio interior — warm walnut walls and custom FlowFormer reformers under soft pendant light." loading="lazy">
+      <div class="rd-foot__col">
+        <h3>Visit</h3>
+        <p>18585 Coastal Highway, Unit 22 · Rehoboth Beach, DE 19971</p>
+        <a href="tel:+13022174299">(302) 217-4299</a>
+        <a href="mailto:info@flowhouserb.com">info@flowhouserb.com</a>
+        <a href="https://instagram.com/myflowhouse" target="_blank" rel="noopener">@myflowhouse</a>
       </div>
-      <div class="home-franchise__copy">
-        <div class="home-franchise__top" data-reveal>
-          <span class="home-franchise__eyebrow">franchising</span>
-          <span class="home-franchise__badge">In development</span>
-        </div>
-        <h2 id="hf-title" class="home-franchise__title" data-reveal>A movement brand designed to <em>travel beautifully.</em></h2>
-        <p class="home-franchise__body" data-reveal>From a single coastal studio to a brand built for thoughtful expansion. Every system — the FlowFormer, the method, the design language, the member experience — was created to be repeatable without losing what makes it feel personal.</p>
-        <dl class="home-franchise__stats" data-reveal>
-          <div><dt>1</dt><dd>Flagship studio · Rehoboth Beach</dd></div>
-          <div><dt>3</dt><dd>Modalities — reformer, barre, yin</dd></div>
-          <div><dt>100%</dt><dd>Proprietary equipment &amp; method</dd></div>
-          
-        </dl>
-        <div class="home-franchise__actions" data-reveal>
-          <a href="franchising.html" class="home-franchise__btn">Explore franchising</a>
-          <a href="mailto:info@flowhouserb.com" class="home-franchise__mail">Franchise inquiries · info@flowhouserb.com</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 04b · INSTAGRAM STRIP — auto-scrolling photos linking to @myflowhouse -->
-    <section class="section ig-strip" aria-label="flowhouse on Instagram">
-      <div class="container ig-strip__head" data-reveal>
-        <span class="eyebrow">follow along</span>
-        <h2>Find us on Instagram <span class="serif-italic">@myflowhouse</span></h2>
-      </div>
-      <div class="ig-marquee">
-        <div class="ig-track">
-          <div class="ig-set"><a class="ig-tile" href="https://www.instagram.com/p/Dej5cUaxukA/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-01-Dej5cUaxukA.jpg" alt="flowhouse cork block and pilates balls" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DehH52qEYBN/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-02-DehH52qEYBN.jpg" alt="First timers: 2 weeks unlimited for $69" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DeE_4ThRkir/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-03-DeE_4ThRkir.jpg" alt="The flowhouse storefront in Rehoboth Beach" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/Dd9laAKsqqR/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-04-Dd9laAKsqqR.jpg" alt="First class $10 — flowhouse on a vintage TV" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/Dd2Dcf-lkBn/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-05-Dd2Dcf-lkBn.jpg" alt="Clients at the barre in the flowhouse studio" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdrPHVkkdEL/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-06-DdrPHVkkdEL.jpg" alt="Life at the house lately — clients at the barre" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdZQ0F-RWAI/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-07-DdZQ0F-RWAI.jpg" alt="The flowhouse wordmark" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdXBkXYMqvb/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-08-DdXBkXYMqvb.jpg" alt="flowhouse window sign: reformer, high intensity, barre, yin + restore" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdUI9XwRQyx/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-09-DdUI9XwRQyx.jpg" alt="Celebrating two weeks of flowhouse in the studio" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdMlt_JkSgc/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-10-DdMlt_JkSgc.jpg" alt="FlowFormers lined up in the studio" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/Dc59C9eRSI3/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-11-Dc59C9eRSI3.jpg" alt="The post-class ritual with Pressed Juicery" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DczhLkqtydM/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-12-DczhLkqtydM.jpg" alt="The flowhouse wordmark on the studio wall" loading="lazy"></a></div>
-          <div class="ig-set" aria-hidden="true"><a class="ig-tile" href="https://www.instagram.com/p/Dej5cUaxukA/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-01-Dej5cUaxukA.jpg" alt="flowhouse cork block and pilates balls" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DehH52qEYBN/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-02-DehH52qEYBN.jpg" alt="First timers: 2 weeks unlimited for $69" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DeE_4ThRkir/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-03-DeE_4ThRkir.jpg" alt="The flowhouse storefront in Rehoboth Beach" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/Dd9laAKsqqR/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-04-Dd9laAKsqqR.jpg" alt="First class $10 — flowhouse on a vintage TV" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/Dd2Dcf-lkBn/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-05-Dd2Dcf-lkBn.jpg" alt="Clients at the barre in the flowhouse studio" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdrPHVkkdEL/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-06-DdrPHVkkdEL.jpg" alt="Life at the house lately — clients at the barre" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdZQ0F-RWAI/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-07-DdZQ0F-RWAI.jpg" alt="The flowhouse wordmark" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdXBkXYMqvb/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-08-DdXBkXYMqvb.jpg" alt="flowhouse window sign: reformer, high intensity, barre, yin + restore" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdUI9XwRQyx/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-09-DdUI9XwRQyx.jpg" alt="Celebrating two weeks of flowhouse in the studio" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DdMlt_JkSgc/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-10-DdMlt_JkSgc.jpg" alt="FlowFormers lined up in the studio" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/Dc59C9eRSI3/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-11-Dc59C9eRSI3.jpg" alt="The post-class ritual with Pressed Juicery" loading="lazy"></a><a class="ig-tile" href="https://www.instagram.com/p/DczhLkqtydM/" target="_blank" rel="noopener" tabindex="-1"><img src="/images/ig/ig-12-DczhLkqtydM.jpg" alt="The flowhouse wordmark on the studio wall" loading="lazy"></a></div>
-        </div>
-      </div>
-      <div class="container ig-strip__cta">
-        <a href="https://instagram.com/myflowhouse" class="btn btn--ghost" target="_blank" rel="noopener">Follow @myflowhouse</a>
-      </div>
-    </section>
-
-    <!-- 05 · CLOSING CTA (modeled on solidcore.co) -->
-    <section class="section home-close">
-      <div class="container" data-reveal>
-        <h2>Find your flow.</h2>
-        <p>Your first class is waiting. Ready to begin?</p>
-        <a href="schedule.html#book" class="btn btn--primary">Book a class</a>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-col footer-col--brand">
-        <span class="wordmark">flowhouse</span>
-        <p style="margin-top:1.25rem; max-width: 42ch; color: rgba(249,245,240,0.7);">A coastal movement sanctuary. Contemporary reformer pilates and barre — opening September 1 in Rehoboth Beach.</p>
-        <p style="margin-top: 1.25rem; font-size: 0.85rem; color: rgba(249,245,240,0.6);">18585 Coastal Highway, Unit 22 · Rehoboth Beach, DE 19971</p>
-      </div>
-      <div class="footer-col">
-        <h5>Studio</h5>
+      <div class="rd-foot__col">
+        <h3>Studio</h3>
         <a href="about.html">About</a>
         <a href="studio.html">The studio</a>
-        <a href="new-here.html">New here</a>
         <a href="class-menu.html">The workout</a>
-        <a href="class-menu.html#flowformer">The FlowFormer</a>
+        <a href="flowformer.html">The FlowFormer</a>
         <a href="reformer-yin.html">Reformer Yin</a>
+        <a href="team.html">Team</a>
       </div>
-      <div class="footer-col">
-        <h5>Visit</h5>
-        <a href="schedule.html">Schedule &amp; booking</a>
+      <div class="rd-foot__col">
+        <h3>Book</h3>
+        <a href="schedule.html#book">Schedule &amp; booking</a>
         <a href="memberships.html">Memberships</a>
+        <a href="new-here.html">New here</a>
         <a href="gift-cards.html">Gift cards</a>
         <a href="private-events.html">Private events</a>
-        <a href="team.html">Team</a>
         <a href="franchising.html">Franchising</a>
-        <a href="schedule.html#book">Book a class</a>
-      </div>
-      <div class="footer-col">
-        <h5>Connect</h5>
-        <a href="https://instagram.com/myflowhouse" target="_blank" rel="noopener">@myflowhouse</a>
-        <a href="mailto:info@flowhouserb.com">info@flowhouserb.com</a>
-        <a href="tel:+13022174299">(302) 217-4299</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="sms-terms.html">SMS Terms</a>
-        <a href="policies.html">Studio Policies</a>
+        <a href="account.html">Login</a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 flowhouse · Rehoboth Beach, DE</span>
-      <span>Opening September 1.</span>
-    </div>
+  </div>
+  <p class="rd-foot__statement" aria-label="find your flow."><span>find your</span> <em>flow.</em></p>
+  <div class="rd-wrap rd-foot__bottom">
+    <span>© 2026 flowhouse · Rehoboth Beach, DE</span>
+    <nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="sms-terms.html">SMS Terms</a><a href="policies.html">Studio Policies</a></nav>
   </div>
 </footer>
 
@@ -571,20 +670,158 @@
 </script>
 
 <script src="js/site.js?v=5"></script>
+<script src="js/rd.js?v=1"></script>
+<!-- Mariana Tek Web Integrations loader (tenant: flowhouse) -->
 <script>
-  // Meet the House — arrow buttons scroll the gallery by one card
   (function () {
-    var rail = document.querySelector('[data-house-rail]');
-    if (!rail) return;
-    function step(dir) {
-      var card = rail.querySelector('.house-card');
-      var w = card ? card.getBoundingClientRect().width + parseFloat(getComputedStyle(rail).columnGap || 0) : 320;
-      rail.scrollBy({ left: dir * w, behavior: 'smooth' });
+    var TENANT_NAME = 'flowhouse';
+
+    var d = document;
+    var sA = ['polyfills', 'js'];
+
+    for (var i = 0; i < sA.length; i++) {
+      var s = d.createElement('script');
+      s.src = 'https://' + TENANT_NAME + '.marianaiframes.com/' + sA[i];
+      s.setAttribute('data-timestamp', +new Date());
+      (d.head || d.body).appendChild(s);
     }
-    var p = document.querySelector('[data-house-prev]'), n = document.querySelector('[data-house-next]');
-    if (p) p.addEventListener('click', function () { step(-1); });
-    if (n) n.addEventListener('click', function () { step(1); });
   })();
 </script>
+<noscript>
+  Please enable JavaScript to view the
+  <a href="https://marianatek.com/?ref_noscript" rel="nofollow">
+    Web Integrations by Mariana Tek.
+  </a>
+</noscript>
+
+<!-- Pre-launch placeholder: shows a polished on-brand message ONLY while a
+     container is still showing our own loading state and Mariana Tek has not
+     touched it. Once the MT tenant is live, MT renders its own UI (schedule,
+     empty-state, login, buy, etc.) and we must NEVER overwrite it — including
+     MT's own "no classes scheduled" empty state.
+
+     Opt-out: add data-mariana-no-fallback to a container (or data-fh-no-fallback
+     on <body>) to permanently disable the placeholder for that container/page. -->
+<script>
+  (function () {
+    // Hard opt-out at the page level (used on the Schedule page).
+    if (document.body && document.body.hasAttribute('data-fh-no-fallback')) return;
+
+    function mtHasRendered(container) {
+      // Mariana Tek is considered "in control" the moment it injects ANY of its
+      // own DOM into the container. This covers the live schedule, the buy page,
+      // the account/login UI, AND the legitimate "no classes scheduled" empty
+      // state — all of which we must leave alone.
+      if (!container) return false;
+      // 1) Any MT-authored element (classes/attributes are namespaced with "mariana").
+      if (container.querySelector(
+            'iframe,[class*="mariana"],[class*="Mariana"],[id*="mariana"],[data-mariana-app],[class*="mt-"]:not(.mt-fallback)'
+          )) return true;
+      // 2) Any real child element other than our own loading/fallback scaffold.
+      var kids = container.children;
+      for (var i = 0; i < kids.length; i++) {
+        var el = kids[i];
+        if (el.classList && (el.classList.contains('mt-fallback'))) continue;
+        // our initial markup is a single .mt-fallback wrapper; anything else = MT.
+        if (el.querySelector && el.querySelector('.mt-loading')) continue;
+        return true;
+      }
+      return false;
+    }
+
+    function applyPlaceholder() {
+      var containers = document.querySelectorAll('[data-mariana-integrations]');
+      containers.forEach(function (c) {
+        if (c.getAttribute('data-fh-fallback') === 'done') return;
+        // Per-container opt-out.
+        if (c.hasAttribute('data-mariana-no-fallback')) return;
+        // If MT has rendered anything (incl. its empty state), never overwrite.
+        if (mtHasRendered(c)) return;
+        c.setAttribute('data-fh-fallback', 'done');
+        var path = c.getAttribute('data-mariana-integrations') || '';
+        var heading = 'Booking is open.';
+        var body = 'Our full class schedule is live. Book your spot anytime.';
+        if (path.indexOf('account') > -1) {
+          heading = 'Manage your account.';
+          body = 'Member accounts are ready whenever you need them.';
+        } else if (path.indexOf('membership') > -1 || path.indexOf('buy') > -1) {
+          heading = 'Memberships and packages.';
+          body = 'Explore memberships, class packages, and intro offers anytime.';
+        }
+        c.innerHTML =
+          '<div class="mt-fallback">' +
+            '<span class="eyebrow">now booking</span>' +
+            '<h3 class="h4" style="margin:0.4rem 0;">' + heading + '</h3>' +
+            '<p class="text-sm" style="max-width:46ch;">' + body + '</p>' +
+            '<div style="display:flex;gap:0.6rem;flex-wrap:wrap;justify-content:center;margin-top:0.5rem;">' +
+              '<a href="schedule.html#book" class="btn btn--primary btn--sm">Book a class</a>' +
+              '<a href="https://flowhouse.marianatek.com" target="_blank" rel="noopener" class="btn btn--ghost btn--sm">Open booking</a>' +
+            '</div>' +
+          '</div>';
+      });
+    }
+
+    // Check once after MT has had time to load. We DO NOT re-run on a second
+    // timer, so we can never clobber a widget that rendered late or that swaps
+    // its internal view (e.g. schedule -> empty state) after first paint.
+    setTimeout(applyPlaceholder, 6000);
+  })();
+</script>
+
+<!-- Once Mariana Tek injects its real widget, MT renders it as a SIBLING of our
+     "Loading…" placeholder rather than replacing it (so both show, leaving the
+     loading text + empty whitespace above the real form). This observer hides
+     our placeholder the moment MT's own DOM appears, and collapses the reserved
+     min-height so there's no leftover gap. Functionality is untouched — we only
+     hide OUR scaffold, never anything Mariana renders. -->
+<script>
+  (function () {
+    var MT_RENDERED = 'iframe,[class*="mariana"],[class*="Mariana"],[id*="mariana"],[data-mariana-app],[class*="mt-"]:not(.mt-fallback):not(.mt-loading)';
+
+    function tidy(container) {
+      if (!container) return false;
+      // Has MT injected any of its own DOM into this container yet?
+      if (!container.querySelector(MT_RENDERED)) return false;
+      // Yes — hide our loading/placeholder scaffold and drop the reserved height.
+      var scaffolds = container.querySelectorAll('.mt-fallback');
+      for (var i = 0; i < scaffolds.length; i++) {
+        scaffolds[i].style.display = 'none';
+      }
+      container.style.minHeight = '0';
+      var wrap = container.closest ? container.closest('.mt-embed-wrap') : null;
+      if (wrap) wrap.style.minHeight = '0';
+      return true;
+    }
+
+    function tidyAll() {
+      var done = true;
+      document.querySelectorAll('[data-mariana-integrations]').forEach(function (c) {
+        if (c.getAttribute('data-fh-tidied') === '1') return;
+        if (tidy(c)) { c.setAttribute('data-fh-tidied', '1'); }
+        else { done = false; }
+      });
+      return done;
+    }
+
+    // Watch for MT injecting its widget (it can arrive at any time after load).
+    if ('MutationObserver' in window) {
+      var obs = new MutationObserver(function () { if (tidyAll()) { /* keep watching others */ } });
+      document.querySelectorAll('[data-mariana-integrations]').forEach(function (c) {
+        obs.observe(c, { childList: true, subtree: true });
+      });
+      // Stop observing after a reasonable window to avoid a lingering observer.
+      setTimeout(function () { obs.disconnect(); }, 30000);
+    }
+    // Also poll as a fallback for browsers/edge cases the observer misses.
+    var ticks = 0;
+    var poll = setInterval(function () {
+      ticks++;
+      if (tidyAll() || ticks > 30) clearInterval(poll);
+    }, 500);
+    // And run once immediately in case MT was already present.
+    tidyAll();
+  })();
+</script>
+
 </body>
 </html>

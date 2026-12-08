@@ -10,7 +10,7 @@ instructors:
   - name: Sam
     role: Founder
     image: /images/team/sam.jpg
-    classes: Signature · Barre · Fusion · Reformer Yin · Intro
+    classes: flowformer · flowbarre · Fusion · Reformer Yin · Intro
     detail: Off the mat — the ocean, a good book, friends and family.
     now_playing: ""
     playlist: "https://open.spotify.com/user/azt6cs2eihylfg05z1w55uhgf"
@@ -18,7 +18,7 @@ instructors:
   - name: Alexis
     role: Instructor
     image: /images/team/alexis.jpg
-    classes: Signature
+    classes: flowformer
     detail: Registered nurse with a deep appreciation for how the body moves.
     now_playing: ""
     playlist: "https://open.spotify.com/user/alexisporohnavi"
@@ -26,7 +26,7 @@ instructors:
   - name: Brittany
     role: Instructor
     image: /images/team/brittany.jpg
-    classes: Signature · Intro
+    classes: flowformer · Intro
     detail: Former soccer and volleyball coach. Challenging flows, fun music.
     now_playing: ""
     playlist: "https://open.spotify.com/user/brittcastig-us"
@@ -34,7 +34,7 @@ instructors:
   - name: Hannah
     role: Instructor
     image: /images/team/hannah.jpg
-    classes: Signature
+    classes: flowformer
     detail: Obsessed with her son, cold brew, and Beyoncé.
     now_playing: ""
     playlist: ""
@@ -42,7 +42,7 @@ instructors:
   - name: Jillian
     role: Instructor
     image: /images/team/jillian.jpg
-    classes: Signature
+    classes: flowformer
     detail: Pilates meets strength training — upbeat, challenging, approachable.
     now_playing: ""
     playlist: "https://open.spotify.com/user/jilliancorsiglia"
@@ -50,7 +50,7 @@ instructors:
   - name: Lexi
     role: Instructor
     image: /images/team/lexi.jpg
-    classes: Signature
+    classes: flowformer
     detail: Good music and just the right amount of "you've got one more."
     now_playing: ""
     playlist: "https://open.spotify.com/user/227wtn6o67pyj63lxobee7zhq"
@@ -58,7 +58,7 @@ instructors:
   - name: Maggie
     role: Instructor
     image: /images/team/maggie.jpg
-    classes: Signature
+    classes: flowformer
     detail: Training for her first marathon.
     now_playing: ""
     playlist: ""
@@ -66,7 +66,7 @@ instructors:
   - name: Meredith
     role: Instructor
     image: /images/team/meredith.jpg
-    classes: Signature · Reformer Yin
+    classes: flowformer · Reformer Yin
     detail: Rehoboth native, interior designer, three-time marathoner.
     now_playing: ""
     playlist: ""
@@ -74,7 +74,7 @@ instructors:
   - name: Tricia
     role: Instructor
     image: /images/team/tricia.jpg
-    classes: Barre
+    classes: flowbarre
     detail: Fashion stylist and yoga practitioner of 18 years.
     now_playing: ""
     playlist: "https://open.spotify.com/user/tricia.irwin"
@@ -82,7 +82,7 @@ instructors:
   - name: Kayla
     role: Instructor
     image: /images/team/kayla.jpg
-    classes: Barre
+    classes: flowbarre
     detail: Intensity with intention — and always a 10/10 playlist.
     now_playing: ""
     playlist: "https://open.spotify.com/user/31kqtepfoomovb2zxfv3lt6m3rwu"
@@ -90,7 +90,7 @@ instructors:
   - name: Key
     role: Instructor
     image: /images/team/key.jpg
-    classes: Signature
+    classes: flowformer
     detail: Found Xformer Pilates in her late 30s — proof it's never too late.
     now_playing: ""
     playlist: "https://open.spotify.com/user/k5wc55829kx5bipcf518xqls8"

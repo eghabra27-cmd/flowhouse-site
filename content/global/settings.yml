@@ -1,7 +1,7 @@
 # These appear on EVERY page (footer + sticky bar).
 
 # ── Footer brand column ──
-footer_tagline: "A coastal movement sanctuary. Contemporary reformer pilates and barre — opening September 1 in Rehoboth Beach."
+footer_tagline: "A coastal movement sanctuary. Contemporary reformer pilates and barre in Rehoboth Beach."
 footer_address: "18585 Coastal Highway, Unit 22 · Rehoboth Beach, DE 19971"
 
 # ── App download ──
@@ -16,7 +16,7 @@ phone_tel: "+13022174299"
 
 # ── Footer bottom strip ──
 copyright: "© 2026 flowhouse · Rehoboth Beach, DE"
-status: "Opening September 1."
+status: "Now booking."
 
 # ── Sticky bar (appears bottom of every page) ──
 sticky_title: "Now booking"

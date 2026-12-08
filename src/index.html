@@ -6,22 +6,24 @@
 <meta name="theme-color" content="#f9f5f0" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css?v=7">
+<link rel="stylesheet" href="css/rd.css?v=1">
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="brand/favicon-180.png">
-  <title>flowhouse — Reformer Pilates &amp; Barre in Rehoboth Beach, DE · Opening September 1</title>
-  <meta name="description" content="Contemporary reformer pilates and barre rooted in intentional movement, strength, alignment, and full-body longevity. A coastal movement sanctuary opening September 1 in Rehoboth Beach.">
-  <meta property="og:title" content="flowhouse — Opening September 1 · Rehoboth Beach">
-  <meta property="og:description" content="A new movement space in Rehoboth. Contemporary reformer pilates and barre. Now booking — book a class today.">
+<link rel="preload" as="image" href="images/uploads/Tezza-7995-2.jpg">
+  <title>flowhouse — Reformer Pilates &amp; Barre in Rehoboth Beach, DE</title>
+  <meta name="description" content="Contemporary reformer pilates and barre in Rehoboth Beach. Strength training on the custom FlowFormer, built on Pilates principles: flowformer, flowbarre, Fusion and Reformer Yin. Book a class today.">
+  <meta property="og:title" content="flowhouse — Reformer Pilates &amp; Barre · Rehoboth Beach">
+  <meta property="og:description" content="A coastal movement sanctuary in Rehoboth. Contemporary reformer pilates and barre on the custom FlowFormer. Now booking — book a class today.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://flowhouserb.com/">
   <meta property="og:image" content="https://flowhouserb.com/images/v4/og-flowhouse.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="flowhouse — Opening September 1 · Rehoboth Beach">
+  <meta name="twitter:title" content="flowhouse — Reformer Pilates &amp; Barre · Rehoboth Beach">
   <meta name="twitter:description" content="A coastal movement sanctuary. Contemporary reformer pilates and barre on the custom FlowFormer. Now booking.">
   <meta name="twitter:image" content="https://flowhouserb.com/images/v4/og-flowhouse.jpg">
   <link rel="canonical" href="https://flowhouserb.com/">
@@ -32,10 +34,11 @@
     "@id": "https://flowhouserb.com/#studio",
     "name": "flowhouse",
     "alternateName": "Flow House",
-    "description": "A boutique coastal pilates and barre studio in Rehoboth Beach, Delaware. Contemporary reformer pilates, barre, and yin on our custom Flowformer reformer. Opening September 1.",
+    "description": "A boutique coastal pilates and barre studio in Rehoboth Beach, Delaware. Contemporary reformer pilates, barre, and yin on our custom Flowformer reformer.",
     "image": "https://flowhouserb.com/images/v4/studio.png",
     "url": "https://flowhouserb.com/",
     "email": "info@flowhouserb.com",
+    "telephone": "+1-302-217-4299",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "18585 Coastal Highway, Unit 22",
@@ -50,374 +53,361 @@
   }
   </script>
 </head>
-<body class="home-overlay">
+<body class="rd" data-fh-no-fallback>
   <a href="#main" class="skip-link">Skip to content</a>
 {{> gift-bar }}
-<header class="site-header">
-  <div class="container site-header__row">
-    <a href="index.html" class="wordmark" aria-label="flowhouse home">flowhouse</a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="new-here.html" data-nav="new-here">new here</a>
-      <a href="schedule.html" data-nav="schedule">schedule</a>
-      <a href="class-menu.html" data-nav="class-menu">the workout</a>
-      <a href="memberships.html" data-nav="memberships">memberships</a>
+
+<!-- HEADER — transparent over the hero, sand once you scroll. Hides on scroll down, returns on scroll up. -->
+<header class="rd-nav" data-rd-nav>
+  <div class="rd-nav__row">
+    <a href="index.html" class="rd-nav__logo" aria-label="flowhouse home"><span class="wordmark">flowhouse</span></a>
+    <nav class="rd-nav__links" aria-label="Primary">
+      <a href="schedule.html">schedule</a>
+      <a href="class-menu.html">the workout</a>
+      <a href="memberships.html">memberships</a>
+      <a href="new-here.html">new here</a>
     </nav>
-    <div class="header-actions">
-      <a href="account.html" class="header-login" data-nav="account">Login</a>
-      <a href="schedule.html" class="btn btn--ghost btn--sm" data-nav-cta>Book</a>
-      <a href="schedule.html#book" class="btn btn--primary btn--sm">Book a class</a>
-      <button class="nav-toggle" data-drawer-toggle aria-label="Open menu">
-        <svg viewBox="0 0 30 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><line x1="1" y1="2" x2="29" y2="2"/><line x1="1" y1="10" x2="29" y2="10"/><line x1="1" y1="18" x2="29" y2="18"/></svg>
-      </button>
+    <div class="rd-nav__right">
+      <a href="account.html" class="rd-nav__login">Login</a>
+      <a href="schedule.html#book" class="rd-btn rd-btn--solid rd-btn--sm">Book a class</a>
+      <button class="rd-nav__menu" type="button" data-rd-menu aria-expanded="false" aria-controls="rd-menu"><span class="rd-nav__menu-open">Menu</span><span class="rd-nav__menu-close">Close</span></button>
     </div>
   </div>
 </header>
 
-<aside class="mobile-drawer" data-drawer aria-label="Mobile navigation">
-  <div class="drawer-head">
-    <span class="wordmark">flowhouse</span>
-    <button class="nav-toggle" data-drawer-toggle aria-label="Close menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
-    </button>
-  </div>
-  <nav>
-    <a href="new-here.html">new here</a>
-    <a href="schedule.html">schedule</a>
-    <a href="class-menu.html">the workout</a>
-    <a href="memberships.html">memberships</a>
+<!-- FULL-SCREEN MENU (phones + tablets) -->
+<div class="rd-menu" id="rd-menu" data-rd-menu-panel aria-hidden="true">
+  <nav class="rd-menu__links" aria-label="Mobile">
+    <a href="schedule.html"><span>01</span>schedule</a>
+    <a href="class-menu.html"><span>02</span>the workout</a>
+    <a href="memberships.html"><span>03</span>memberships</a>
+    <a href="new-here.html"><span>04</span>new here</a>
+    <a href="team.html"><span>05</span>the team</a>
   </nav>
-  <div class="drawer-cta">
-    <a href="account.html" class="btn btn--ghost btn--full">Login</a>
-    <a href="schedule.html#book" class="btn btn--primary btn--full">Book a class</a>
+  <div class="rd-menu__meta">
+    <a href="account.html">Login</a>
+    <a href="gift-cards.html">Gift cards</a>
+    <a href="private-events.html">Private events</a>
+    <a href="tel:{{ global.settings.phone_tel }}">{{ global.settings.phone_display }}</a>
+    <a href="mailto:{{ global.settings.email }}">{{ global.settings.email }}</a>
   </div>
-</aside>
+</div>
 
-  <main id="main">
+<main id="main">
 
-    <!-- 00 · VIDEO HERO — full-bleed autoplay loop (modeled on clubreformer.com) -->
-    <section class="video-hero" aria-label="flowhouse in motion">
-      <h1 class="video-hero__title">flowhouse — high intensity reformer &amp; barre in Rehoboth Beach</h1>
-      <video class="video-hero__video" id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/video/hero-poster.jpg" aria-hidden="true" disablepictureinpicture disableremoteplayback>
+  <!-- 01 · HERO — photography-led, oversized type -->
+  <section class="rd-hero" aria-labelledby="rd-hero-title">
+    <div class="rd-hero__media" aria-hidden="false">
+      {{#each home.redesign.hero.images}}<figure class="rd-hero__frame rd-hero__frame--{{ @index1 }}"><img src="{{ this.src }}" alt="{{ this.alt }}" {{#if @first}}fetchpriority="high"{{/if}}></figure>{{/each}}
+    </div>
+    <div class="rd-hero__shade" aria-hidden="true"></div>
+    <div class="rd-hero__copy">
+      <p class="rd-eyebrow rd-hero__eyebrow"><span class="rd-dot" aria-hidden="true"></span>{{ home.redesign.hero.eyebrow }}</p>
+      <h1 id="rd-hero-title" class="rd-hero__title">
+        <span class="rd-line"><span>{{ home.redesign.hero.line_1 }}</span></span>
+        <span class="rd-line rd-line--serif"><span>{{ home.redesign.hero.line_2 }}</span></span>
+        <span class="sr-only"> — reformer pilates and barre in Rehoboth Beach</span>
+      </h1>
+      <div class="rd-hero__foot">
+        <p class="rd-hero__sub">{{ home.redesign.hero.sub }}</p>
+        <div class="rd-ctas">
+          <a href="{{ home.redesign.hero.cta_primary_href }}" class="rd-btn rd-btn--light">{{ home.redesign.hero.cta_primary_label }}</a>
+          <a href="{{ home.redesign.hero.cta_secondary_href }}" class="rd-btn rd-btn--ghost-light">{{ home.redesign.hero.cta_secondary_label }}</a>
+        </div>
+      </div>
+    </div>
+    <a href="#lineup" class="rd-hero__scroll" aria-label="Scroll to this week's schedule"><span>scroll</span><i aria-hidden="true"></i></a>
+  </section>
+
+  <!-- 02 · MARQUEE -->
+  <div class="rd-marquee" aria-label="flowhouse classes and terms">
+    <div class="rd-marquee__track">
+      <div class="rd-marquee__set">{{#each home.redesign.marquee}}<span class="rd-marquee__word{{#if this.serif}} is-serif{{/if}}">{{ this.text }}</span><span class="rd-marquee__dot" aria-hidden="true">✦</span>{{/each}}</div>
+      <div class="rd-marquee__set" aria-hidden="true">{{#each home.redesign.marquee}}<span class="rd-marquee__word{{#if this.serif}} is-serif{{/if}}">{{ this.text }}</span><span class="rd-marquee__dot">✦</span>{{/each}}</div>
+    </div>
+  </div>
+
+  <!-- BLACK FRIDAY — seasonal band, kept. Copy + on/off switch: content/home/blackfriday.yml -->
+  {{#if home.blackfriday.enabled}}<section class="bf" id="black-friday" aria-labelledby="bf-title" data-ends="{{ home.blackfriday.ends }}">
+    <script>(function(){var s=document.currentScript.parentNode,e=Date.parse(s.getAttribute('data-ends'));if(e&&Date.now()>=e)s.remove();})();</script>
+    <div class="container">
+      <header class="bf__head" data-reveal>
+        <p class="bf__eyebrow">{{ home.blackfriday.eyebrow }}</p>
+        <h2 id="bf-title" class="bf__title">{{ home.blackfriday.headline_html | raw }}</h2>
+        <p class="bf__sub">{{ home.blackfriday.sub }}</p>
+      </header>
+      <div class="bf__deals">
+        {{#each home.blackfriday.deals}}<article class="bf-deal" data-reveal>
+          <p class="bf-deal__label"><span>{{ this.number }}</span> {{ this.label }}</p>
+          <p class="bf-deal__price">{{ this.price }}</p>
+          <p class="bf-deal__was">{{ this.note_html | raw }}</p>
+          <h3 class="bf-deal__title">{{ this.title }}</h3>
+          <p class="bf-deal__body">{{ this.body }}</p>
+          <p class="bf-deal__fine">{{ this.fine }}</p>
+          {{#if this.button}}<a href="{{ this.href }}" class="bf-deal__btn">{{ this.button }}</a>{{/if}}
+        </article>
+        {{/each}}
+      </div>
+    </div>
+  </section>{{/if}}
+
+  <!-- 03 · THE LINEUP — live Mariana Tek schedule + class formats -->
+  <section class="rd-lineup" id="lineup" aria-labelledby="rd-lineup-title">
+    <div class="rd-wrap">
+      <header class="rd-head">
+        <p class="rd-eyebrow" data-rv>{{ home.redesign.lineup.eyebrow }}</p>
+        <h2 id="rd-lineup-title" class="rd-display" data-rv>{{ home.redesign.lineup.headline }}</h2>
+      </header>
+      <div class="rd-lineup__grid">
+        <div class="rd-lineup__schedule" data-rv>
+          <div class="rd-lineup__card mt-embed-wrap">
+            <div data-mariana-integrations="/schedule/daily/48541?locations=48717" data-mariana-no-fallback>
+              <div class="mt-fallback">
+                <span class="mt-loading">Loading the live schedule…</span>
+                <p class="text-sm" style="max-width: 46ch;">If the schedule doesn’t appear, please enable JavaScript or <a href="https://flowhouse.marianatek.com" target="_blank" rel="noopener" style="text-decoration:underline;">open booking in a new tab</a>.</p>
+              </div>
+            </div>
+          </div>
+          <p class="rd-lineup__note">{{ home.redesign.lineup.note }} Prefer the app? <a href="{{ global.settings.app_store_url }}" target="_blank" rel="noopener">Download on the App Store ↗</a></p>
+        </div>
+        <aside class="rd-lineup__side" aria-labelledby="rd-formats-title">
+          <p class="rd-eyebrow" data-rv>{{ home.redesign.lineup.side_eyebrow }}</p>
+          <h3 id="rd-formats-title" class="rd-h3" data-rv>{{ home.redesign.lineup.side_headline_html | raw }}</h3>
+          <div class="rd-acc" data-rd-acc>
+            {{#each home.redesign.lineup.formats}}<div class="rd-acc__item{{#if @index1}}{{/if}}" data-rv>
+              <button type="button" class="rd-acc__btn" aria-expanded="false">
+                <img src="{{ this.image }}" alt="" loading="lazy">
+                <span class="rd-acc__name">{{ this.name }}</span>
+                <span class="rd-acc__meta">{{ this.meta }}</span>
+                <i class="rd-acc__icon" aria-hidden="true"></i>
+              </button>
+              <div class="rd-acc__panel"><div>
+                <p>{{ this.body }}</p>
+                <a href="{{ this.href }}" class="rd-link">Learn more <span aria-hidden="true">→</span></a>
+              </div></div>
+            </div>
+            {{/each}}
+          </div>
+          <a href="{{ home.redesign.lineup.more_href }}" class="rd-btn rd-btn--outline" data-rv>{{ home.redesign.lineup.more_label }}</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 · THE WORKOUT — large editorial image-led sections -->
+  <section class="rd-workout" id="the-workout" aria-labelledby="rd-workout-title">
+    <div class="rd-wrap">
+      <header class="rd-head rd-head--split">
+        <p class="rd-eyebrow" data-rv>{{ home.redesign.workout.eyebrow }}</p>
+        <h2 id="rd-workout-title" class="rd-display" data-rv>{{ home.redesign.workout.headline_html | raw }}</h2>
+      </header>
+    </div>
+    {{#each home.redesign.workout.items}}<article class="rd-class rd-class--{{ @index1 }}">
+      <figure class="rd-class__media" data-rv-img><img src="{{ this.image }}" alt="{{ this.image_alt }}" loading="lazy"></figure>
+      <div class="rd-class__copy">
+        <span class="rd-class__no" data-rv>{{ this.no }}</span>
+        <h3 class="rd-class__name" data-rv>{{ this.name }}</h3>
+        <p class="rd-class__tag" data-rv>{{ this.tag }}</p>
+        <p class="rd-class__body" data-rv>{{ this.body }}</p>
+        <p class="rd-class__meta" data-rv>{{ this.meta }}</p>
+        <a href="{{ this.href }}" class="rd-link rd-link--lg" data-rv>{{ this.label }} <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    {{/each}}
+  </section>
+
+  <!-- 05 · MEMBERSHIPS + PRICING -->
+  <section class="rd-pricing" id="memberships" aria-labelledby="rd-pricing-title">
+    <div class="rd-wrap">
+      <header class="rd-head rd-head--row">
+        <div>
+          <p class="rd-eyebrow" data-rv>{{ home.redesign.pricing.eyebrow }}</p>
+          <h2 id="rd-pricing-title" class="rd-display" data-rv>{{ home.redesign.pricing.headline_html | raw }}</h2>
+        </div>
+        <p class="rd-head__aside" data-rv>{{ home.redesign.pricing.sub }}</p>
+      </header>
+      <div class="rd-prices">
+        {{#each home.redesign.pricing.cards}}<article class="rd-price{{#if this.featured}} is-featured{{/if}}" data-rv>
+          <p class="rd-price__label"><span>0{{ @index1 }}</span>{{ this.label }}</p>
+          <h3 class="rd-price__name">{{ this.name }}</h3>
+          <p class="rd-price__fig">{{ this.price }}</p>
+          <p class="rd-price__unit">{{ this.unit }}</p>
+          <p class="rd-price__body">{{ this.body }}</p>
+          <a href="{{ this.href }}" class="rd-btn {{#if this.featured}}rd-btn--light{{/if}}{{#unless this.featured}}rd-btn--outline{{/unless}} rd-btn--block">{{ this.button }}</a>
+        </article>
+        {{/each}}
+      </div>
+      <p class="rd-pricing__foot" data-rv>{{ home.redesign.pricing.footnote }} <a href="policies.html">Studio policies</a> · <a href="account.html">Manage your account</a></p>
+    </div>
+  </section>
+
+  <!-- 06 · BRAND FILM — the exact existing homepage video, relocated -->
+  <section class="rd-film" id="film" aria-labelledby="rd-film-title">
+    <div class="rd-wrap rd-film__head">
+      <p class="rd-eyebrow" data-rv>{{ home.redesign.film.eyebrow }}</p>
+      <h2 id="rd-film-title" class="rd-h2" data-rv>{{ home.redesign.film.headline_html | raw }}</h2>
+    </div>
+    <div class="rd-film__frame" data-rv-img>
+      <video class="rd-film__video" id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="images/video/hero-poster.jpg" aria-label="flowhouse brand film" disablepictureinpicture disableremoteplayback>
         <source src="videos/flowhouse-hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
         <source src="videos/flowhouse-hero.mp4" type="video/mp4">
         <source src="videos/flowhouse-hero.webm" type="video/webm">
       </video>
-      <a href="schedule.html#book" class="video-hero__btn">BOOK WITH US<svg viewBox="0 0 8 12" width="7" height="11" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 6 6l-4.5 4.5"/></svg></a>
-    </section>
+    </div>
+    <div class="rd-wrap rd-film__caption">
+      <span>{{ home.redesign.film.caption_left }}</span>
+      <span class="rd-film__rule" aria-hidden="true"></span>
+      <a href="{{ home.redesign.film.caption_href }}">{{ home.redesign.film.caption_right }} <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
 
-    <!-- BLACK FRIDAY — seasonal deals band. Copy + on/off switch: content/home/blackfriday.yml -->
-    {{#if home.blackfriday.enabled}}<section class="bf" id="black-friday" aria-labelledby="bf-title" data-ends="{{ home.blackfriday.ends }}">
-      <script>(function(){var s=document.currentScript.parentNode,e=Date.parse(s.getAttribute('data-ends'));if(e&&Date.now()>=e)s.remove();})();</script>
-      <div class="container">
-        <header class="bf__head" data-reveal>
-          <p class="bf__eyebrow">{{ home.blackfriday.eyebrow }}</p>
-          <h2 id="bf-title" class="bf__title">{{ home.blackfriday.headline_html | raw }}</h2>
-          <p class="bf__sub">{{ home.blackfriday.sub }}</p>
-        </header>
-        <div class="bf__deals">
-          {{#each home.blackfriday.deals}}<article class="bf-deal" data-reveal>
-            <p class="bf-deal__label"><span>{{ this.number }}</span> {{ this.label }}</p>
-            <p class="bf-deal__price">{{ this.price }}</p>
-            <p class="bf-deal__was">{{ this.note_html | raw }}</p>
-            <h3 class="bf-deal__title">{{ this.title }}</h3>
-            <p class="bf-deal__body">{{ this.body }}</p>
-            <p class="bf-deal__fine">{{ this.fine }}</p>
-            {{#if this.button}}<a href="{{ this.href }}" class="bf-deal__btn">{{ this.button }}</a>{{/if}}
-          </article>
-          {{/each}}
+  <!-- 07 · THE FLOWHOUSE EXPERIENCE -->
+  <section class="rd-exp" id="experience" aria-labelledby="rd-exp-title">
+    <div class="rd-wrap rd-exp__grid">
+      <div class="rd-exp__lead">
+        <p class="rd-eyebrow" data-rv>{{ home.redesign.experience.eyebrow }}</p>
+        <h2 id="rd-exp-title" class="rd-display" data-rv>{{ home.redesign.experience.quote_html | raw }}</h2>
+      </div>
+      <figure class="rd-exp__img rd-exp__img--large" data-rv-img><img src="{{ home.redesign.experience.image_large }}" alt="{{ home.redesign.experience.image_large_alt }}" loading="lazy"></figure>
+      <figure class="rd-exp__img rd-exp__img--small" data-rv-img><img src="{{ home.redesign.experience.image_small }}" alt="{{ home.redesign.experience.image_small_alt }}" loading="lazy"></figure>
+      <ol class="rd-exp__pillars">
+        {{#each home.redesign.experience.pillars}}<li data-rv><span>{{ this.no }}</span><h3>{{ this.title }}</h3><p>{{ this.body }}</p></li>
+        {{/each}}
+      </ol>
+      <a href="{{ home.redesign.experience.cta_href }}" class="rd-btn rd-btn--outline rd-exp__cta" data-rv>{{ home.redesign.experience.cta_label }}</a>
+    </div>
+    <figure class="rd-exp__wide" data-rv-img><img src="{{ home.redesign.experience.image_wide }}" alt="{{ home.redesign.experience.image_wide_alt }}" loading="lazy"></figure>
+  </section>
+
+  <!-- 08 · MEET THE HOUSE — editorial lookbook. Instructors: content/home/house.yml -->
+  <section class="rd-house" id="meet-the-house" aria-labelledby="rd-house-title">
+    <div class="rd-wrap rd-house__head">
+      <div>
+        <p class="rd-eyebrow" data-rv>the lookbook</p>
+        <h2 id="rd-house-title" class="rd-display" data-rv>{{ home.house.headline }}</h2>
+      </div>
+      <div class="rd-house__side">
+        <p data-rv>{{ home.house.sub }}</p>
+        <div class="rd-house__nav">
+          <button type="button" class="rd-arrow" data-house-prev aria-label="Previous instructors">&larr;</button>
+          <button type="button" class="rd-arrow" data-house-next aria-label="Next instructors">&rarr;</button>
         </div>
       </div>
-    </section>{{/if}}
+    </div>
+    <div class="rd-house__rail" data-house-rail tabindex="0" aria-label="Instructor lookbook — scroll sideways">
+      {{#each home.house.instructors}}<figure class="rd-look house-card">
+        <div class="rd-look__photo"><img src="{{ this.image }}" alt="{{ this.name }}, flowhouse {{ this.role }}" loading="lazy"><span class="rd-look__no">{{ @index1 }}</span></div>
+        <figcaption>
+          <span class="rd-look__role">{{ this.role }}</span>
+          <h3 class="rd-look__name">{{ this.name }}</h3>
+          <p class="rd-look__classes">{{ this.classes }}</p>
+          {{#if this.detail}}<p class="rd-look__detail">{{ this.detail }}</p>{{/if}}
+          <p class="rd-look__links">{{#if this.playlist}}<a href="{{ this.playlist }}" target="_blank" rel="noopener">Playlist ↗</a>{{/if}}{{#if this.instagram}}<a href="{{ this.instagram }}" target="_blank" rel="noopener">Instagram ↗</a>{{/if}}</p>
+        </figcaption>
+      </figure>
+      {{/each}}
+    </div>
+    <div class="rd-wrap rd-house__foot">
+      <a href="{{ home.house.cta_href }}" class="rd-link rd-link--lg">{{ home.house.cta_label }} <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
 
-    <!-- GIFT CARDS — homepage band. Copy + amounts + on/off switch: content/global/giftcards.yml -->
-    {{#if global.giftcards.home_enabled}}<section class="gc" id="gift-cards" aria-labelledby="gc-title">
-      <div class="container gc__grid">
-        <div class="gc__copy">
-          <span class="gc__eyebrow" data-reveal>{{ global.giftcards.eyebrow }}</span>
-          <h2 id="gc-title" class="gc__title" data-reveal>{{ global.giftcards.headline }}</h2>
-          <p class="gc__body" data-reveal>{{ global.giftcards.body }}</p>
-          <p class="gc__details" data-reveal>{{ global.giftcards.details }}</p>
-          <a href="gift-cards.html" class="gc__btn" data-reveal>{{ global.giftcards.button_label }} <span aria-hidden="true">→</span></a>
-        </div>
-        <div class="gc__media" data-reveal>{{> gift-card-art }}</div>
-      </div>
-      <div class="container" data-reveal>{{> gift-amounts }}</div>
-    </section>{{/if}}
-
-    <!-- 03 · SANCTUARY INTRO — who we are, the equipment, the experience -->
-    <section class="section sanctuary" id="sanctuary">
-      <div class="container">
-        <div class="sanct-row sanct-row--intro">
-          <div class="sanct-copy" data-reveal>
-            <span class="eyebrow">{{ home.sanctuary.eyebrow }}</span>
-            <h2>{{ home.sanctuary.headline_html | raw }}</h2>
-            <p class="sanct-lead">{{ home.sanctuary.lead }}</p>
-            <p>{{ home.sanctuary.body }}</p>
-            <a class="btn btn--oxblood sanct-cta" href="{{ home.sanctuary.new_client_href }}">{{ home.sanctuary.new_client_label }}<svg viewBox="0 0 8 12" width="7" height="11" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="margin-left:.6em"><path d="M1.5 1.5 6 6l-4.5 4.5"/></svg></a>
-          </div>
-          <div class="sanct-duo" data-reveal>
-            <img class="sanct-duo__small" src="{{ home.sanctuary.image_small }}" alt="{{ home.sanctuary.image_small_alt }}" loading="lazy">
-            <img class="sanct-duo__large" src="{{ home.sanctuary.image_large }}" alt="{{ home.sanctuary.image_large_alt }}" loading="lazy">
-          </div>
-        </div>
-
-        <div class="sanct-row sanct-row--flip">
-          <div class="sanct-media" data-reveal>
-            <img src="{{ home.sanctuary.equipment_image }}" alt="{{ home.sanctuary.equipment_image_alt }}" loading="lazy">
-          </div>
-          <div class="sanct-copy" data-reveal>
-            <span class="eyebrow">{{ home.sanctuary.equipment_eyebrow }}</span>
-            <h3 class="sanct-h3">{{ home.sanctuary.equipment_headline }}</h3>
-            <p>{{ home.sanctuary.equipment_body }}</p>
-            <p>{{ home.sanctuary.equipment_body_2 }}</p>
-            <p class="sanct-note">{{ home.sanctuary.equipment_note }}</p>
-            <a class="sanct-link" href="{{ home.sanctuary.equipment_link_href }}">{{ home.sanctuary.equipment_link_label }} <span aria-hidden="true">→</span></a>
-          </div>
-        </div>
-
-        <div class="sanct-row">
-          <div class="sanct-copy" data-reveal>
-            <span class="eyebrow">{{ home.sanctuary.experience_eyebrow }}</span>
-            <h3 class="sanct-h3">{{ home.sanctuary.experience_headline }}</h3>
-            <p>{{ home.sanctuary.experience_body }}</p>
-            <p>{{ home.sanctuary.experience_body_2 }}</p>
-            <a class="btn btn--ghost sanct-cta" href="{{ home.sanctuary.experience_cta_href }}">{{ home.sanctuary.experience_cta_label }}</a>
-          </div>
-          <div class="sanct-media" data-reveal>
-            <img src="{{ home.sanctuary.experience_image }}" alt="{{ home.sanctuary.experience_image_alt }}" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 03a · NEW HERE? YOU'RE INVITED — first-timer offers, editorial invitation -->
-    <section class="invite" id="invited" aria-labelledby="invite-title">
-      <div class="container">
-        <header class="invite__head" data-reveal>
-          <h2 id="invite-title" class="invite__title">{{ home.invite.headline_html | raw }}</h2>
-          <p class="invite__sub">{{ home.invite.sub }}</p>
-        </header>
-        <div class="invite__cards">
-          {{#each home.invite.cards}}<article class="invite-card" data-reveal>
-            <span class="invite-card__no">{{ this.number }}</span>
-            <h3 class="invite-card__title">{{ this.title }}</h3>
-            <p class="invite-card__offer">{{ this.offer }}</p>
-            <span class="invite-card__rule" aria-hidden="true"></span>
-            <p class="invite-card__body">{{ this.body }}</p>
-            <a href="{{ this.href }}" class="invite-card__btn">{{ this.button }}</a>
-          </article>
-          {{/each}}
-        </div>
-      </div>
-    </section>
-
-    <!-- 03b · APP DOWNLOAD — red band with phones (modeled on purebarre.com) -->
-    <section class="app-band-wrap" id="app">
-      <div class="app-band">
-        <div class="container app-band__inner">
-          <div class="app-band__copy" data-reveal>
-            <h2>Download <span class="serif-italic">our app</span></h2>
-            <p>Book classes, manage your membership, and stay connected — all in one place.</p>
-            <a href="{{ global.settings.app_store_url }}" class="appstore-badge" target="_blank" rel="noopener" aria-label="Download the Flow House app on the App Store"><svg class="appstore-badge__logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a>
-          </div>
-          <div class="app-band__phones" aria-hidden="true">
-            <div class="app-phone app-phone--back"><img src="images/app/app-screen-achievements.jpg" alt=""></div>
-            <div class="app-phone app-phone--front"><img src="images/app/app-screen-schedule.jpg" alt=""></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 04 · THE MENU — class columns (modeled on thestokeoc.com/the-gym) -->
-    <section class="section section--soft" id="classes">
-      <div class="container">
-        <div class="menu-head" data-reveal>
-          <span class="eyebrow">{{ home.classes.section_eyebrow }}</span>
-          <h2>{{ home.classes.section_headline_html | raw }}</h2>
-          <p>{{ home.classes.section_intro }}</p>
-        </div>
-        <div class="menu-cols">
-          {{#each home.classes.classes}}<article class="menu-col" data-reveal>
-            <h3>{{ this.name }}</h3>
-            <p class="menu-col__tag">{{ this.tagline }}</p>
-            <p class="menu-col__bio">{{ this.bio }}</p>
-            <a class="menu-col__link" href="{{ this.href }}">{{ home.classes.learn_more_label }} <span aria-hidden="true">→</span></a>
-          </article>
-          {{/each}}
-        </div>
-        <div class="menu-ctas" data-reveal>
-          <a href="{{ home.classes.cta_secondary_href }}" class="btn btn--ghost">{{ home.classes.cta_secondary_label }}</a>
-          <a href="{{ home.classes.cta_primary_href }}" class="btn btn--primary">{{ home.classes.cta_primary_label }}</a>
-        </div>
-        {{#if home.classes.footer_note}}<p class="menu-note" data-reveal>{{ home.classes.footer_note }}</p>{{/if}}
-      </div>
-    </section>
-
-
-    <!-- 04a · MEET THE HOUSE — editorial instructor gallery -->
-    <section class="house" id="meet-the-house" aria-labelledby="house-title">
-      <div class="container house__head" data-reveal>
-        <div>
-          <h2 id="house-title" class="house__title">{{ home.house.headline }}</h2>
-          <p class="house__sub">{{ home.house.sub }}</p>
-        </div>
-        <div class="house__nav">
-          <button type="button" class="house__arrow" data-house-prev aria-label="Previous instructors">&larr;</button>
-          <button type="button" class="house__arrow" data-house-next aria-label="Next instructors">&rarr;</button>
-        </div>
-      </div>
-      <div class="house__rail" data-house-rail tabindex="0" aria-label="Instructor gallery — scroll sideways">
-        {{#each home.house.instructors}}<figure class="house-card">
-          <div class="house-card__photo"><img src="{{ this.image }}" alt="{{ this.name }}, flowhouse {{ this.role }}" loading="lazy"><span class="house-card__index">{{ @index1 }}</span></div>
-          <figcaption>
-            <span class="house-card__role">{{ this.role }}</span>
-            <h3 class="house-card__name">{{ this.name }}</h3>
-            <p class="house-card__classes">{{ this.classes }}</p>
-            {{#if this.detail}}<p class="house-card__detail">{{ this.detail }}</p>{{/if}}
-            {{#if this.now_playing}}<p class="house-card__playing"><span>Now playing</span> {{ this.now_playing }}</p>{{/if}}
-            <p class="house-card__links">{{#if this.playlist}}<a href="{{ this.playlist }}" target="_blank" rel="noopener">Her playlist ↗</a>{{/if}}{{#if this.instagram}}<a href="{{ this.instagram }}" target="_blank" rel="noopener">Instagram ↗</a>{{/if}}</p>
-          </figcaption>
-        </figure>
+  <!-- 09 · BEYOND THE STUDIO — Education, On Demand, Flowwear -->
+  <section class="rd-beyond" id="beyond" aria-labelledby="rd-beyond-title">
+    <div class="rd-wrap">
+      <header class="rd-head">
+        <p class="rd-eyebrow" data-rv>{{ home.redesign.beyond.eyebrow }}</p>
+        <h2 id="rd-beyond-title" class="rd-display" data-rv>{{ home.redesign.beyond.headline_html | raw }}</h2>
+      </header>
+      <div class="rd-beyond__grid">
+        {{#each home.redesign.beyond.items}}<article class="rd-tile rd-tile--{{ @index1 }}" data-rv>
+          <figure class="rd-tile__media"><img src="{{ this.image }}" alt="{{ this.image_alt }}" loading="lazy"><span class="rd-tile__status">{{ this.status }}</span></figure>
+          <p class="rd-tile__tag">{{ this.tag }}</p>
+          <h3 class="rd-tile__name">{{ this.name }}</h3>
+          <p class="rd-tile__body">{{ this.body }}</p>
+          {{#if this.href}}<a href="{{ this.href }}" class="rd-link">{{ this.label }} <span aria-hidden="true">→</span></a>{{/if}}
+        </article>
         {{/each}}
       </div>
-      <div class="container house__foot" data-reveal>
-        <a href="{{ home.house.cta_href }}" class="house__more">{{ home.house.cta_label }} <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
+      <nav class="rd-beyond__links" aria-label="More from flowhouse" data-rv>
+        {{#each home.redesign.beyond.links}}<a href="{{ this.href }}">{{ this.label }} <span aria-hidden="true">↗</span></a>{{/each}}
+      </nav>
+    </div>
+  </section>
 
-    <!-- PRIVATE EVENTS teaser — copy: content/home/private.yml -->
-    <section class="home-private" id="private-events" aria-labelledby="hp-title">
-      <div class="container home-private__grid">
-        <div class="home-private__copy">
-          <span class="home-private__eyebrow" data-reveal>{{ home.private.eyebrow }}</span>
-          <h2 id="hp-title" class="home-private__title" data-reveal>{{ home.private.headline }}</h2>
-          <p class="home-private__body" data-reveal>{{ home.private.body }}</p>
-          <a href="{{ home.private.button_href }}" class="pe-btn" data-reveal>{{ home.private.button_label }} <span aria-hidden="true">↗</span></a>
-        </div>
-        <figure class="home-private__media" data-reveal><img src="{{ home.private.image }}" alt="{{ home.private.image_alt }}" loading="lazy"></figure>
+  <!-- INSTAGRAM STRIP — auto-scrolling photos linking to @myflowhouse -->
+  <section class="rd-ig" aria-label="flowhouse on Instagram">
+    <div class="rd-wrap rd-ig__head">
+      <p class="rd-eyebrow">{{ home.instagram.eyebrow }}</p>
+      <a href="{{ global.settings.instagram_url }}" target="_blank" rel="noopener" class="rd-link">{{ global.settings.instagram_handle }} ↗</a>
+    </div>
+    <div class="ig-marquee">
+      <div class="ig-track">
+        <div class="ig-set">{{#each home.instagram.images}}<a class="ig-tile" href="{{ this.href }}" target="_blank" rel="noopener" tabindex="-1"><img src="{{ this.src }}" alt="{{ this.alt }}" loading="lazy"></a>{{/each}}</div>
+        <div class="ig-set" aria-hidden="true">{{#each home.instagram.images}}<a class="ig-tile" href="{{ this.href }}" target="_blank" rel="noopener" tabindex="-1"><img src="{{ this.src }}" alt="{{ this.alt }}" loading="lazy"></a>{{/each}}</div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- FRANCHISING band — copy: content/home/franchise.yml -->
-    <section class="home-franchise" id="franchising" aria-labelledby="hf-title">
-      <div class="home-franchise__media" data-reveal>
-        <img src="{{ home.franchise.image }}" alt="{{ home.franchise.image_alt }}" loading="lazy">
-      </div>
-      <div class="home-franchise__copy">
-        <div class="home-franchise__top" data-reveal>
-          <span class="home-franchise__eyebrow">{{ home.franchise.eyebrow }}</span>
-          <span class="home-franchise__badge">{{ home.franchise.badge }}</span>
-        </div>
-        <h2 id="hf-title" class="home-franchise__title" data-reveal>{{ home.franchise.headline_html | raw }}</h2>
-        <p class="home-franchise__body" data-reveal>{{ home.franchise.body }}</p>
-        <dl class="home-franchise__stats" data-reveal>
-          {{#each home.franchise.stats}}<div><dt>{{ this.figure }}</dt><dd>{{ this.label }}</dd></div>
-          {{/each}}
-        </dl>
-        <div class="home-franchise__actions" data-reveal>
-          <a href="{{ home.franchise.button_href }}" class="home-franchise__btn">{{ home.franchise.button_label }}</a>
-          <a href="mailto:{{ home.franchise.email }}" class="home-franchise__mail">{{ home.franchise.email_label }} · {{ home.franchise.email }}</a>
-        </div>
-      </div>
-    </section>
+</main>
 
-    <!-- 04b · INSTAGRAM STRIP — auto-scrolling photos linking to @myflowhouse -->
-    <section class="section ig-strip" aria-label="flowhouse on Instagram">
-      <div class="container ig-strip__head" data-reveal>
-        <span class="eyebrow">{{ home.instagram.eyebrow }}</span>
-        <h2>{{ home.instagram.headline_html | raw }}</h2>
+<!-- FOOTER -->
+<footer class="rd-foot">
+  <div class="rd-wrap">
+    <div class="rd-foot__top">
+      <div class="rd-foot__news">
+        <p class="rd-eyebrow">{{ home.redesign.footer.newsletter_eyebrow }}</p>
+        <h2 class="rd-h3">{{ home.redesign.footer.newsletter_headline }}</h2>
+        <p>{{ home.redesign.footer.newsletter_body }}</p>
+        <form class="rd-foot__form" action="https://formspree.io/f/xnjyngdw" method="POST" data-fh-form novalidate>
+          <input type="hidden" name="form" value="Homepage footer sign-up">
+          <input type="hidden" name="_subject" value="New flowhouse newsletter sign-up">
+          <label class="sr-only" for="rd-foot-email">Email</label>
+          <input id="rd-foot-email" type="email" name="email" placeholder="Email address" autocomplete="email" required>
+          <button type="submit">{{ home.redesign.footer.newsletter_button }}</button>
+          <p class="rd-foot__err" data-fh-error hidden>That didn’t go through. Check your email address, or write to us at {{ global.settings.email }}.</p>
+        </form>
+        <a href="{{ global.settings.app_store_url }}" class="rd-foot__app" target="_blank" rel="noopener">Download the app ↗</a>
       </div>
-      <div class="ig-marquee">
-        <div class="ig-track">
-          <div class="ig-set">{{#each home.instagram.images}}<a class="ig-tile" href="{{ this.href }}" target="_blank" rel="noopener" tabindex="-1"><img src="{{ this.src }}" alt="{{ this.alt }}" loading="lazy"></a>{{/each}}</div>
-          <div class="ig-set" aria-hidden="true">{{#each home.instagram.images}}<a class="ig-tile" href="{{ this.href }}" target="_blank" rel="noopener" tabindex="-1"><img src="{{ this.src }}" alt="{{ this.alt }}" loading="lazy"></a>{{/each}}</div>
-        </div>
+      <div class="rd-foot__col">
+        <h3>Visit</h3>
+        <p>{{ global.settings.footer_address }}</p>
+        <a href="tel:{{ global.settings.phone_tel }}">{{ global.settings.phone_display }}</a>
+        <a href="mailto:{{ global.settings.email }}">{{ global.settings.email }}</a>
+        <a href="{{ global.settings.instagram_url }}" target="_blank" rel="noopener">{{ global.settings.instagram_handle }}</a>
       </div>
-      <div class="container ig-strip__cta">
-        <a href="{{ global.settings.instagram_url }}" class="btn btn--ghost" target="_blank" rel="noopener">{{ home.instagram.cta_label }}</a>
-      </div>
-    </section>
-
-    <!-- 05 · CLOSING CTA (modeled on solidcore.co) -->
-    <section class="section home-close">
-      <div class="container" data-reveal>
-        <h2>{{ home.closing.headline }}</h2>
-        <p>{{ home.closing.sub }}</p>
-        <a href="{{ home.closing.cta_href }}" class="btn btn--primary">{{ home.closing.cta_label }}</a>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-col footer-col--brand">
-        <span class="wordmark">flowhouse</span>
-        <p style="margin-top:1.25rem; max-width: 42ch; color: rgba(249,245,240,0.7);">{{ global.settings.footer_tagline }}</p>
-        <p style="margin-top: 1.25rem; font-size: 0.85rem; color: rgba(249,245,240,0.6);">{{ global.settings.footer_address }}</p>
-      </div>
-      <div class="footer-col">
-        <h5>Studio</h5>
+      <div class="rd-foot__col">
+        <h3>Studio</h3>
         <a href="about.html">About</a>
         <a href="studio.html">The studio</a>
-        <a href="new-here.html">New here</a>
         <a href="class-menu.html">The workout</a>
-        <a href="class-menu.html#flowformer">The FlowFormer</a>
+        <a href="flowformer.html">The FlowFormer</a>
         <a href="reformer-yin.html">Reformer Yin</a>
+        <a href="team.html">Team</a>
       </div>
-      <div class="footer-col">
-        <h5>Visit</h5>
-        <a href="schedule.html">Schedule &amp; booking</a>
+      <div class="rd-foot__col">
+        <h3>Book</h3>
+        <a href="schedule.html#book">Schedule &amp; booking</a>
         <a href="memberships.html">Memberships</a>
+        <a href="new-here.html">New here</a>
         <a href="gift-cards.html">Gift cards</a>
         <a href="private-events.html">Private events</a>
-        <a href="team.html">Team</a>
         <a href="franchising.html">Franchising</a>
-        <a href="schedule.html#book">Book a class</a>
-      </div>
-      <div class="footer-col">
-        <h5>Connect</h5>
-        <a href="{{ global.settings.instagram_url }}" target="_blank" rel="noopener">{{ global.settings.instagram_handle }}</a>
-        <a href="mailto:{{ global.settings.email }}">{{ global.settings.email }}</a>
-        <a href="tel:{{ global.settings.phone_tel }}">{{ global.settings.phone_display }}</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="sms-terms.html">SMS Terms</a>
-        <a href="policies.html">Studio Policies</a>
+        <a href="account.html">Login</a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>{{ global.settings.copyright }}</span>
-      <span>{{ global.settings.status }}</span>
-    </div>
+  </div>
+  <p class="rd-foot__statement" aria-label="{{ home.redesign.footer.statement_line_1 }} {{ home.redesign.footer.statement_line_2 }}"><span>{{ home.redesign.footer.statement_line_1 }}</span> <em>{{ home.redesign.footer.statement_line_2 }}</em></p>
+  <div class="rd-wrap rd-foot__bottom">
+    <span>{{ global.settings.copyright }}</span>
+    <nav aria-label="Legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="sms-terms.html">SMS Terms</a><a href="policies.html">Studio Policies</a></nav>
   </div>
 </footer>
 
-<div class="book-bar" role="region" aria-label="Booking">
-  <div class="book-bar__text">
-    <strong>{{ global.settings.sticky_title }}</strong>
-    <span>{{ global.settings.sticky_subtitle }}</span>
-  </div>
-  <a href="{{ global.settings.sticky_cta_href }}" class="btn btn--pink">{{ global.settings.sticky_cta_label }}</a>
-</div>
-
+{{> book-bar }}
 {{> newsletter-popup }}
 <script src="js/site.js?v=5"></script>
-<script>
-  // Meet the House — arrow buttons scroll the gallery by one card
-  (function () {
-    var rail = document.querySelector('[data-house-rail]');
-    if (!rail) return;
-    function step(dir) {
-      var card = rail.querySelector('.house-card');
-      var w = card ? card.getBoundingClientRect().width + parseFloat(getComputedStyle(rail).columnGap || 0) : 320;
-      rail.scrollBy({ left: dir * w, behavior: 'smooth' });
-    }
-    var p = document.querySelector('[data-house-prev]'), n = document.querySelector('[data-house-next]');
-    if (p) p.addEventListener('click', function () { step(-1); });
-    if (n) n.addEventListener('click', function () { step(1); });
-  })();
-</script>
+<script src="js/rd.js?v=1"></script>
+{{> mariana-script }}
 </body>
 </html>
