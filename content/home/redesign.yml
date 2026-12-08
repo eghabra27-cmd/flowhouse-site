@@ -116,13 +116,40 @@ founder:
   eyebrow: meet the founder
   headline_html: Meet <em>Sam.</em>
   role: Founder & Lead Instructor
-  image: /images/v4/founder-sam-2026.jpg
-  image_alt: Sam, founder of flowhouse, in the studio, black and white
   paras:
     - With a background in pilates, yoga, holistic wellness, and mindful movement, Sam's vision was to create more than just a studio. She wanted to build a place people could return to, for ritual, connection, growth, and feeling good in their bodies.
     - For Sam, movement has always been about more than fitness. It's about coming home to yourself.
   cta_label: Read her story
   cta_href: about.html
+
+
+# Community — sits under Meet Sam. Photos are @myflowhouse posts (each links to its post).
+community:
+  eyebrow: the community
+  headline_html: Look what <em>we've built.</em>
+  paras:
+    - What started as an empty storefront is now a room full of familiar faces. Regulars who know each other by name. First timers who come back the next week with a friend. People who stay after class to stretch, sip a juice and catch up.
+    - That's the part I'm proudest of. flowhouse is a house because of the people in it, and there's always room for one more.
+  cta_label: Follow @myflowhouse
+  posts:
+    - src: /images/ig/ig-04-Dd9laAKsqqR.jpg
+      href: https://www.instagram.com/p/Dd9laAKsqqR/
+      alt: The flowhouse crew on a vintage TV screen
+    - src: /images/ig/ig-09-DdUI9XwRQyx.jpg
+      href: https://www.instagram.com/p/DdUI9XwRQyx/
+      alt: A smiling member carrying a stack of cork blocks in the studio
+    - src: /images/ig/ig-06-DdrPHVkkdEL.jpg
+      href: https://www.instagram.com/p/DdrPHVkkdEL/
+      alt: Life at the house lately, a member at the barre mirror
+    - src: /images/ig/ig-03-DeE_4ThRkir.jpg
+      href: https://www.instagram.com/p/DeE_4ThRkir/
+      alt: The flowhouse storefront in Rehoboth Beach
+    - src: /images/ig/ig-11-Dc59C9eRSI3.jpg
+      href: https://www.instagram.com/p/Dc59C9eRSI3/
+      alt: The post-class ritual, Pressed Juicery bottles in a bag
+    - src: /images/ig/ig-10-DdMlt_JkSgc.jpg
+      href: https://www.instagram.com/p/DdMlt_JkSgc/
+      alt: FlowFormers lined up in the studio
 
 story:
   eyebrow: the flowhouse experience
