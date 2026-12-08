@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 {{> rd-head }}
-<link rel="preload" as="image" href="images/v5/hero-editorial.jpg">
+<link rel="preload" as="image" href="images/v5/hero-barre.jpg">
   <title>flowhouse — Reformer Pilates &amp; Barre in Rehoboth Beach, DE</title>
   <meta name="description" content="Contemporary reformer pilates and barre in Rehoboth Beach. Strength training on the custom FlowFormer, built on Pilates principles: flowformer, flowbarre, Fusion and Reformer Yin. Book a class today.">
   <meta property="og:title" content="flowhouse — Reformer Pilates &amp; Barre · Rehoboth Beach">
@@ -50,9 +50,10 @@
 <main id="main">
 
   <!-- HERO — split: TRAPHAUS-scale type left, studio photo (with wordmark) right -->
-  <section class="rd-hero rd-hero--split" aria-labelledby="rd-hero-title">
-    <div class="rd-hero__grid">
-      <div class="rd-hero__copy">
+  <section class="rd-hero rd-hero--cover" aria-labelledby="rd-hero-title">
+    <img class="rd-hero__img" src="{{ home.redesign.hero.image }}" alt="{{ home.redesign.hero.image_alt }}" fetchpriority="high" width="1080" height="1350">
+    <div class="rd-hero__shade" aria-hidden="true"></div>
+    <div class="rd-wrap rd-hero__copy">
         <p class="rd-eyebrow rd-eyebrow--light"><span class="rd-bars" aria-hidden="true"><i></i><i></i><i></i></span>{{ home.redesign.hero.eyebrow }}</p>
         <h1 id="rd-hero-title" class="rd-hero__title"><span>{{ home.redesign.hero.line_1 }}</span> <span>{{ home.redesign.hero.line_2 }}</span></h1>
         <p class="rd-hero__sub">{{ home.redesign.hero.sub }}</p>
@@ -62,8 +63,6 @@
           <a href="{{ home.redesign.hero.cta_secondary_href }}" class="rd-btn rd-btn--ghost">{{ home.redesign.hero.cta_secondary_label }}</a>
         </div>
       </div>
-      <figure class="rd-hero__photo"><img class="rd-hero__img" src="{{ home.redesign.hero.image }}" alt="{{ home.redesign.hero.image_alt }}" fetchpriority="high" width="1080" height="1350"></figure>
-    </div>
   </section>
 
   <!-- THE LINEUP — live Mariana Tek schedule + class formats -->
@@ -135,6 +134,12 @@
         </video>
       </div>
     </div>
+  </section>
+
+  <!-- EDITORIAL SPREAD — two photos, no copy. Widths 37.5/62.5 keep 4:5 + 4:3 at equal height, no cropping -->
+  <section class="rd-spread" id="editorial" aria-label="flowhouse editorial photos">
+    <figure class="rd-spread__a"><img src="/images/v5/editorial-wordmark.jpg" alt="Black and white close-up of a woman in a flowhouse sports bra under the flowhouse wordmark" width="1080" height="1350" loading="lazy" decoding="async"></figure>
+    <figure class="rd-spread__b"><img src="/images/v5/editorial-duo.jpg" alt="Two women in matching brown ribbed activewear, one in a side lunge stretch, one in a wide stance" width="1440" height="1080" loading="lazy" decoding="async"></figure>
   </section>
 
   <!-- MEET THE FOUNDER — black and white. Copy: content/home/redesign.yml (founder) -->

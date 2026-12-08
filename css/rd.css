@@ -29,7 +29,7 @@ body.rd {
 }
 body.rd .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
 body.rd img { display:block; max-width:100%; }
-body.rd a:not(.rd-btn):not(.rd-appbadge) { color: inherit; }
+body.rd a:not(.rd-btn):not(.rd-appbadge):not(.btn) { color: inherit; }
 body.rd h1, body.rd h2, body.rd h3, body.rd h4 { color: inherit; }
 body.rd .rd-btn--light { color: #1f1d1c; }
 body.rd .rd-btn--ghost { color: var(--sand); }
@@ -487,3 +487,20 @@ body[data-page="music"] .rd-spot { display: none; }
 .rd-ft-101 .rd-faq summary { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; font-size: 1.45rem; }
 .rd-ft-101__aside { margin: 26px auto 0; color: var(--sand-mute); font-size: .95rem; }
 @media (max-width: 760px) { .rd-ft-intro__grid { grid-template-columns: 1fr; } }
+.rd-lineup__grid > * { min-width: 0; }
+/* Editorial spread (homepage) */
+body.rd .rd-spread { display: grid; grid-template-columns: 37.5fr 62.5fr; gap: 0; background: #0f0e0d; }
+body.rd .rd-spread figure { margin: 0; overflow: hidden; }
+body.rd .rd-spread img { display: block; width: 100%; height: auto; }
+@media (max-width: 760px) { body.rd .rd-spread { grid-template-columns: 1fr; } }
+/* Full-cover hero with text over the photo */
+body.rd .rd-hero--cover { min-height: min(calc(100svh - var(--nav-h) - var(--banner-h)), 900px); align-items: flex-end; }
+body.rd .rd-hero--cover .rd-hero__img { object-position: 50% 62%; }
+body.rd .rd-hero--cover .rd-hero__shade { background: linear-gradient(90deg, rgba(20,18,17,.78) 0%, rgba(20,18,17,.45) 42%, rgba(20,18,17,.05) 75%), linear-gradient(0deg, rgba(20,18,17,.7) 0%, transparent 55%); }
+body.rd .rd-hero--cover .rd-hero__copy { padding-top: 120px; padding-bottom: 64px; }
+body.rd .rd-hero--cover .rd-hero__title { font-size: clamp(3.2rem, 1.2rem + 5.6vw, 6.6rem); }
+@media (max-width: 760px) {
+  body.rd .rd-hero--cover .rd-hero__img { top: 0; left: 0; right: 0; bottom: auto; width: 100%; height: auto; aspect-ratio: 4 / 5; }
+  body.rd .rd-hero--cover .rd-hero__shade { background: linear-gradient(0deg, #141211 0%, #141211 36%, rgba(20,18,17,.55) 52%, rgba(20,18,17,0) 66%); }
+  body.rd .rd-hero--cover .rd-hero__copy { padding-top: calc(100vw * 1.25 - 150px); padding-bottom: 40px; }
+}
