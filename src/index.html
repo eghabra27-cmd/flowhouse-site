@@ -65,6 +65,12 @@
       </div>
   </section>
 
+  <!-- Mobile "Press play" Spotify pill (shown under 1100px, where the desktop player is hidden) -->
+  {{#if home.redesign.spotify_playlist_id}}<a class="rd-spot-pill" href="https://open.spotify.com/playlist/{{ home.redesign.spotify_playlist_id }}" target="_blank" rel="noopener" aria-label="Play the flowhouse playlist on Spotify">
+    <span class="rd-spot-pill__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+    <span class="rd-spot-pill__txt"><span class="rd-spot-pill__k"><span class="rd-bars" aria-hidden="true"><i></i><i></i><i></i></span>Press play</span><span class="rd-spot-pill__t">flowhouse playlist</span></span>
+  </a>{{/if}}
+
   <!-- THE LINEUP — live Mariana Tek schedule + class formats -->
   <section class="rd-sec rd-lineup rd-lineup--top" id="lineup" aria-labelledby="rd-lineup-title">
     <div class="rd-wrap">
