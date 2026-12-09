@@ -520,3 +520,80 @@ body.rd .rd-community__grid a:hover img { transform: scale(1.04); opacity: .9; }
 }
 body.rd .rd-community-sec .rd-community { margin-top: 0; padding-top: 0; border-top: 0; }
 body.rd .rd-about-hero--text .rd-split__copy { max-width: 760px; }
+
+/* =====================================================================
+   THEME — flowhouse education look (Dec 2026)
+   Forest #192f28 header/footer · deep teal #0e2b31 bands · ivory #f7f6f2 pages
+   One sans voice: DM Sans 500, sentence case, tight tracking · Inter tracked labels · pill buttons.
+   Delete this block to return to the walnut/oxblood look.
+   ===================================================================== */
+body.rd {
+  --bg: #f7f6f2; --bg-2: #efede6; --card: #ffffff; --card-2: #efede6;
+  --sand: #121212; --sand-dim: rgba(18,18,18,.68); --sand-mute: rgba(18,18,18,.5); --line: rgba(18,18,18,.12);
+  --ox: #192f28; --ox-deep: #0e2b31; --blush: #626664;
+  --forest: #192f28; --teal: #0e2b31;
+}
+/* dark contexts get light text tokens back */
+body.rd .rd-banner, body.rd .rd-nav, body.rd .rd-hero, body.rd .rd-music, body.rd .rd-marquee, body.rd .rd-app__card,
+body.rd .rd-foot-wrap, body.rd footer.rd-foot, body.rd .rd-foot__news, body.rd .rd-page-hero, body.rd .rd-live, body.rd .rd-spot,
+body.rd .book-bar, body.rd .rd-film, body.rd .rd-wcard {
+  --sand: #f7f6f2; --sand-dim: rgba(247,246,242,.78); --sand-mute: rgba(247,246,242,.55); --line: rgba(255,255,255,.14);
+  color: var(--sand);
+}
+body.rd .rd-banner { background: var(--teal); color: #c4ccc8; }
+body.rd .rd-banner a { color: #fff; }
+body.rd .rd-nav { background: var(--forest); border-bottom: 0; backdrop-filter: none; -webkit-backdrop-filter: none; }
+body.rd .rd-nav__links a { font-family: 'Inter', 'DM Sans', sans-serif; font-size: .72rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: #e6e8e3; }
+body.rd .rd-nav__links a:hover, body.rd .rd-nav__links a.is-active { color: #fff; }
+body.rd .rd-nav__login { font-size: .9rem; }
+body.rd .rd-menu { background: var(--bg); }
+body.rd .rd-menu__links a { font-weight: 500; text-transform: none; letter-spacing: -.03em; }
+body.rd .rd-marquee { background: var(--teal); }
+body.rd .rd-music__shade { background: linear-gradient(90deg, rgba(14,43,49,.92) 0%, rgba(14,43,49,.6) 50%, rgba(14,43,49,.2) 100%); }
+body.rd .rd-app__card, body.rd .rd-foot__news { background: var(--teal); }
+body.rd .rd-page-hero--ox .rd-page-hero__shade { background: linear-gradient(90deg, rgba(14,43,49,.92), rgba(14,43,49,.35)); }
+body.rd .rd-live { background: var(--teal); }
+body.rd .book-bar { background: var(--forest); }
+body.rd .rd-lineup__card { border: 1px solid rgba(18,18,18,.08); }
+body.rd .rd-spread, body.rd .rd-community__grid a { background: #e7e5e1; }
+/* type */
+body.rd .rd-h2, body.rd .rd-h3, body.rd .rd-hero__title, body.rd .rd-foot__statement {
+  font-weight: 500; text-transform: none; letter-spacing: -.045em; line-height: .98;
+}
+body.rd .rd-h2 em, body.rd .rd-h3 em, body.rd .rd-hero__title em, body.rd .rd-foot__statement em { font-style: normal; font-weight: 400; color: var(--sand-mute); }
+body.rd .rd-eyebrow { font-family: 'Inter', 'DM Sans', sans-serif; font-size: .68rem; font-weight: 600; letter-spacing: .22em; color: var(--sand-dim); }
+body.rd .rd-hero__sub { font-family: 'DM Sans', sans-serif; font-style: normal; font-weight: 400; letter-spacing: -.02em; }
+body.rd .rd-price__name, body.rd .rd-price__fig { font-weight: 500; text-transform: none; letter-spacing: -.03em; }
+body.rd .rd-price__label, body.rd .rd-founder__role { font-family: 'Inter', 'DM Sans', sans-serif; font-size: .68rem; font-weight: 600; letter-spacing: .2em; }
+body.rd .rd-acc__btn b, body.rd .rd-acc__name { font-weight: 600; text-transform: none; letter-spacing: -.02em; }
+/* buttons: pills, sentence case */
+body.rd .rd-btn { font-weight: 500; text-transform: none; letter-spacing: 0; font-size: .92rem; min-height: 48px; }
+body.rd .rd-btn--sm { min-height: 40px; font-size: .86rem; }
+body.rd .rd-btn--light { background: #121212; color: #fff; }
+body.rd .rd-btn--light:hover { background: var(--forest); color: #fff; }
+body.rd .rd-btn--ghost { border-color: rgba(18,18,18,.4); color: #121212; }
+body.rd .rd-btn--ghost:hover { background: #121212; border-color: #121212; color: #fff; }
+body.rd :is(.rd-nav, .rd-hero, .rd-music, .rd-app__card, .rd-foot__news, .rd-page-hero, .rd-live, .book-bar, .rd-menu__meta) .rd-btn--light { background: #fff; color: #121212; }
+body.rd :is(.rd-nav, .rd-hero, .rd-music, .rd-app__card, .rd-foot__news, .rd-page-hero, .rd-live) .rd-btn--light:hover { background: #e6e8e3; color: #121212; }
+body.rd :is(.rd-nav, .rd-hero, .rd-music, .rd-app__card, .rd-foot__news, .rd-page-hero, .rd-live) .rd-btn--ghost { border-color: rgba(255,255,255,.55); color: #fff; }
+body.rd :is(.rd-nav, .rd-hero, .rd-music, .rd-app__card, .rd-foot__news, .rd-page-hero, .rd-live) .rd-btn--ghost:hover { background: #fff; color: #121212; }
+body.rd .rd-menu__meta .rd-btn--light { background: #121212; color: #fff; }
+body.rd .book-bar .btn { background: #fff; color: #121212; text-transform: none; letter-spacing: 0; font-weight: 500; }
+body.rd .rd-arrow { border-color: rgba(18,18,18,.4); color: #121212; }
+body.rd .rd-arrow:hover { background: #121212; color: #fff; }
+/* hero: centered over the photo, like flowhouse education */
+body.rd .rd-hero--cover { align-items: center; }
+body.rd .rd-hero--cover .rd-hero__shade { background: linear-gradient(0deg, rgba(10,20,18,.55) 0%, rgba(10,20,18,.28) 45%, rgba(10,20,18,.38) 100%); }
+body.rd .rd-hero--cover .rd-hero__copy { text-align: center; display: flex; flex-direction: column; align-items: center; padding-top: 80px; padding-bottom: 80px; }
+body.rd .rd-hero--cover .rd-hero__title { max-width: 14ch; font-size: clamp(3rem, 1.4rem + 5.2vw, 6.4rem); color: #fff; }
+body.rd .rd-hero--cover .rd-hero__body { margin-left: auto; margin-right: auto; color: rgba(255,255,255,.88); }
+body.rd .rd-hero--cover .rd-eyebrow { justify-content: center; color: #fff; }
+body.rd .rd-hero--cover .rd-ctas { justify-content: center; }
+@media (max-width: 760px) {
+  body.rd .rd-hero--cover .rd-hero__shade { background: linear-gradient(0deg, var(--forest) 0%, var(--forest) 36%, rgba(25,47,40,.55) 52%, rgba(25,47,40,0) 66%); }
+  body.rd .rd-hero--cover .rd-hero__copy { padding-top: calc(100vw * 1.25 - 150px); padding-bottom: 40px; }
+  body.rd .rd-hero--cover { background: var(--forest); }
+}
+body.rd footer.rd-foot { background: var(--forest); color: var(--sand); border-top: 0; padding-bottom: 28px; }
+body.rd .rd-hero--cover .rd-hero__sub { color: #fff; }
+body.rd .rd-nav__links a { color: #e6e8e3; }
