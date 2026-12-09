@@ -654,7 +654,7 @@ body.rd .rd-nav__links a { color: #e6e8e3; }
 /* Mobile "Press play" Spotify pill */
 .rd-spot-pill { display: none; }
 @media (max-width: 1100px) {
-  .rd-spot-pill { display: inline-flex; align-items: center; gap: 10px; position: fixed; right: 14px; top: calc(var(--nav-h) + var(--banner-h) + 12px); z-index: 60; padding: 6px 16px 6px 6px; border-radius: 999px; background: rgba(20,18,17,.82); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid rgba(249,245,240,.14); color: #fff; text-decoration: none; box-shadow: 0 8px 24px rgba(0,0,0,.3); transition: top .3s var(--ease); }
+  .rd-spot-pill { display: inline-flex; align-items: center; gap: 10px; position: absolute; right: 14px; top: calc(var(--nav-h) + var(--banner-h) + 12px); z-index: 60; padding: 6px 16px 6px 6px; border-radius: 999px; background: rgba(20,18,17,.82); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1px solid rgba(249,245,240,.14); color: #fff; text-decoration: none; box-shadow: 0 8px 24px rgba(0,0,0,.3); transition: top .3s var(--ease); }
   body.rd-menu-open .rd-spot-pill { display: none; }
   .rd-spot-pill__play { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #fff; color: #141211; flex: none; }
   .rd-spot-pill__play svg { margin-left: 2px; }
