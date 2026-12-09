@@ -619,3 +619,34 @@ body.rd .rd-nav__links a { color: #e6e8e3; }
 .rd-plcard__txt b { font-size: 1.25rem; font-weight: 600; }
 .rd-plcard__txt small { font-size: .85rem; opacity: .7; }
 .rd-plcard__txt em { font-style: normal; font-size: .8rem; margin-top: 10px; letter-spacing: .04em; }
+
+/* ---------- Mobile layout v2 (Dec 2026): header pill + Menu, full-screen hero with text on the photo, swipe pricing ---------- */
+.rd-nav__menu-label { display: none; }
+@media (max-width: 760px) {
+  /* header: Book a class pill + MENU word */
+  .rd-nav__right { gap: 10px; }
+  .rd-nav__right > .rd-btn { display: inline-flex; padding: 9px 16px; font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; min-height: 0; }
+  .rd-nav__menu { width: auto; height: 40px; padding: 0 2px 0 6px; }
+  .rd-nav__menu i { display: none; }
+  .rd-nav__menu-label { display: inline; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--sand); }
+  body.rd-menu-open .rd-nav__menu-label { font-size: 0; }
+  body.rd-menu-open .rd-nav__menu-label::after { content: "Close"; font-size: .8rem; }
+
+  /* hero: photo fills the screen, copy sits on the photo bottom-left, neutral dark shade (no green) */
+  body.rd .rd-hero--cover { background: #141211; min-height: calc(100svh - var(--nav-h) - var(--banner-h)); align-items: flex-end; }
+  body.rd .rd-hero--cover .rd-hero__img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-position: 50% 40%; }
+  body.rd .rd-hero--cover .rd-hero__shade { background: linear-gradient(0deg, rgba(12,11,10,.9) 0%, rgba(12,11,10,.7) 38%, rgba(12,11,10,.25) 58%, rgba(12,11,10,0) 72%); }
+  body.rd .rd-hero--cover .rd-hero__copy { text-align: left; align-items: flex-start; padding-top: 40vh; padding-bottom: 34px; }
+  body.rd .rd-hero--cover .rd-eyebrow { justify-content: flex-start; }
+  body.rd .rd-hero--cover .rd-hero__title { text-align: left; max-width: none; font-size: clamp(2.5rem, 11.5vw, 3.4rem); line-height: .98; }
+  body.rd .rd-hero--cover .rd-hero__sub { font-size: 1.25rem; margin-top: 10px; }
+  body.rd .rd-hero--cover .rd-hero__body { margin-left: 0; font-size: .95rem; max-width: 30ch; }
+  body.rd .rd-hero--cover .rd-ctas { flex-direction: column; align-items: flex-start; gap: 10px; }
+  body.rd .rd-hero--cover .rd-ctas .rd-btn { flex: none; width: auto; padding-left: 26px; padding-right: 26px; }
+
+  /* pricing: horizontal swipe cards with a peek of the next one */
+  body.rd .rd-pricing--two .rd-prices { display: flex; grid-template-columns: none; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin: 0 calc(-1 * var(--pad)); padding: 0 var(--pad) 6px; scrollbar-width: none; }
+  body.rd .rd-pricing--two .rd-prices::-webkit-scrollbar { display: none; }
+  body.rd .rd-pricing--two .rd-price { flex: 0 0 84%; scroll-snap-align: start; }
+  #rd-menu { padding-top: calc(var(--nav-h) + var(--banner-h) + 24px); }
+}
