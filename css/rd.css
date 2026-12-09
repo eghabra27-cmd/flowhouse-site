@@ -605,3 +605,8 @@ body.rd .rd-nav__links a { color: #e6e8e3; }
 .rd-ft-intro__grid--solo { grid-template-columns: 1fr; max-width: 44rem; text-align: center; }
 .rd-ft-intro__grid--solo .rd-btn { margin: 0 auto; }
 @media (max-width: 760px) { .rd-ft-banner { height: 56vh; } }
+
+/* About — Sam's letter */
+.rd-ab-letter__close { font-weight: 600; margin-top: 8px; }
+.rd-ab-letter__sign { line-height: 1.5; }
+.rd-ab-letter__sign span { font-size: 1.6rem; font-weight: 600; letter-spacing: -.01em; }

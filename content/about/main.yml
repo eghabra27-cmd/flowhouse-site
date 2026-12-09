@@ -24,3 +24,17 @@ values:
 cta_eyebrow: join us
 cta_headline: Be one of the first through the door.
 cta_body: Move with us from the very beginning — book a class and find your place in the practice.
+
+# About Sam (Sam's own words, Dec 2026) — replaces hero_lead/story_* on the About page
+sam_title: The woman behind the movement.
+sam_subtitle: Meet Sam Ghabra, Founder of Flowhouse.
+sam_paras:
+  - "My relationship with movement began long before Flowhouse. At sixteen, I became a certified yoga instructor, and what started as a love for movement quickly evolved into a deeper curiosity about the human body, holistic wellness and the connection between how we move and how we feel."
+  - "Over the years, I immersed myself in the world of Pilates, barre, anatomy and nutrition, falling in love not only with the practice of movement but with the art of teaching it."
+  - "At twenty, I opened Flowhouse with a vision to create something more than a fitness studio. I wanted to create a space where movement felt intentional, where strength and softness could coexist, and where people felt genuinely seen, supported and connected."
+  - "Flowhouse is a reflection of everything I believe in: the beauty of slowing down, the power of showing up for yourself, the importance of community and the idea that feeling good in your body goes far beyond what it looks like."
+  - "Outside of the studio, you'll usually find me by the ocean, with a book in hand, studying nutrition or dreaming up what's next for Flowhouse."
+  - "This space is an extension of my heart, and watching it become a part of so many people's lives has been one of my greatest joys."
+sam_closing: I'm so glad you're here.
+sam_signoff: With love,
+sam_name: Sam

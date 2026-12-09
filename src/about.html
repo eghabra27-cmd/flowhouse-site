@@ -16,21 +16,20 @@
     <div class="rd-wrap">
       <div class="rd-split__copy">
         <p class="rd-eyebrow">{{ about.main.hero_eyebrow }}</p>
-        <h1 id="ab-title" class="rd-h2">Meet Sam.</h1>
-        <p class="rd-lead">{{ about.main.hero_lead }}</p>
+        <h1 id="ab-title" class="rd-h2">{{ about.main.sam_title }}</h1>
+        <p class="rd-lead">{{ about.main.sam_subtitle }}</p>
         <div class="rd-ctas"><a href="#team" class="rd-btn rd-btn--light">Meet the team</a><a href="schedule.html#book" class="rd-btn rd-btn--ghost">Book a class</a></div>
       </div>
     </div>
   </section>
-  <section class="rd-sec rd-split" aria-labelledby="ab-story">
+  <section class="rd-sec rd-split" aria-label="About Sam">
     <div class="rd-wrap rd-split__grid">
       <figure class="rd-split__img rd-bw" data-rv><img src="/images/v4/founder-sam-2026.jpg" alt="Sam in the flowhouse studio" loading="lazy"></figure>
       <div class="rd-split__copy">
-        <p class="rd-eyebrow" data-rv>{{ about.main.story_eyebrow }}</p>
-        <h2 id="ab-story" class="rd-h3" data-rv>{{ about.main.story_headline }}</h2>
-        <p data-rv>{{ about.main.story_p1 }}</p>
-        <p data-rv>{{ about.main.story_p2 }}</p>
-        <p data-rv>{{ about.main.story_p3 }}</p>
+        {{#each about.main.sam_paras}}<p data-rv>{{ this }}</p>
+        {{/each}}
+        <p class="rd-ab-letter__close" data-rv>{{ about.main.sam_closing }}</p>
+        <p class="rd-ab-letter__sign" data-rv>{{ about.main.sam_signoff }}<br><span>{{ about.main.sam_name }}</span></p>
       </div>
     </div>
   </section>
