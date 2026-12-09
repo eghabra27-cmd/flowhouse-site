@@ -590,8 +590,8 @@ body.rd .rd-hero--cover .rd-hero__body { margin-left: auto; margin-right: auto; 
 body.rd .rd-hero--cover .rd-eyebrow { justify-content: center; color: #fff; }
 body.rd .rd-hero--cover .rd-ctas { justify-content: center; }
 @media (max-width: 760px) {
-  body.rd .rd-hero--cover .rd-hero__shade { background: linear-gradient(0deg, var(--forest) 0%, var(--forest) 36%, rgba(25,47,40,.55) 52%, rgba(25,47,40,0) 66%); }
-  body.rd .rd-hero--cover .rd-hero__copy { padding-top: calc(100vw * 1.25 - 150px); padding-bottom: 40px; }
+  body.rd .rd-hero--cover .rd-hero__shade { background: none; }
+  body.rd .rd-hero--cover .rd-hero__copy { padding-top: calc(100vw * 1.25 + 32px); padding-bottom: 40px; }
   body.rd .rd-hero--cover { background: var(--forest); }
 }
 body.rd footer.rd-foot { background: var(--forest); color: var(--sand); border-top: 0; padding-bottom: 28px; }
