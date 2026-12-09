@@ -12,16 +12,13 @@
   <a href="#main" class="skip-link">Skip to content</a>
 {{> rd-header }}
 <main id="main">
-  <!-- HERO — New to the house? -->
-  <section class="rd-page-hero rd-ft-hero" aria-labelledby="ft-title">
-    <img src="{{ newhere.main.ft_hero_image }}" alt="A smiling member standing on the FlowFormer in the walnut-lined studio" style="object-position:50% 30%">
-    <div class="rd-page-hero__shade" aria-hidden="true"></div>
-    <div class="rd-wrap">
-      <p class="rd-eyebrow rd-eyebrow--light">{{ newhere.main.ft_hero_eyebrow }}</p>
-      <h1 id="ft-title" class="rd-h2 rd-ft-hero__title">{{ newhere.main.ft_hero_title_html | raw }}</h1>
-      <p class="rd-lead">{{ newhere.main.ft_hero_lead }}</p>
-      <div class="rd-ctas"><a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14820" class="rd-btn rd-btn--light">Book your $10 class</a><a href="#offers" class="rd-btn rd-btn--ghost">See intro offers</a></div>
-    </div>
+  <!-- BANNER — brand film (photo hero kept in yml: ft_hero_*) -->
+  <section class="rd-ft-banner" aria-label="flowhouse brand film">
+    <video autoplay muted loop webkit-playsinline disablepictureinpicture playsinline preload="metadata" poster="/images/video/hero-poster-v2.jpg" aria-label="flowhouse brand film">
+          <source src="/videos/flowhouse-hero-mobile-v2.mp4" type="video/mp4" media="(max-width: 767px)">
+          <source src="/videos/flowhouse-hero-v2.mp4" type="video/mp4">
+          <source src="/videos/flowhouse-hero-v2.webm" type="video/webm">
+        </video>
   </section>
 
   <!-- WELCOME — centered statement -->
@@ -29,19 +26,13 @@
     <div class="rd-wrap">
       <h2 id="ft-welcome" class="rd-ft-statement" data-rv>{{ newhere.main.ft_welcome_title_html | raw }}</h2>
       <p class="rd-lead" data-rv>{{ newhere.main.ft_welcome_body }}</p>
+      <div class="rd-ctas rd-ft-welcome__ctas" data-rv><a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14820" class="rd-btn rd-btn--light">Book your $10 class</a><a href="#offers" class="rd-btn rd-btn--ghost">See intro offers</a></div>
     </div>
   </section>
 
   <!-- START WITH INTRO — the brand film beside the Intro class -->
   <section class="rd-sec rd-ft-intro" aria-labelledby="ft-intro">
-    <div class="rd-wrap rd-ft-intro__grid">
-      <div class="rd-ft-intro__video" data-rv>
-        <video controls muted playsinline preload="metadata" poster="/images/video/hero-poster.jpg" aria-label="flowhouse brand film">
-          <source src="/videos/flowhouse-hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
-          <source src="/videos/flowhouse-hero.mp4" type="video/mp4">
-          <source src="/videos/flowhouse-hero.webm" type="video/webm">
-        </video>
-      </div>
+    <div class="rd-wrap rd-ft-intro__grid rd-ft-intro__grid--solo">
       <div class="rd-ft-intro__copy">
         <p class="rd-eyebrow" data-rv>{{ newhere.main.ft_intro_eyebrow }}</p>
         <h2 id="ft-intro" class="rd-h3" data-rv>{{ newhere.main.ft_intro_title }}</h2>

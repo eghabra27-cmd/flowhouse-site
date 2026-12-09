@@ -7,8 +7,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=9">
-<link rel="stylesheet" href="css/rd.css?v=13">
+<link rel="stylesheet" href="css/site.css?v=12">
+<link rel="stylesheet" href="css/rd.css?v=14">
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="brand/favicon-180.png">
@@ -63,16 +63,13 @@
 </aside>
 
 <main id="main">
-  <!-- HERO — New to the house? -->
-  <section class="rd-page-hero rd-ft-hero" aria-labelledby="ft-title">
-    <img src="/images/uploads/Tezza-0754.JPG" alt="A smiling member standing on the FlowFormer in the walnut-lined studio" style="object-position:50% 30%">
-    <div class="rd-page-hero__shade" aria-hidden="true"></div>
-    <div class="rd-wrap">
-      <p class="rd-eyebrow rd-eyebrow--light">first timers</p>
-      <h1 id="ft-title" class="rd-h2 rd-ft-hero__title">New to <em>the house?</em></h1>
-      <p class="rd-lead">Your first class is $10. Come as you are. We'll set you up on the FlowFormer, walk you through the springs and move with you the whole way.</p>
-      <div class="rd-ctas"><a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14820" class="rd-btn rd-btn--light">Book your $10 class</a><a href="#offers" class="rd-btn rd-btn--ghost">See intro offers</a></div>
-    </div>
+  <!-- BANNER — brand film (photo hero kept in yml: ft_hero_*) -->
+  <section class="rd-ft-banner" aria-label="flowhouse brand film">
+    <video autoplay muted loop webkit-playsinline disablepictureinpicture playsinline preload="metadata" poster="/images/video/hero-poster-v2.jpg" aria-label="flowhouse brand film">
+          <source src="/videos/flowhouse-hero-mobile-v2.mp4" type="video/mp4" media="(max-width: 767px)">
+          <source src="/videos/flowhouse-hero-v2.mp4" type="video/mp4">
+          <source src="/videos/flowhouse-hero-v2.webm" type="video/webm">
+        </video>
   </section>
 
   <!-- WELCOME — centered statement -->
@@ -80,19 +77,13 @@
     <div class="rd-wrap">
       <h2 id="ft-welcome" class="rd-ft-statement" data-rv>Welcome to <em>flowhouse.</em></h2>
       <p class="rd-lead" data-rv>Reformer strength, barre burn and coastal calm, all under one house. Everyone is welcome here, whether it's your first class or your five hundredth.</p>
+      <div class="rd-ctas rd-ft-welcome__ctas" data-rv><a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Dcredits-14820" class="rd-btn rd-btn--light">Book your $10 class</a><a href="#offers" class="rd-btn rd-btn--ghost">See intro offers</a></div>
     </div>
   </section>
 
   <!-- START WITH INTRO — the brand film beside the Intro class -->
   <section class="rd-sec rd-ft-intro" aria-labelledby="ft-intro">
-    <div class="rd-wrap rd-ft-intro__grid">
-      <div class="rd-ft-intro__video" data-rv>
-        <video controls muted playsinline preload="metadata" poster="/images/video/hero-poster.jpg" aria-label="flowhouse brand film">
-          <source src="/videos/flowhouse-hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
-          <source src="/videos/flowhouse-hero.mp4" type="video/mp4">
-          <source src="/videos/flowhouse-hero.webm" type="video/webm">
-        </video>
-      </div>
+    <div class="rd-wrap rd-ft-intro__grid rd-ft-intro__grid--solo">
       <div class="rd-ft-intro__copy">
         <p class="rd-eyebrow" data-rv>start here</p>
         <h2 id="ft-intro" class="rd-h3" data-rv>Start with Intro.</h2>

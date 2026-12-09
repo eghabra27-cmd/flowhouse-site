@@ -44,11 +44,11 @@
   --c-walnut-soft: #4a4644;
   --c-walnut-deep: #2a2827;
 
-  --c-oxblood: #af2413;
-  --c-oxblood-hover: #8f1d0f;
+  --c-oxblood: #192f28;
+  --c-oxblood-hover: #0e2b31;
   --c-pink: #d9b4a1;
   --c-pink-soft: #ecd9ce;
-  --c-clay: #af2413;
+  --c-clay: #192f28;
 
   --shadow-sm: 0 1px 2px rgba(53,50,49,.06), 0 2px 8px rgba(53,50,49,.04);
   --shadow-md: 0 10px 32px rgba(53,50,49,.10);
@@ -1355,7 +1355,7 @@ body.no-bookbar .site-footer { margin-bottom: 0; }
 }
 .roster-card__photo span {
   font-family: var(--ff-serif); font-style: italic;
-  font-size: 2.4rem; color: rgba(175,36,19,0.28);
+  font-size: 2.4rem; color: rgba(25,47,40,0.28);
 }
 .roster-card__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .roster-card__body { padding: var(--s-5); }
@@ -1934,7 +1934,7 @@ body.ex-modal-open { overflow: hidden; }
   }
 }
 
-/* ---------- Club Reformer-style palette: cream #F9F5F0 · charcoal #353231 · tomato red #AF2413 · blush #D9B4A1 ---------- */
+/* ---------- Club Reformer-style palette: cream #F9F5F0 · charcoal #353231 · tomato red #192f28 · blush #D9B4A1 ---------- */
 /* colored bands become the blush band with charcoal text (light text isn't readable on blush) */
 .section--clay { background: #d9b4a1; color: var(--c-ink); }
 .section--clay h1, .section--clay h2, .section--clay h3, .section--clay h4 { color: var(--c-ink); }
@@ -1947,7 +1947,7 @@ body.ex-modal-open { overflow: hidden; }
 .section--clay .form-success h4, .section--clay .form-success p { color: var(--c-ink); }
 .section--clay small.form-note, .section--clay .form-note { color: var(--c-ink) !important; }
 .ex-dot--barre, .level-badge--all::before { background: #d9b4a1; }
-.ex-c-barre { color: #8f1d0f; }
+.ex-c-barre { color: #0e2b31; }
 
 /* ---------- homepage · sanctuary intro (who we are · the equipment · the experience) — modeled on jetsetpilates.com ---------- */
 .sanctuary .sanct-row {
@@ -2271,7 +2271,7 @@ body.ex-modal-open { overflow: hidden; }
   content: counter(house); position: absolute; top: .85rem; left: .95rem; z-index: 1;
   font-family: var(--ff-serif); font-style: italic; color: #fffdfb; font-size: 1.05rem; text-shadow: 0 1px 8px rgba(0,0,0,.35);
 }
-.team-house .roster-card__photo span { font-size: clamp(4rem, 8vw, 6rem); color: rgba(175,36,19,.35); }
+.team-house .roster-card__photo span { font-size: clamp(4rem, 8vw, 6rem); color: rgba(25,47,40,.35); }
 .team-house .roster-card__body { padding: var(--s-5, 1.25rem) 0 0; }
 .team-house .roster-card__body .eyebrow { font-size: var(--fs-tiny); letter-spacing: .18em; color: var(--c-oxblood); font-weight: 600; }
 .team-house .roster-card__body strong {
@@ -2585,7 +2585,7 @@ body.ex-modal-open { overflow: hidden; }
 .pe-hint { font-size: .82rem; color: var(--c-muted); line-height: 1.5; transition: color var(--t-fast); }
 .pe-hint.is-warn { color: var(--c-oxblood); }
 .pe-actions { display: grid; gap: 1rem; margin-top: .5rem; }
-.pe-error { margin: 0; padding: .9rem 1rem; border-left: 2px solid var(--c-oxblood); background: rgba(175,36,19,.06); color: var(--c-ink); font-size: .9rem; line-height: 1.55; }
+.pe-error { margin: 0; padding: .9rem 1rem; border-left: 2px solid var(--c-oxblood); background: rgba(25,47,40,.06); color: var(--c-ink); font-size: .9rem; line-height: 1.55; }
 .pe-small { margin: 0; font-size: .8rem; color: var(--c-muted); line-height: 1.6; }
 .pe-btn.is-loading { position: relative; }
 .pe-success { padding: clamp(2.5rem, 6vw, 4.5rem) 0; border-top: 1px solid var(--c-ink); border-bottom: 1px solid var(--c-ink); text-align: center; outline: 0; animation: peFade .7s var(--ease); }
@@ -2853,3 +2853,26 @@ html.nl-lock { overflow: hidden; }
 /* Popup photo has words in the middle; keep them in frame */
 .nl-pop__img { object-position: 50% 45%; aspect-ratio: 1 / 1; }
 @media (min-width: 720px) { .nl-pop__img { aspect-ratio: auto; object-position: 50% 50%; } }
+
+/* ==========================================================================
+   FONTS — Open Sauce One site-wide (OFL, self-hosted in /fonts/open-sauce-one).
+   The homepage lineup and the schedule booking widget keep DM Sans.
+   Overprint TM (Type Mania, paid webfont license) slot for headlines:
+   once the licensed WOFF2 is in /fonts/overprint-tm/, add its @font-face and
+   put 'Overprint TM' first in --ff-headline below.
+   Delete this block to return to DM Sans / Inter / Instrument Serif.
+   ========================================================================== */
+@font-face{font-family:'Open Sauce One';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/open-sauce-one/open-sauce-one-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Open Sauce One';font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/open-sauce-one/open-sauce-one-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Open Sauce One';font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/open-sauce-one/open-sauce-one-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Open Sauce One';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/open-sauce-one/open-sauce-one-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Open Sauce One';font-style:normal;font-weight:800;font-display:swap;src:url(../fonts/open-sauce-one/open-sauce-one-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Open Sauce One';font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/open-sauce-one/open-sauce-one-latin-400-italic.woff2) format('woff2')}
+
+:root { --ff-body: 'Open Sauce One', system-ui, -apple-system, 'Segoe UI', sans-serif; --ff-headline: 'Open Sauce One', system-ui, sans-serif; }
+html body, html body * { font-family: var(--ff-body) !important; }
+html body :is(h1, h2, h3, .rd-h1, .rd-h2, .rd-h3, .h1, .h2, .h3, .rd-ft-statement) { font-family: var(--ff-headline) !important; }
+html body em { font-style: normal; }
+/* keep DM Sans where she likes it: homepage lineup + schedule widget */
+html body :is(.rd-lineup, .rd-lineup *, .mt-embed-wrap, .mt-embed-wrap *, [data-mariana-integrations], [data-mariana-integrations] *) { font-family: 'DM Sans', system-ui, sans-serif !important; }
+html body :is(em, i, .rd-ft-statement, .rd-hero__sub, .rd-wcard__tag, .rd-quote p, .rd-ft-101 .rd-faq summary) { font-style: normal; }
