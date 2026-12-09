@@ -728,3 +728,4 @@ body.rd .rd-spot-pill__play { background: #fef5dc; color: #231815; }
   .rd-ft-film__grid { grid-template-columns: 1fr; }
   .rd-ft-film__frame { aspect-ratio: 4 / 5; }
 }
+@media (max-width: 760px) { .rd-ft-hero > img { object-position: 62% 35% !important; } }
