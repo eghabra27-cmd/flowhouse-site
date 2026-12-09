@@ -2886,10 +2886,10 @@ html body :is(em, i, .rd-ft-statement, .rd-hero__sub, .rd-wcard__tag, .rd-quote 
 
 /* ---------- PALETTE (Dec 2026): chocolate, butter, powder blue, cherry — matches rd.css ---------- */
 :root {
-  --c-bg: #fef5dc; --c-bg-soft: #feeda7; --c-surface: #fffaea; --c-card: #fffaea;
-  --c-ink: #572013; --c-ink-soft: #911a1d; --c-muted: #7a4a3e;
+  --c-bg: #fef5dc; --c-bg-soft: #d3e6f7; --c-surface: #fffaea; --c-card: #fffaea;
+  --c-ink: #572013; --c-ink-soft: #6b3a2c; --c-muted: #7a4a3e;
   --c-divider: rgba(87,32,19,.10); --c-divider-strong: rgba(87,32,19,.18);
-  --c-walnut: #572013; --c-walnut-soft: #911a1d; --c-walnut-deep: #3d160d;
-  --c-oxblood: #911a1d; --c-oxblood-hover: #572013; --c-clay: #911a1d;
+  --c-walnut: #572013; --c-walnut-soft: #6b3a2c; --c-walnut-deep: #3d160d;
+  --c-oxblood: #572013; --c-oxblood-hover: #3d160d; --c-clay: #572013;
   --c-pink: #d3e6f7; --c-pink-soft: #e6f0fa;
 }
