@@ -2886,10 +2886,10 @@ html body :is(em, i, .rd-ft-statement, .rd-hero__sub, .rd-wcard__tag, .rd-quote 
 
 /* ---------- PALETTE (Dec 2026): chocolate, butter, powder blue, cherry — matches rd.css ---------- */
 :root {
-  --c-bg: #fff8ca; --c-bg-soft: #f5efc6; --c-surface: #fffbe0; --c-card: #fffbe0;
-  --c-ink: #2d120d; --c-ink-soft: #4a2e27; --c-muted: #6b5249;
-  --c-divider: rgba(45,18,13,.10); --c-divider-strong: rgba(45,18,13,.18);
-  --c-walnut: #2d120d; --c-walnut-soft: #4a2e27; --c-walnut-deep: #1f0c09;
-  --c-oxblood: #4a2e27; --c-oxblood-hover: #911a1d; --c-clay: #6b0b0c;
-  --c-pink: #cde3e8; --c-pink-soft: #e3eff2;
+  --c-bg: #fef5dc; --c-bg-soft: #feeda7; --c-surface: #fffaea; --c-card: #fffaea;
+  --c-ink: #572013; --c-ink-soft: #911a1d; --c-muted: #7a4a3e;
+  --c-divider: rgba(87,32,19,.10); --c-divider-strong: rgba(87,32,19,.18);
+  --c-walnut: #572013; --c-walnut-soft: #911a1d; --c-walnut-deep: #3d160d;
+  --c-oxblood: #911a1d; --c-oxblood-hover: #572013; --c-clay: #911a1d;
+  --c-pink: #d3e6f7; --c-pink-soft: #e6f0fa;
 }
