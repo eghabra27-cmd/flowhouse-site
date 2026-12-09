@@ -2883,3 +2883,13 @@ html body :is(em, i, .rd-ft-statement, .rd-hero__sub, .rd-wcard__tag, .rd-quote 
 .wk-hero__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,9,.72) 0%, rgba(10,10,9,.35) 45%, rgba(10,10,9,0) 75%); }
 .wk-hero__copy { position: relative; z-index: 1; min-height: inherit; max-width: 46rem; }
 @media (max-width: 760px) { .wk-hero__media::after { background: linear-gradient(0deg, rgba(10,10,9,.8) 0%, rgba(10,10,9,.3) 55%, rgba(10,10,9,.1) 100%); } }
+
+/* ---------- PALETTE (Dec 2026): chocolate, butter, powder blue, cherry — matches rd.css ---------- */
+:root {
+  --c-bg: #fef5dc; --c-bg-soft: #f5efc6; --c-surface: #fffaea; --c-card: #fffaea;
+  --c-ink: #231815; --c-ink-soft: #4a2e27; --c-muted: #6b5249;
+  --c-divider: rgba(35,24,21,.10); --c-divider-strong: rgba(35,24,21,.18);
+  --c-walnut: #231815; --c-walnut-soft: #4a2e27; --c-walnut-deep: #1a110f;
+  --c-oxblood: #4a2e27; --c-oxblood-hover: #911a1d; --c-clay: #4d0e12;
+  --c-pink: #d3e6f7; --c-pink-soft: #e6f0fa;
+}
