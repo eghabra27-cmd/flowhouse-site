@@ -689,7 +689,8 @@ body.rd .rd-nav__links a { color: rgba(254,245,220,.82); }
 body.rd .rd-nav__links a:hover, body.rd .rd-nav__links a.is-active { color: #fef5dc; }
 body.rd .rd-music__shade { background: linear-gradient(90deg, rgba(145,26,29,.92) 0%, rgba(145,26,29,.6) 50%, rgba(145,26,29,.2) 100%); }
 body.rd .rd-page-hero--ox .rd-page-hero__shade { background: linear-gradient(90deg, rgba(145,26,29,.9), rgba(145,26,29,.3)); }
-body.rd .rd-hero--cover .rd-hero__shade { background: linear-gradient(0deg, rgba(87,32,19,.58) 0%, rgba(87,32,19,.26) 45%, rgba(87,32,19,.38) 100%); }
+body.rd .rd-hero--cover .rd-hero__shade { background: none !important; }
+body.rd .rd-hero--cover .rd-hero__copy { text-shadow: 0 1px 18px rgba(0,0,0,.45), 0 1px 3px rgba(0,0,0,.35); }
 body.rd .rd-lineup__card { border-color: rgba(87,32,19,.1); }
 body.rd .rd-spread, body.rd .rd-community__grid a { background: var(--butter); }
 /* cards: butter + powder blue */
@@ -713,7 +714,7 @@ body.rd .rd-plcard { background: var(--soil); color: #fef5dc !important; }
 body.rd .rd-plcard:hover { background: var(--teal); }
 body.rd .rd-spot-pill { background: rgba(87,32,19,.85); }
 body.rd .rd-spot-pill__play { background: #fef5dc; color: #572013; }
-@media (max-width: 760px) { body.rd .rd-hero--cover { background: var(--forest); } }
+@media (max-width: 760px) { body.rd .rd-hero--cover { background: #141211; } }
 
 /* First timers — Pure Barre-style: photo hero, welcome, video left + copy right */
 .rd-ft-hero .rd-h2 em { font-style: normal; }
