@@ -35,10 +35,10 @@
       <p class="rd-eyebrow" data-rv>{{ music.main.more_eyebrow }}</p>
       <h2 id="mu-more" class="rd-h3" data-rv>{{ music.main.more_headline }}</h2>
       <div class="rd-mixes__grid">
-        {{#each music.main.more}}<div class="rd-mixes__item" data-rv>
-          <p class="rd-mixes__name">{{ this.name }}</p>
-          <iframe title="{{ this.name }} playlist on Spotify" src="https://open.spotify.com/embed/playlist/{{ this.id }}?utm_source=generator&theme=0" width="100%" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-        </div>
+        {{#each music.main.more}}<a class="rd-mixes__item rd-plcard" href="https://open.spotify.com/playlist/{{ this.id }}" target="_blank" rel="noopener" data-rv>
+          <img src="/images/music/{{ this.id }}.jpg" alt="" width="120" height="120" loading="lazy">
+          <span class="rd-plcard__txt"><b>{{ this.name }}</b><small>flowhouse</small><em>Play on Spotify ↗</em></span>
+        </a>
         {{/each}}
       </div>
     </div>

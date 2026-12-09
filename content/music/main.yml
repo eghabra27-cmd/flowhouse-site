@@ -2,10 +2,10 @@
 # To change the main mix, swap main_playlist_id for another playlist ID (the part after /playlist/ in the Spotify link).
 eyebrow: press play
 headline: The mixes
-main_playlist_id: "0HWsCw9LBeZgxvHAl54iSQ"
+main_playlist_id: "7GmFZ2zMVQaijIj5O4i1qI"
 main_caption: The flowhouse playlist, streamed from Spotify.
 open_label: Open in Spotify
-open_href: "https://open.spotify.com/user/azt6cs2eihylfg05z1w55uhgf"
+open_href: "https://open.spotify.com/playlist/7GmFZ2zMVQaijIj5O4i1qI"
 more_eyebrow: by class
 more_headline: Pick your flow
 more:

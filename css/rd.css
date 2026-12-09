@@ -610,3 +610,12 @@ body.rd .rd-nav__links a { color: #e6e8e3; }
 .rd-ab-letter__close { font-weight: 600; margin-top: 8px; }
 .rd-ab-letter__sign { line-height: 1.5; }
 .rd-ab-letter__sign span { font-size: 1.6rem; font-weight: 600; letter-spacing: -.01em; }
+
+/* Music — class playlist cards (Spotify embeds showed the owner's name) */
+.rd-plcard { display: flex; gap: 16px; align-items: center; padding: 14px; border-radius: 14px; background: #1f1d1c; color: #f7f6f2 !important; text-decoration: none; transition: background .2s; }
+.rd-plcard:hover { background: #192f28; }
+.rd-plcard img { width: 120px; height: 120px; border-radius: 8px; object-fit: cover; flex: none; }
+.rd-plcard__txt { display: flex; flex-direction: column; gap: 4px; }
+.rd-plcard__txt b { font-size: 1.25rem; font-weight: 600; }
+.rd-plcard__txt small { font-size: .85rem; opacity: .7; }
+.rd-plcard__txt em { font-style: normal; font-size: .8rem; margin-top: 10px; letter-spacing: .04em; }
