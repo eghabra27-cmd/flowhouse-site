@@ -4,8 +4,8 @@
 hero:
   title: The workout.
   body: Get to know the FlowFormer, the movements and the classes behind every flowhouse session.
-  image: /images/v4/workout-hero-barre.jpg
-  image_alt: Two women in brown and sage activewear at a wooden barre, one leaning on the bar, one in a plié with arms overhead.
+  image: /images/v4/workout-hero-props.jpg
+  image_alt: A flowhouse cork block and two black weighted balls on a mat in the studio.
 
 library:
   title: Discover the exercises.

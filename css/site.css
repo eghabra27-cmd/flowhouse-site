@@ -2876,4 +2876,4 @@ html body em { font-style: normal; }
 /* keep DM Sans where she likes it: homepage lineup + schedule widget */
 html body :is(.rd-lineup, .rd-lineup *, .mt-embed-wrap, .mt-embed-wrap *, [data-mariana-integrations], [data-mariana-integrations] *) { font-family: 'DM Sans', system-ui, sans-serif !important; }
 html body :is(em, i, .rd-ft-statement, .rd-hero__sub, .rd-wcard__tag, .rd-quote p, .rd-ft-101 .rd-faq summary) { font-style: normal; }
-.wk-hero__media img[src*="workout-hero-barre"] { object-position: center 30%; }
+.wk-hero__media img[src*="workout-hero-props"] { object-position: center 62%; }
