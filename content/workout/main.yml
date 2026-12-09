@@ -13,63 +13,51 @@ library:
     - id: core
       label: Core
       exercises:
-        - name: Kneeling crunch
-          image: /images/v4/workout/library/kneeling-crunch.jpg
-          body: Kneel on the carriage with your hands on the front platform. Round your spine and draw your knees in toward your hands, then let the carriage travel back with control.
-        - name: High bar pike
-          image: /images/v4/workout/library/high-bar-pike.jpg
-          body: Hands on the high bar, feet on the carriage in a long plank. Lift your hips toward the ceiling to pull the carriage in, then lower back to plank without letting the hips sag.
-        - name: Jack rabbit
-          image: /images/v4/workout/library/jack-rabbit.jpg
-          body: Start in a plank with your hands on the front platform. Drive both knees toward your chest as the carriage glides in, keeping your shoulders still, then extend back out slowly.
-        - name: Seated ab crunch
-          image: /images/v4/workout/library/seated-ab-crunch.jpg
-          body: Sit tall on the carriage and reach your arms forward. Curl back into a C-curve, ribs drawing down toward your hips, then rebuild your spine to tall one vertebra at a time.
+        - name: "Kneeling crunch"
+          image: /images/v4/workout/editorial/kneeling-crunch.jpg
+          body: "Forearms on the front platform, legs long on the carriage. Round your spine and draw your ribs toward your hips to pull the carriage in, then let it travel back with control."
+        - name: "Short box series"
+          image: /images/v4/workout/editorial/short-box-series.jpg
+          body: "Sit tall on the box with your feet anchored. Round back into a C-curve, hinge, side bend and twist, rebuilding to tall sitting between each one."
     - id: lower
       label: Lower body
       exercises:
-        - name: Power lunge
-          image: /images/v4/workout/library/power-lunge.jpg
-          body: Front foot on the platform, back knee on the carriage. Press the carriage back through your back leg, then drive through your front heel to pull it home with control.
-        - name: Floor lunge
-          image: /images/v4/workout/library/floor-lunge.jpg
-          body: One foot on the floor beside the FlowFormer, the other on the carriage. Bend your front knee as the carriage glides out, keep the knee over your ankle, and press up to return.
-        - name: Lateral lunge
-          image: /images/v4/workout/library/lateral-lunge.jpg
-          body: Stand with one foot on the platform and one on the carriage. Push the carriage out to the side as your standing knee bends, chest lifted, then squeeze your inner thighs to close.
-        - name: Hamstring curl
-          image: /images/v4/workout/library/hamstring-curl.jpg
-          body: Lie on your back with your heels on the platform and lift your hips. Curl your heels toward you to draw the carriage in, then lengthen your legs slowly without dropping your hips.
+        - name: "Hamstring curls"
+          image: /images/v4/workout/editorial/hamstring-curls.jpg
+          body: "Lie on your back with your feet on the platform. Curl against the springs from the back of your thighs, keeping your hips steady, then release slowly."
+        - name: "Seated leg press"
+          image: /images/v4/workout/editorial/seated-leg-press.jpg
+          body: "Sit tall with a hand on the bar and one foot on the carriage. Press through your heel to drive the carriage away, then let it come back with control."
+        - name: "Spider kick"
+          image: /images/v4/workout/editorial/spider-kick-external-rotation.jpg
+          body: "One hand on the bar, one foot on the platform, the other on the carriage. Sweep the back leg out and around with the hip turned out, controlling the carriage both ways."
     - id: obliques
       label: Obliques
       exercises:
-        - name: Side plank
-          image: /images/v4/workout/library/side-plank.jpg
-          body: One hand on the front platform, feet stacked on the carriage. Lift your hips into one long line from head to heel and hold, without rolling forward or back.
-        - name: Oblique twist
-          image: /images/v4/workout/library/oblique-twist.jpg
-          body: Kneel sideways on the carriage holding the strap at your chest. Rotate your ribs away from the FlowFormer while your hips stay still, then return slowly against the spring.
-        - name: Seated chop
-          image: /images/v4/workout/library/seated-chop.jpg
-          body: Sit on the carriage holding one strap low beside your hip. Pull it up and across your body on a diagonal, letting your obliques lead the rotation, then lower with control.
-        - name: Oblique mermaid
-          image: /images/v4/workout/library/oblique-mermaid.jpg
-          body: Seated at the front of the FlowFormer with your hands behind your head. Bend to the side, then use your obliques to lift back up to tall instead of relaxing into a stretch.
+        - name: "Side plank"
+          image: /images/v4/workout/editorial/side-plank.jpg
+          body: "One hand on the front platform, feet stacked on the carriage. Lift your hips into one long line from head to heel and hold without rolling forward or back."
+        - name: "Oblique crunch"
+          image: /images/v4/workout/editorial/oblique-crunch.jpg
+          body: "Forearms on the front platform, knees on the carriage. Draw your ribs toward the opposite hip as the carriage comes in, then lengthen back out with control."
+        - name: "Seated chop"
+          image: /images/v4/workout/editorial/seated-chop.jpg
+          body: "Sit on the carriage with your knees bent, holding one strap low by your hip. Pull it up and across your body on a diagonal, rotating as your arms rise, hips still."
     - id: upper
       label: Upper body
       exercises:
-        - name: Bicep curl
-          image: /images/v4/workout/library/bicep-curl.jpg
-          body: Kneel tall holding the straps, elbows pinned to your ribs. Curl your hands toward your shoulders, pause, then lower for two to three counts against the springs.
-        - name: Shoulder press
-          image: /images/v4/workout/library/shoulder-press.jpg
-          body: Kneel tall with the handles at shoulder height. Press both arms overhead without shrugging, then lower slowly, keeping your ribs stacked over your hips.
-        - name: Serve a tray
-          image: /images/v4/workout/library/serve-a-tray.jpg
-          body: Kneel facing the platform, elbows bent and palms up as if holding a tray. Press your arms forward and slightly up, shoulders down, then bend back in with control.
-        - name: Push-up
-          image: /images/v4/workout/library/push-up.jpg
-          body: Hands on the front platform, feet on the carriage in a long plank. Lower your chest toward the platform with elbows back at 45 degrees, then press up without letting the carriage roll.
+        - name: "Newspaper"
+          image: /images/v4/workout/editorial/facing-back-newspaper.jpg
+          body: "Kneel tall facing the back, a strap in each hand. Draw your elbows back along your ribs and twist your forearms like you're wringing a newspaper, then return with control."
+        - name: "Lat pull down"
+          image: /images/v4/workout/editorial/lat-pull-down.jpg
+          body: "Hold the handles with your arms reaching long. Pull down and back, elbows toward your ribs, led by your shoulder blades, then reach back out slowly."
+        - name: "External rotation"
+          image: /images/v4/workout/editorial/facing-side-external-rotation.jpg
+          body: "Kneel side-on holding the strap, elbow pinned to your ribs. Rotate your forearm out away from your body and back, moving only at the shoulder."
+        - name: "Bicep, lat & tricep curl"
+          image: /images/v4/workout/editorial/bicep-curl-lat-curl-tricep-curl.jpg
+          body: "Kneel on the carriage with the straps in hand. Curl, pull and press through three arm moves in one set, without letting the springs go slack in between."
 
 formats:
   title: Class formats.
