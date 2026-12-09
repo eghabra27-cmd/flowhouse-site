@@ -2883,3 +2883,7 @@ html body :is(em, i, .rd-ft-statement, .rd-hero__sub, .rd-wcard__tag, .rd-quote 
 .wk-hero__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,9,.72) 0%, rgba(10,10,9,.35) 45%, rgba(10,10,9,0) 75%); }
 .wk-hero__copy { position: relative; z-index: 1; min-height: inherit; max-width: 46rem; }
 @media (max-width: 760px) { .wk-hero__media::after { background: linear-gradient(0deg, rgba(10,10,9,.8) 0%, rgba(10,10,9,.3) 55%, rgba(10,10,9,.1) 100%); } }
+/* Original flowhouse palette */
+:root { --c-bg: #f9f5f0; --c-bg-soft: #f4ebe5; --c-surface: #fcfaf7; --c-card: #ffffff; --c-ink: #353231; --c-ink-soft: #5a5553; --c-muted: #6e6866;
+  --c-divider: rgba(53,50,49,.12); --c-divider-strong: rgba(53,50,49,.2); --c-walnut: #353231; --c-walnut-soft: #4a4644; --c-walnut-deep: #2a2827;
+  --c-oxblood: #af2413; --c-oxblood-hover: #8f1d0f; --c-clay: #af2413; --c-pink: #d9b4a1; --c-pink-soft: #ecd9ce; }

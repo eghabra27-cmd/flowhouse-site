@@ -691,3 +691,32 @@ body.rd .rd-nav__links a { color: #e6e8e3; }
   .rd-vhero__cta { bottom: 28px; }
 }
 body.rd .rd-vhero .rd-btn--light { background: #fff; color: #121212; } body.rd .rd-vhero .rd-btn--light:hover { background: #e6e8e3; color: #121212; }
+
+/* Original flowhouse palette: charcoal #353231, rust #af2413, sand #f9f5f0, blush #d9b4a1 */
+body.rd {
+  --bg: #f9f5f0; --bg-2: #f4ebe5; --card: #fcfaf7; --card-2: #ecd9ce;
+  --sand: #353231; --sand-dim: rgba(53,50,49,.78); --sand-mute: rgba(53,50,49,.55); --line: rgba(53,50,49,.14);
+  --ox: #af2413; --ox-deep: #8f1d0f; --blush: #af2413; --forest: #353231; --teal: #2a2827;
+}
+body.rd .rd-banner, body.rd .rd-nav, body.rd .rd-hero, body.rd .rd-vhero, body.rd .rd-music, body.rd .rd-marquee, body.rd .rd-app__card,
+body.rd .rd-foot-wrap, body.rd footer.rd-foot, body.rd .rd-foot__news, body.rd .rd-page-hero, body.rd .rd-live, body.rd .rd-spot,
+body.rd .book-bar, body.rd .rd-film, body.rd .rd-wcard { --sand: #f9f5f0; --sand-dim: rgba(249,245,240,.82); --sand-mute: rgba(249,245,240,.6); --line: rgba(249,245,240,.16); }
+body.rd .rd-banner { background: #af2413; color: #f4ebe5; } body.rd .rd-banner a { color: #fff; }
+body.rd .rd-nav__links a { color: #d9b4a1; } body.rd .rd-nav__links a:hover, body.rd .rd-nav__links a.is-active { color: #f9f5f0; }
+body.rd .rd-music__shade { background: linear-gradient(90deg, rgba(53,50,49,.9) 0%, rgba(53,50,49,.55) 50%, rgba(53,50,49,.15) 100%); }
+body.rd .rd-btn--light { background: #af2413; color: #f9f5f0; } body.rd .rd-btn--ghost { border-color: rgba(53,50,49,.45); color: #353231; }
+body.rd :is(.rd-nav, .rd-hero, .rd-music, .rd-app__card, .rd-foot__news, .rd-page-hero, .rd-live, .book-bar) .rd-btn--light { background: #af2413; color: #f9f5f0; }
+body.rd .rd-menu__meta .rd-btn--light { background: #af2413; color: #f9f5f0; }
+body.rd .book-bar .btn { background: #af2413; color: #f9f5f0; }
+body.rd .rd-arrow { border-color: rgba(53,50,49,.45); color: #353231; }
+body.rd .rd-price { background: #f4ebe5; border-color: rgba(53,50,49,.12); }
+body.rd .rd-price.is-featured { background: #af2413; --sand: #f9f5f0; --sand-dim: rgba(249,245,240,.85); color: #f9f5f0; }
+body.rd .rd-price.is-featured :is(p, h3, small) { color: #f9f5f0; }
+body.rd .rd-price.is-featured .rd-btn--light { background: #f9f5f0; color: #af2413; }
+body.rd .rd-lineup__card, body.rd .rd-acc__item { border-color: rgba(53,50,49,.1); }
+body.rd .rd-spot-pill { background: rgba(53,50,49,.88); }
+body.rd .rd-spot-pill__play { background: #af2413; color: #f9f5f0; }
+
+/* Homepage: no info bar above the menu */
+body[data-page="home"] .rd-banner { display: none; }
+body.rd .rd-vhero .rd-btn--light { background: #af2413; color: #f9f5f0; } body.rd .rd-vhero .rd-btn--light:hover { background: #8f1d0f; color: #f9f5f0; }
