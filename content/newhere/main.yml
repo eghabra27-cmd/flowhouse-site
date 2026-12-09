@@ -12,7 +12,7 @@ expect_items:
   - Lower body, oblique, and upper body blocks — time-under-tension reps, slow eccentrics, and long-lever arms on the cables.
   - One continuous, breath-led flow. Your instructor guides every movement, transition, and spring change, and modifications are always available.
   - A final core push, then a slow stretch and cool down — you'll walk out taller than you came in.
-expect_note: "First time on the reformer? Start with an Intro class — paced and cued for first-time movers, the place to learn the reformer before anything else."
+expect_note: "First time on the reformer? Arrive about ten minutes early your first time and your instructor will walk you through the FlowFormer, the springs and the straps."
 
 reviews_eyebrow: in their words
 reviews_headline: What our members say.
@@ -69,7 +69,7 @@ faq_headline: The most common questions from new clients.
 faq_aside: Can't find your question? Email info@flowhouserb.com — we read everything.
 faqs:
   - question: Where should I start?
-    answer: "Start with an Intro class if you're new to reformer pilates — it's paced and cued for first-timers so you learn the FlowFormer setup and springs before anything else. From there, flowformer, Reformer Yin and flowbarre are all open to you. flowformer is all levels: our instructors give modifications and progressions throughout, and there's standing work built in."
+    answer: "Pick the class that sounds good to you. flowformer is all levels: our instructors give modifications and progressions throughout, and there's standing work built in. Arrive about ten minutes early your first time and your instructor will walk you through the FlowFormer, the springs and the straps."
   - question: I've never done pilates. Is this for me?
     answer: Yes — and especially yes. Reformer pilates is one of the most beginner-friendly strength practices because the machine supports you while it challenges you.
   - question: How fit do I need to be to start?
@@ -79,7 +79,7 @@ faqs:
   - question: Can I take class while pregnant or post-partum?
     answer: "Our classes welcome every body, including post-partum. If you're pregnant, please check with your physician before starting a new exercise program, and always let your instructor know at the start of class so they can offer modifications throughout. Your safety is our priority."
   - question: Is flowformer suitable for beginners?
-    answer: "Yes. flowformer is an all-levels class — our instructors offer modifications and progressions throughout, and there's standing work built in, so you can meet the class wherever you are. We simply recommend taking an Intro class first so you're comfortable with the FlowFormer setup and springs before you flow."
+    answer: "Yes. flowformer is an all-levels class — our instructors offer modifications and progressions throughout, and there's standing work built in, so you can meet the class wherever you are."
 
 # ---- First timers page (redesign), modeled on a "New to ___" page in the flowhouse vibe ----
 ft_hero_eyebrow: first timers
@@ -89,9 +89,9 @@ ft_hero_image: /images/uploads/Tezza-0754.JPG
 ft_welcome_title_html: Welcome to <em>flowhouse.</em>
 ft_welcome_body: Reformer strength, barre burn and coastal calm, all under one house. Everyone is welcome here, whether it's your first class or your five hundredth.
 ft_intro_eyebrow: start here
-ft_intro_title: Start with Intro.
-ft_intro_body: "Intro is a flowformer class paced and cued for first-time movers. You'll learn the FlowFormer, the springs and the foundations of a flowhouse class before anything else. From there, flowformer, flowbarre, Fusion and Reformer Yin are all open to you."
-ft_intro_cta_label: Find an Intro class
+ft_intro_title: Start with any class.
+ft_intro_body: "flowformer, flowbarre and Fusion are all open to you from day one, with modifications and progressions throughout. Arrive about ten minutes early your first time and your instructor will walk you through the FlowFormer, the springs and the straps."
+ft_intro_cta_label: Find a class
 ft_intro_cta_href: "schedule.html#book"
 ft_faq_title: flowhouse 101
 ft_faq_sub: Let's walk through the questions we hear most.

@@ -79,7 +79,7 @@ formats:
 flowformer:
   title: The FlowFormer.
   subtitle: Our custom reformer.
-  link_label: Start with Intro
+  link_label: First time? Start here
   link_href: new-here.html
 
 terms:
