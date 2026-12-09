@@ -665,63 +665,12 @@ body.rd .rd-nav__links a { color: #e6e8e3; }
   .rd-spot-pill__k { color: rgba(255,255,255,.75) !important; }
 }
 
-/* =====================================================================
-   PALETTE — chocolate, butter, powder blue, cherry (Dec 2026)
-   Java #572013 · Cream #FEF5DC · Powder blue #D3E6F7 · Brown #572013
-   Powder blue #D3E6F7 · Cerulean #A5BCD6 · Sceptre red #4D0E12 · Cherry #572013
-   Delete this block to return to the forest/ivory look.
-   ===================================================================== */
-body.rd {
-  --bg: #fef5dc; --bg-2: #d3e6f7; --card: #fffaea; --card-2: #d3e6f7;
-  --sand: #572013; --sand-dim: rgba(87,32,19,.72); --sand-mute: rgba(87,32,19,.5); --line: rgba(87,32,19,.14);
-  --ox: #572013; --ox-deep: #46190f; --blush: #572013;
-  --forest: #572013; --teal: #46190f;
-  --soil: #572013; --cherry: #3d160d; --butter: #d3e6f7; --powder: #d3e6f7;
-}
-body.rd .rd-banner, body.rd .rd-nav, body.rd .rd-hero, body.rd .rd-music, body.rd .rd-marquee, body.rd .rd-app__card,
-body.rd .rd-foot-wrap, body.rd footer.rd-foot, body.rd .rd-foot__news, body.rd .rd-page-hero, body.rd .rd-live, body.rd .rd-spot,
-body.rd .book-bar, body.rd .rd-film, body.rd .rd-wcard {
-  --sand: #fef5dc; --sand-dim: rgba(254,245,220,.8); --sand-mute: rgba(254,245,220,.56); --line: rgba(254,245,220,.16);
-}
-body.rd .rd-banner { color: rgba(254,245,220,.82); }
-body.rd .rd-banner a { color: #fef5dc; }
-body.rd .rd-nav__links a { color: rgba(254,245,220,.82); }
-body.rd .rd-nav__links a:hover, body.rd .rd-nav__links a.is-active { color: #fef5dc; }
-body.rd .rd-music__shade { background: linear-gradient(90deg, rgba(70,25,15,.92) 0%, rgba(70,25,15,.6) 50%, rgba(70,25,15,.2) 100%); }
-body.rd .rd-page-hero--ox .rd-page-hero__shade { background: linear-gradient(90deg, rgba(70,25,15,.9), rgba(70,25,15,.3)); }
-body.rd .rd-hero--cover .rd-hero__shade { background: none !important; }
-body.rd .rd-hero--cover .rd-hero__copy { text-shadow: 0 1px 18px rgba(0,0,0,.45), 0 1px 3px rgba(0,0,0,.35); }
-body.rd .rd-lineup__card { border-color: rgba(87,32,19,.1); }
-body.rd .rd-spread, body.rd .rd-community__grid a { background: var(--butter); }
-/* cards: butter + powder blue */
-body.rd .rd-price { background: var(--butter); border-color: rgba(87,32,19,.1); }
-body.rd .rd-price.is-featured { background: var(--powder); }
-body.rd .rd-acc__item, body.rd .rd-steps li, body.rd .rd-quote, body.rd .rd-values article, body.rd .rd-pl { background: #fffaea; }
-/* buttons */
-body.rd .rd-btn--light { background: var(--soil); color: #fef5dc; }
-body.rd .rd-btn--light:hover { background: var(--cherry); color: #fef5dc; }
-body.rd .rd-btn--ghost { border-color: rgba(87,32,19,.4); color: #572013; }
-body.rd .rd-btn--ghost:hover { background: var(--soil); border-color: var(--soil); color: #fef5dc; }
-body.rd :is(.rd-nav, .rd-hero, .rd-music, .rd-app__card, .rd-foot__news, .rd-page-hero, .rd-live, .book-bar, .rd-menu__meta) .rd-btn--light { background: #fef5dc; color: #572013; }
-body.rd :is(.rd-nav, .rd-hero, .rd-music, .rd-app__card, .rd-foot__news, .rd-page-hero, .rd-live) .rd-btn--light:hover { background: var(--powder); color: #572013; }
-body.rd :is(.rd-nav, .rd-hero, .rd-music, .rd-app__card, .rd-foot__news, .rd-page-hero, .rd-live) .rd-btn--ghost { border-color: rgba(254,245,220,.6); color: #fef5dc; }
-body.rd :is(.rd-nav, .rd-hero, .rd-music, .rd-app__card, .rd-foot__news, .rd-page-hero, .rd-live) .rd-btn--ghost:hover { background: #fef5dc; color: #572013; }
-body.rd .rd-menu__meta .rd-btn--light { background: var(--soil); color: #fef5dc; }
-body.rd .book-bar .btn { background: #fef5dc; color: #572013; }
-body.rd .rd-arrow { border-color: rgba(87,32,19,.4); color: #572013; }
-body.rd .rd-arrow:hover { background: var(--soil); color: #fef5dc; }
-body.rd .rd-plcard { background: var(--soil); color: #fef5dc !important; }
-body.rd .rd-plcard:hover { background: var(--teal); }
-body.rd .rd-spot-pill { background: rgba(87,32,19,.85); }
-body.rd .rd-spot-pill__play { background: #fef5dc; color: #572013; }
-@media (max-width: 760px) { body.rd .rd-hero--cover { background: #141211; } }
-
 /* First timers — Pure Barre-style: photo hero, welcome, video left + copy right */
 .rd-ft-hero .rd-h2 em { font-style: normal; }
 .rd-ft-welcome { padding-bottom: clamp(20px, 3vw, 36px); }
 .rd-ft-film { padding-top: clamp(20px, 3vw, 36px); }
 .rd-ft-film__grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(28px, 5vw, 72px); align-items: center; }
-.rd-ft-film__frame { border-radius: 16px; overflow: hidden; background: #572013; aspect-ratio: 16 / 10; }
+.rd-ft-film__frame { border-radius: 16px; overflow: hidden; background: #141211; aspect-ratio: 16 / 10; }
 .rd-ft-film__frame video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .rd-ft-film__copy .rd-h3 { margin-bottom: 16px; }
 .rd-ft-film__copy p { color: var(--sand-dim); font-size: 1.05rem; line-height: 1.6; margin: 0 0 24px; max-width: 32rem; }
@@ -731,15 +680,14 @@ body.rd .rd-spot-pill__play { background: #fef5dc; color: #572013; }
 }
 @media (max-width: 760px) { .rd-ft-hero > img { object-position: 62% 35% !important; } }
 
-/* Three colors only (Dec 2026): cream #FEF5DC, powder blue #D3E6F7, brown #572013.
-   Pairs from the reference: blue card + brown text, brown card + cream text. */
-body.rd .rd-price:not(.is-featured) { background: #572013; --sand: #fef5dc; --sand-dim: rgba(254,245,220,.82); --sand-mute: rgba(254,245,220,.6); color: #fef5dc; border-color: #572013; }
-body.rd .rd-price:not(.is-featured) :is(.rd-price__label, .rd-price__name, .rd-price__fig, .rd-price__fig small, .rd-price__body, p, h3) { color: #fef5dc; }
-body.rd .rd-price:not(.is-featured) .rd-btn--light { background: #fef5dc; color: #572013; }
-body.rd .rd-price:not(.is-featured) .rd-btn--ghost { border-color: rgba(254,245,220,.7); color: #fef5dc; }
-body.rd .rd-price:not(.is-featured) :is(.rd-btn--light, .rd-btn--ghost):hover { background: #d3e6f7; border-color: #d3e6f7; color: #572013; }
-body.rd .rd-price.is-featured { background: #d3e6f7; --sand: #572013; --sand-dim: rgba(87,32,19,.82); --sand-mute: rgba(87,32,19,.6); color: #572013; border-color: rgba(87,32,19,.14); }
-body.rd .rd-price.is-featured :is(.rd-price__label, .rd-price__name, .rd-price__fig, .rd-price__fig small, .rd-price__body, p, h3) { color: #572013; }
-body.rd .rd-price.is-featured .rd-btn--light { background: #572013; color: #fef5dc; }
-body.rd .rd-price.is-featured .rd-btn--ghost { border-color: #572013; color: #572013; }
-body.rd .rd-price.is-featured :is(.rd-btn--light, .rd-btn--ghost):hover { background: #3d160d; border-color: #3d160d; color: #fef5dc; }
+/* HOMEPAGE VIDEO HERO (Dec 2026) — the brand film first, schedule right underneath.
+   The photo hero is kept (commented out) in src/index.html. */
+.rd-vhero { position: relative; overflow: hidden; background: #141211; height: min(calc(100svh - var(--nav-h) - var(--banner-h)), 860px); min-height: 460px; }
+.rd-vhero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.rd-vhero__cta { position: absolute; left: 0; right: 0; bottom: clamp(36px, 7vh, 72px); display: flex; justify-content: center; }
+.rd-vhero__cta .rd-btn { min-width: 220px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+@media (max-width: 760px) {
+  .rd-vhero { height: calc(100svh - var(--nav-h) - var(--banner-h)); min-height: 520px; }
+  .rd-vhero__cta { bottom: 28px; }
+}
+body.rd .rd-vhero .rd-btn--light { background: #fff; color: #121212; } body.rd .rd-vhero .rd-btn--light:hover { background: #e6e8e3; color: #121212; }

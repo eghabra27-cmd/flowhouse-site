@@ -49,7 +49,19 @@
 
 <main id="main">
 
-  <!-- HERO — full-cover studio photo with text over it -->
+  <!-- HERO — brand film, full width (Dec 2026). Schedule sits right underneath. -->
+  <section class="rd-vhero" aria-labelledby="rd-hero-title">
+    <h1 id="rd-hero-title" class="sr-only">flowhouse — high intensity reformer and barre in Rehoboth Beach</h1>
+    <video id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/video/hero-poster.jpg" aria-label="flowhouse brand film" disablepictureinpicture disableremoteplayback>
+      <source src="videos/flowhouse-hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
+      <source src="videos/flowhouse-hero.mp4" type="video/mp4">
+      <source src="videos/flowhouse-hero.webm" type="video/webm">
+    </video>
+    <div class="rd-vhero__cta"><a href="{{ home.redesign.hero.cta_primary_href }}" class="rd-btn rd-btn--light">{{ home.redesign.hero.cta_primary_label }}</a></div>
+  </section>
+
+  <!-- Photo hero ("Welcome to the house.") kept for later:
+  <!~~ HERO — full-cover studio photo with text over it ~~>
   <section class="rd-hero rd-hero--cover" aria-labelledby="rd-hero-title">
     <img class="rd-hero__img" src="{{ home.redesign.hero.image }}" alt="{{ home.redesign.hero.image_alt }}" fetchpriority="high" width="1080" height="1350">
     <div class="rd-hero__shade" aria-hidden="true"></div>
@@ -64,6 +76,8 @@
         </div>
       </div>
   </section>
+
+  -->
 
   <!-- Mobile "Press play" Spotify pill (shown under 1100px, where the desktop player is hidden) -->
   {{#if home.redesign.spotify_playlist_id}}<a class="rd-spot-pill" href="https://open.spotify.com/playlist/{{ home.redesign.spotify_playlist_id }}" target="_blank" rel="noopener" aria-label="Play the flowhouse playlist on Spotify">

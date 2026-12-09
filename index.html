@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#572013" />
+<meta name="theme-color" content="#192f28" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=18">
-<link rel="stylesheet" href="css/rd.css?v=29">
+<link rel="stylesheet" href="css/site.css?v=19">
+<link rel="stylesheet" href="css/rd.css?v=31">
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="brand/favicon-180.png">
@@ -100,7 +100,19 @@
 
 <main id="main">
 
-  <!-- HERO — full-cover studio photo with text over it -->
+  <!-- HERO — brand film, full width (Dec 2026). Schedule sits right underneath. -->
+  <section class="rd-vhero" aria-labelledby="rd-hero-title">
+    <h1 id="rd-hero-title" class="sr-only">flowhouse — high intensity reformer and barre in Rehoboth Beach</h1>
+    <video id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/video/hero-poster.jpg" aria-label="flowhouse brand film" disablepictureinpicture disableremoteplayback>
+      <source src="videos/flowhouse-hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
+      <source src="videos/flowhouse-hero.mp4" type="video/mp4">
+      <source src="videos/flowhouse-hero.webm" type="video/webm">
+    </video>
+    <div class="rd-vhero__cta"><a href="schedule.html#book" class="rd-btn rd-btn--light">Book a class</a></div>
+  </section>
+
+  <!-- Photo hero ("Welcome to the house.") kept for later:
+  <!~~ HERO — full-cover studio photo with text over it ~~>
   <section class="rd-hero rd-hero--cover" aria-labelledby="rd-hero-title">
     <img class="rd-hero__img" src="/images/v5/hero-barre.jpg" alt="A flowbarre class at flowhouse doing bridges on the mat with weighted balls overhead" fetchpriority="high" width="1080" height="1350">
     <div class="rd-hero__shade" aria-hidden="true"></div>
@@ -115,6 +127,8 @@
         </div>
       </div>
   </section>
+
+  -->
 
   <!-- Mobile "Press play" Spotify pill (shown under 1100px, where the desktop player is hidden) -->
   <a class="rd-spot-pill" href="https://open.spotify.com/playlist/7GmFZ2zMVQaijIj5O4i1qI" target="_blank" rel="noopener" aria-label="Play the flowhouse playlist on Spotify">
