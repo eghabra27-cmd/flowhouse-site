@@ -73,8 +73,8 @@ library:
 
 formats:
   title: Class formats.
-  image: /images/v4/workout/formats.jpg
-  image_alt: Three clients in standing lunges on the FlowFormers in the flowhouse studio.
+  image: /images/v4/workout-hero-barre.jpg
+  image_alt: Two clients at the barre in the flowhouse studio.
 
 flowformer:
   title: The FlowFormer.

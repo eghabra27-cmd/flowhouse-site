@@ -2877,3 +2877,9 @@ html body em { font-style: normal; }
 html body :is(.rd-lineup, .rd-lineup *, .mt-embed-wrap, .mt-embed-wrap *, [data-mariana-integrations], [data-mariana-integrations] *) { font-family: 'DM Sans', system-ui, sans-serif !important; }
 html body :is(em, i, .rd-ft-statement, .rd-hero__sub, .rd-wcard__tag, .rd-quote p, .rd-ft-101 .rd-faq summary) { font-style: normal; }
 .wk-hero__media img[src*="workout-hero-props"] { object-position: center 62%; }
+/* Classes hero — full-bleed photo with text over it */
+.wk-hero { position: relative; display: block; min-height: clamp(460px, 64vh, 640px); overflow: hidden; }
+.wk-hero__media { position: absolute; inset: 0; min-height: 0; z-index: 0; }
+.wk-hero__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,9,.72) 0%, rgba(10,10,9,.35) 45%, rgba(10,10,9,0) 75%); }
+.wk-hero__copy { position: relative; z-index: 1; min-height: inherit; max-width: 46rem; }
+@media (max-width: 760px) { .wk-hero__media::after { background: linear-gradient(0deg, rgba(10,10,9,.8) 0%, rgba(10,10,9,.3) 55%, rgba(10,10,9,.1) 100%); } }
