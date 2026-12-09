@@ -138,23 +138,25 @@
 
   <!-- Editorial photo spread section removed Dec 2026 (content kept in content/home/redesign.yml) -->
 
-  <!-- MEET THE FOUNDER + COMMUNITY — no photo; copy + @myflowhouse posts: content/home/redesign.yml (founder, community) -->
-  <section class="rd-sec rd-founder rd-founder--text" id="founder" aria-labelledby="rd-founder-title">
-    <div class="rd-wrap">
-      <div class="rd-founder__grid">
-        <div>
-          <p class="rd-eyebrow" data-rv>{{ home.redesign.founder.eyebrow }}</p>
-          <h2 id="rd-founder-title" class="rd-h2" data-rv>{{ home.redesign.founder.headline_html | raw }}</h2>
-          <p class="rd-founder__role" data-rv>{{ home.redesign.founder.role }}</p>
-        </div>
-        <div class="rd-founder__copy">
-          {{#each home.redesign.founder.paras}}<p data-rv>{{ this }}</p>
-          {{/each}}
-          <a href="{{ home.redesign.founder.cta_href }}" class="rd-btn rd-btn--ghost" data-rv>{{ home.redesign.founder.cta_label }}</a>
-        </div>
+  <!-- MEET THE FOUNDER — black and white. Copy: content/home/redesign.yml (founder) -->
+  <section class="rd-sec rd-split rd-founder" id="founder" aria-labelledby="rd-founder-title">
+    <div class="rd-wrap rd-split__grid">
+      <figure class="rd-split__img rd-bw" data-rv><img src="{{ home.redesign.founder.image }}" alt="{{ home.redesign.founder.image_alt }}" loading="lazy"></figure>
+      <div class="rd-split__copy">
+        <p class="rd-eyebrow" data-rv>{{ home.redesign.founder.eyebrow }}</p>
+        <h2 id="rd-founder-title" class="rd-h2" data-rv>{{ home.redesign.founder.headline_html | raw }}</h2>
+        <p class="rd-founder__role" data-rv>{{ home.redesign.founder.role }}</p>
+        {{#each home.redesign.founder.paras}}<p data-rv>{{ this }}</p>
+        {{/each}}
+        <a href="{{ home.redesign.founder.cta_href }}" class="rd-btn rd-btn--ghost" data-rv>{{ home.redesign.founder.cta_label }}</a>
       </div>
+    </div>
+  </section>
 
-      <div class="rd-community" aria-labelledby="rd-community-title">
+  <!-- COMMUNITY — copy + @myflowhouse posts: content/home/redesign.yml (community) -->
+  <section class="rd-sec rd-community-sec" id="community" aria-labelledby="rd-community-title">
+    <div class="rd-wrap">
+      <div class="rd-community">
         <div class="rd-founder__grid">
           <div>
             <p class="rd-eyebrow" data-rv>{{ home.redesign.community.eyebrow }}</p>
