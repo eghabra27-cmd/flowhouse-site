@@ -17,6 +17,11 @@ hero:
   cta_secondary_label: First time? Start here
   cta_secondary_href: first-timers.html
 
+# Serif line that scrolls across the bottom of the homepage film
+hero_marquee:
+  - Strength, with intention
+  - Find your flow
+
 marquee:
   - flowformer
   - flowbarre

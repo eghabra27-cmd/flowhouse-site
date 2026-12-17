@@ -58,6 +58,14 @@
       <source src="videos/flowhouse-hero.mp4" type="video/mp4">
       <source src="videos/flowhouse-hero.webm" type="video/webm">
     </video>
+    <!-- Caption over the film: serif line scrolling across + short intro + Book. Copy: content/home/redesign.yml (hero.sub, hero.body) -->
+    <div class="wt-hero__foot">
+      <div class="wt-marq" aria-hidden="true"><div class="wt-marq__track">{{#each home.redesign.hero_marquee}}<span>{{ this }}</span><i>·</i>{{/each}}{{#each home.redesign.hero_marquee}}<span>{{ this }}</span><i>·</i>{{/each}}</div></div>
+      <div class="rd-wrap wt-hero__row">
+        <p>{{ home.redesign.hero.body }}</p>
+        <a href="{{ home.redesign.hero.cta_primary_href }}" class="rd-btn rd-btn--ghost">{{ home.redesign.hero.cta_primary_label }}</a>
+      </div>
+    </div>
     <div class="rd-vhero__cta"><a href="{{ home.redesign.hero.cta_primary_href }}" class="rd-btn rd-btn--light">{{ home.redesign.hero.cta_primary_label }}</a></div>
   </section>
 
