@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 {{> rd-head }}
+  <link rel="stylesheet" href="css/club.css?v=1">
 <link rel="preload" as="image" href="images/v5/hero-barre.jpg">
   <title>flowhouse — Reformer Pilates &amp; Barre in Rehoboth Beach, DE</title>
   <meta name="description" content="Contemporary reformer pilates and barre in Rehoboth Beach. Strength training on the custom FlowFormer, built on Pilates principles: flowformer, flowbarre, Fusion and Reformer Yin. Book a class today.">
@@ -140,6 +141,20 @@
         {{/each}}
       </div>
       <p class="rd-prices__note" data-rv>{{ home.redesign.pricing.note_html | raw }}</p>
+    </div>
+  </section>
+
+  <!-- FRIENDS OF FLOWHOUSE — editorial referral feature. Copy: content/home/club.yml. Links to The Club. -->
+  <section class="rd-sec club-feature" aria-labelledby="club-feature-title">
+    <div class="rd-wrap club-feature__grid">
+      <figure class="club-feature__photo" data-rv><img src="{{ home.club.image }}" alt="{{ home.club.image_alt }}" loading="lazy"></figure>
+      <div class="club-feature__copy" data-rv>
+        <p class="club-kicker">{{ home.club.eyebrow }}</p>
+        <h2 id="club-feature-title" class="club-title">{{ home.club.title }}</h2>
+        <p class="club-feature__give">{{ home.club.featured }}</p>
+        <p class="club-body">{{ home.club.body }}</p>
+        <a href="{{ home.club.cta_href }}" class="club-link">{{ home.club.cta_label }}<span aria-hidden="true">→</span></a>
+      </div>
     </div>
   </section>
 

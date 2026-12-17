@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{> rd-head }}
+  <link rel="stylesheet" href="css/club.css?v=1">
+  <title>The Club — flowhouse · Referrals, rewards &amp; milestones</title>
+  <meta name="description" content="The Club at flowhouse: referrals, The Flowhouse Society loyalty program, the Milestone Club and seasonal challenges, all in the flowhouse app.">
+  <meta property="og:title" content="The Club — flowhouse">
+  <meta property="og:image" content="https://flowhouserb.com/images/v4/og-flowhouse.jpg">
+  <link rel="canonical" href="https://flowhouserb.com/the-club.html">
+</head>
+<body class="rd rd-dark" data-fh-no-fallback data-page="club">
+  <a href="#main" class="skip-link">Skip to content</a>
+{{> rd-header }}
+<main id="main">
+  <!-- HERO. Copy + photos for this whole page: content/club/main.yml -->
+  <section class="rd-page-hero club-hero" aria-labelledby="club-title">
+    <img src="{{ club.main.hero_image }}" alt="Friends laughing together in the flowhouse studio" style="object-position:50% 40%">
+    <div class="rd-page-hero__shade" aria-hidden="true"></div>
+    <div class="rd-wrap">
+      <p class="rd-eyebrow rd-eyebrow--light">{{ club.main.hero_eyebrow }}</p>
+      <h1 id="club-title" class="rd-h2 club-hero__title">{{ club.main.hero_title_html | raw }}</h1>
+      <p class="rd-lead">{{ club.main.hero_lead }}</p>
+    </div>
+  </section>
+
+  <!-- INDEX — jump links to the four sections -->
+  <nav class="club-index" aria-label="The Club sections">
+    <div class="rd-wrap club-index__row">
+      <a href="#referrals"><span>{{ club.main.ref_number }}</span>{{ club.main.ref_label }}</a>
+      <a href="#society"><span>{{ club.main.loyalty_number }}</span>{{ club.main.loyalty_label }}</a>
+      <a href="#milestones"><span>{{ club.main.milestones_number }}</span>{{ club.main.milestones_label }}</a>
+      <a href="#challenges"><span>{{ club.main.challenges_number }}</span>{{ club.main.challenges_label }}</a>
+    </div>
+  </nav>
+
+  <!-- 01 REFERRALS -->
+  <section class="club-sec" id="referrals" aria-labelledby="club-ref-title">
+    <div class="rd-wrap club-grid">
+      <figure class="club-photo" data-rv><img src="{{ club.main.ref_image }}" alt="Friends together on their FlowFormers" loading="lazy"></figure>
+      <div class="club-copy" data-rv>
+        <p class="club-kicker"><span class="club-no">{{ club.main.ref_number }}</span>{{ club.main.ref_eyebrow }} <i>·</i> {{ club.main.ref_label }}</p>
+        <h2 id="club-ref-title" class="club-title">{{ club.main.ref_title }}</h2>
+        <p class="club-body">{{ club.main.ref_body }}</p>
+        <div class="club-give">
+          <div><b>{{ club.main.ref_friend_amount }}</b><span>{{ club.main.ref_friend_label }}</span></div>
+          <div><b>{{ club.main.ref_you_amount }}</b><span>{{ club.main.ref_you_label }}</span></div>
+        </div>
+        <ol class="club-steps">
+          {{#each club.main.ref_steps}}<li><span>0{{ @index1 }}</span><div><b>{{ this.title }}</b><p>{{ this.body }}</p></div></li>{{/each}}
+        </ol>
+        <a href="{{ global.settings.app_store_url }}" class="rd-btn rd-btn--light" target="_blank" rel="noopener">{{ club.main.ref_cta_label }}</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 LOYALTY — tier requirements + perks are editable in content/club/main.yml -->
+  <section class="club-sec club-sec--alt" id="society" aria-labelledby="club-soc-title">
+    <div class="rd-wrap club-grid club-grid--flip">
+      <figure class="club-photo club-photo--bw" data-rv><img src="{{ club.main.loyalty_image }}" alt="A flowbarre class at the barre" loading="lazy"></figure>
+      <div class="club-copy" data-rv>
+        <p class="club-kicker"><span class="club-no">{{ club.main.loyalty_number }}</span>{{ club.main.loyalty_eyebrow }} <i>·</i> {{ club.main.loyalty_label }}</p>
+        <h2 id="club-soc-title" class="club-title">{{ club.main.loyalty_title }}</h2>
+        <p class="club-body">{{ club.main.loyalty_body }}</p>
+      </div>
+    </div>
+    <div class="rd-wrap">
+      <ol class="club-tiers" data-rv>
+        {{#each club.main.loyalty_tiers}}<li class="club-tier">
+          <span class="club-tier__n">Tier 0{{ @index1 }}</span>
+          <h3>{{ this.name }}</h3>
+          {{#if this.requirement}}<p class="club-tier__req">{{ this.requirement }}</p>{{/if}}
+          {{#if this.perks}}<p class="club-tier__perks">{{ this.perks }}</p>{{/if}}
+          {{#unless this.perks}}<p class="club-tier__soon">{{ club.main.loyalty_pending_note }}</p>{{/unless}}
+        </li>{{/each}}
+      </ol>
+    </div>
+  </section>
+
+  <!-- 03 MILESTONES — add a gift/perk per milestone ("note") in content/club/main.yml -->
+  <section class="club-sec" id="milestones" aria-labelledby="club-ms-title">
+    <div class="rd-wrap club-grid">
+      <figure class="club-photo club-photo--bw" data-rv><img src="{{ club.main.milestones_image }}" alt="Grip socks on the FlowFormer platform" loading="lazy"></figure>
+      <div class="club-copy" data-rv>
+        <p class="club-kicker"><span class="club-no">{{ club.main.milestones_number }}</span>{{ club.main.milestones_eyebrow }} <i>·</i> {{ club.main.milestones_label }}</p>
+        <h2 id="club-ms-title" class="club-title">{{ club.main.milestones_title }}</h2>
+        <p class="club-body">{{ club.main.milestones_body }}</p>
+      </div>
+    </div>
+    <div class="rd-wrap">
+      <ol class="club-ms" data-rv aria-label="Class milestones">
+        {{#each club.main.milestones}}<li tabindex="0"><b>{{ this.count }}</b><span>classes</span>{{#if this.note}}<p>{{ this.note }}</p>{{/if}}</li>{{/each}}
+      </ol>
+    </div>
+  </section>
+
+  <!-- 04 CHALLENGES — add live challenges to the "challenges" list in content/club/main.yml -->
+  <section class="club-sec club-sec--alt" id="challenges" aria-labelledby="club-ch-title">
+    <div class="rd-wrap club-grid club-grid--flip">
+      <figure class="club-photo" data-rv><img src="{{ club.main.challenges_image }}" alt="A full flowformer class mid-workout" loading="lazy"></figure>
+      <div class="club-copy" data-rv>
+        <p class="club-kicker"><span class="club-no">{{ club.main.challenges_number }}</span>{{ club.main.challenges_eyebrow }} <i>·</i> {{ club.main.challenges_label }}</p>
+        <h2 id="club-ch-title" class="club-title">{{ club.main.challenges_title }}</h2>
+        <p class="club-body">{{ club.main.challenges_body }}</p>
+        <ul class="club-kinds">
+          {{#each club.main.challenge_kinds}}<li><b>{{ this.title }}</b><span>{{ this.body }}</span></li>{{/each}}
+        </ul>
+        {{#if club.main.challenges.0}}<div class="club-live">
+          <p class="club-live__k">Happening now</p>
+          {{#each club.main.challenges}}<article class="club-live__item"><h3>{{ this.title }}</h3>{{#if this.dates}}<p class="club-live__d">{{ this.dates }}</p>{{/if}}<p>{{ this.body }}</p></article>{{/each}}
+        </div>{{/if}}
+        {{#unless club.main.challenges.0}}<p class="club-note">{{ club.main.challenges_empty_note }}</p>{{/unless}}
+        <a href="{{ global.settings.app_store_url }}" class="rd-btn rd-btn--ghost" target="_blank" rel="noopener">See challenges in the app</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- APP -->
+  <section class="rd-sec rd-app club-app" id="app" aria-labelledby="club-app-title">
+    <div class="rd-wrap">
+      <div class="rd-app__card" data-rv>
+        <div class="rd-app__copy">
+          <p class="rd-eyebrow rd-eyebrow--light">{{ club.main.app_eyebrow }}</p>
+          <h2 id="club-app-title" class="rd-h3">{{ club.main.app_title }}</h2>
+          <p>{{ club.main.app_body }}</p>
+          <a href="{{ global.settings.app_store_url }}" class="rd-appbadge rd-appbadge--lg" target="_blank" rel="noopener" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg><span><small>Download on the</small>App Store</span></a>
+        </div>
+        <div class="rd-app__phone" aria-hidden="true">
+          <div class="rd-phone">
+            <div class="rd-phone__screen">
+              <span class="wordmark"></span>
+              <p class="rd-phone__k">The Club</p>
+              <div class="rd-phone__row"><b>Refer a friend</b><span>Share</span></div>
+              <div class="rd-phone__row"><b>The Society</b><span>Points</span></div>
+              <div class="rd-phone__row"><b>Milestones</b><span>View</span></div>
+              <div class="rd-phone__row"><b>Challenges</b><span>Join</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+{{> rd-footer }}
+</body>
+</html>

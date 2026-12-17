@@ -420,6 +420,106 @@ collections:
           - { label: "CTA body", name: "cta_body", widget: "text" }
 
   # ─────────────────────────────────────────────
+  # THE CLUB PAGE
+  # ─────────────────────────────────────────────
+  - name: "club"
+    label: "The Club page"
+    description: "Referrals, The Flowhouse Society (loyalty), milestones and challenges. Leave a tier or milestone detail blank and the page shows 'Details coming soon'."
+    files:
+      - name: "club_main"
+        label: "Page content"
+        file: "content/club/main.yml"
+        fields:
+          - { label: "Hero eyebrow", name: "hero_eyebrow", widget: "string" }
+          - { label: "Hero headline (HTML allowed)", name: "hero_title_html", widget: "text" }
+          - { label: "Hero lead", name: "hero_lead", widget: "text" }
+          - { label: "Hero image", name: "hero_image", widget: "image" }
+          - { label: "01 number", name: "ref_number", widget: "string" }
+          - { label: "01 eyebrow", name: "ref_eyebrow", widget: "string" }
+          - { label: "01 short label", name: "ref_label", widget: "string" }
+          - { label: "01 headline", name: "ref_title", widget: "string" }
+          - { label: "01 body", name: "ref_body", widget: "text" }
+          - { label: "Friend amount", name: "ref_friend_amount", widget: "string" }
+          - { label: "Friend amount label", name: "ref_friend_label", widget: "string" }
+          - { label: "Your amount", name: "ref_you_amount", widget: "string" }
+          - { label: "Your amount label", name: "ref_you_label", widget: "string" }
+          - label: "Referral steps"
+            name: "ref_steps"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Body", name: "body", widget: "text" }
+          - { label: "Refer button label", name: "ref_cta_label", widget: "string" }
+          - { label: "01 image", name: "ref_image", widget: "image" }
+          - { label: "02 number", name: "loyalty_number", widget: "string" }
+          - { label: "02 eyebrow", name: "loyalty_eyebrow", widget: "string" }
+          - { label: "02 short label", name: "loyalty_label", widget: "string" }
+          - { label: "02 headline", name: "loyalty_title", widget: "string" }
+          - { label: "02 body", name: "loyalty_body", widget: "text" }
+          - label: "Loyalty tiers"
+            name: "loyalty_tiers"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - { label: "Tier name", name: "name", widget: "string" }
+              - { label: "Requirement (blank until final)", name: "requirement", widget: "string", required: false }
+              - { label: "Perks (blank until final)", name: "perks", widget: "text", required: false }
+          - { label: "Text shown when tier details are blank", name: "loyalty_pending_note", widget: "string" }
+          - { label: "02 image", name: "loyalty_image", widget: "image" }
+          - { label: "03 number", name: "milestones_number", widget: "string" }
+          - { label: "03 eyebrow", name: "milestones_eyebrow", widget: "string" }
+          - { label: "03 short label", name: "milestones_label", widget: "string" }
+          - { label: "03 headline", name: "milestones_title", widget: "string" }
+          - { label: "03 body", name: "milestones_body", widget: "text" }
+          - label: "Milestones"
+            name: "milestones"
+            widget: "list"
+            summary: "{{fields.count}} classes"
+            fields:
+              - { label: "Class count", name: "count", widget: "string" }
+              - { label: "Gift or perk (optional, once confirmed)", name: "note", widget: "string", required: false }
+          - { label: "03 image", name: "milestones_image", widget: "image" }
+          - { label: "04 number", name: "challenges_number", widget: "string" }
+          - { label: "04 eyebrow", name: "challenges_eyebrow", widget: "string" }
+          - { label: "04 short label", name: "challenges_label", widget: "string" }
+          - { label: "04 headline", name: "challenges_title", widget: "string" }
+          - { label: "04 body", name: "challenges_body", widget: "text" }
+          - label: "Challenge types"
+            name: "challenge_kinds"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Body", name: "body", widget: "text" }
+          - label: "Active challenges (leave empty when none)"
+            name: "challenges"
+            widget: "list"
+            required: false
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Dates", name: "dates", widget: "string", required: false }
+              - { label: "Body", name: "body", widget: "text" }
+          - { label: "Text shown when no challenges are listed", name: "challenges_empty_note", widget: "string" }
+          - { label: "04 image", name: "challenges_image", widget: "image" }
+          - { label: "App section eyebrow", name: "app_eyebrow", widget: "string" }
+          - { label: "App section headline", name: "app_title", widget: "string" }
+          - { label: "App section body", name: "app_body", widget: "text" }
+      - name: "home_club"
+        label: "Homepage referral feature"
+        file: "content/home/club.yml"
+        fields:
+          - { label: "Small heading", name: "eyebrow", widget: "string" }
+          - { label: "Main heading", name: "title", widget: "string" }
+          - { label: "Featured text", name: "featured", widget: "string" }
+          - { label: "Description", name: "body", widget: "text" }
+          - { label: "Button label", name: "cta_label", widget: "string" }
+          - { label: "Button link", name: "cta_href", widget: "string" }
+          - { label: "Image", name: "image", widget: "image" }
+          - { label: "Image alt text", name: "image_alt", widget: "string" }
+
+  # ─────────────────────────────────────────────
   # FRANCHISING PAGE
   # ─────────────────────────────────────────────
   - name: "franchising"

@@ -1,0 +1,100 @@
+# THE CLUB page (the-club.html). Edit anything here; the page rebuilds on push.
+# Rule of thumb: leave a field blank ("") and the page shows "Details coming soon"
+# instead of making something up.
+
+hero_eyebrow: "The Club"
+hero_title_html: "Good things come <br>to those who <em>flow.</em>"
+hero_lead: "A few thank-yous for the people who keep showing up. Referrals, rewards, milestones and challenges, all inside the flowhouse app."
+hero_image: "/images/v4/studio-gallery/tezza-6525.jpg"
+
+# 01 — REFERRALS
+ref_number: "01"
+ref_eyebrow: "Friends of Flowhouse"
+ref_label: "Referrals"
+ref_title: "Good things flow together."
+ref_body: "Invite a friend to join Flowhouse through your personalized referral link. When they purchase a qualifying monthly membership, they'll receive $20 in studio credit and you'll receive $25."
+ref_friend_amount: "$20"
+ref_friend_label: "In studio credit for your friend"
+ref_you_amount: "$25"
+ref_you_label: "In studio credit for you"
+ref_steps:
+  - title: "Find your link"
+    body: "Your personalized referral link lives in the Flowhouse app."
+  - title: "Send it to a friend"
+    body: "Text it, share it, slip it into the group chat."
+  - title: "Credit for you both"
+    body: "Once they purchase a qualifying monthly membership, the credit is yours."
+ref_cta_label: "Refer a friend"
+ref_image: "/images/v4/studio-gallery/tezza-4146.jpg"
+
+# 02 — LOYALTY
+loyalty_number: "02"
+loyalty_eyebrow: "The Flowhouse Society"
+loyalty_label: "Loyalty"
+loyalty_title: "Consistency is your best accessory."
+loyalty_body: "Earn points every time you reserve a class. As you move through three status tiers, you unlock exclusive rewards, studio credit, special perks and early access."
+# Tier details are still being finalized. Fill in requirement + perks when they're set.
+loyalty_tiers:
+  - name: "The Regular"
+    requirement: ""
+    perks: ""
+  - name: "The Insider"
+    requirement: ""
+    perks: ""
+  - name: "The Icon"
+    requirement: ""
+    perks: ""
+loyalty_pending_note: "Details coming soon"
+loyalty_image: "/images/v4/studio-gallery/tezza-3712.jpg"
+
+# 03 — MILESTONES
+milestones_number: "03"
+milestones_eyebrow: "The Milestone Club"
+milestones_label: "Milestones"
+milestones_title: "Showing up looks good on you."
+milestones_body: "We celebrate your dedication with class milestones, exclusive gifts, studio recognition and the little moments worth celebrating."
+# "note" is optional: add the gift or perk for each milestone once it's confirmed.
+milestones:
+  - count: "10"
+    note: ""
+  - count: "25"
+    note: ""
+  - count: "50"
+    note: ""
+  - count: "100"
+    note: ""
+  - count: "250"
+    note: ""
+  - count: "500"
+    note: ""
+  - count: "1,000"
+    note: ""
+milestones_image: "/images/v4/studio-gallery/tezza-9481.jpg"
+
+# 04 — CHALLENGES
+challenges_number: "04"
+challenges_eyebrow: "A Little Friendly Competition"
+challenges_label: "Challenges"
+challenges_title: "Good habits look good on you."
+challenges_body: "Seasonal movement challenges, community challenges and exclusive ways to stay consistent. Find what's running and join in through the Flowhouse app."
+challenge_kinds:
+  - title: "Seasonal"
+    body: "Movement challenges that change with the time of year."
+  - title: "Community"
+    body: "Challenges we take on together, as a studio."
+  - title: "Exclusive"
+    body: "Opportunities that help you stay consistent."
+# Add a challenge here when it goes live (and remove it when it ends).
+# While this list is empty, the page points clients to the app instead.
+# Example:
+#  - title: "Name of the challenge"
+#    dates: "Jan 5 – Jan 31"
+#    body: "One or two sentences about it."
+challenges: []
+challenges_empty_note: "Current challenges are posted in the Flowhouse app."
+challenges_image: "/images/v4/studio-gallery/tezza-4228.jpg"
+
+# FINAL — APP
+app_eyebrow: "The Flowhouse app"
+app_title: "It all lives in the app."
+app_body: "Your referral link, your points, your milestones and every active challenge. Download the Flowhouse app to join The Club."

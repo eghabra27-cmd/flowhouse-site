@@ -68,3 +68,17 @@
     if (n) n.addEventListener('click', function () { step(1); });
   }
 })();
+
+/* The Club: highlight the section-index link for the section in view */
+(function () {
+  var links = document.querySelectorAll('.club-index a');
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  var map = {};
+  links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (e.isIntersecting) { links.forEach(function (a) { a.classList.remove('is-active'); }); map[e.target.id] && map[e.target.id].classList.add('is-active'); }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  Object.keys(map).forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
+})();
