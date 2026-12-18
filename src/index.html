@@ -46,6 +46,9 @@
 </head>
 <body class="rd rd-dark" data-fh-no-fallback data-page="home">
   <a href="#main" class="skip-link">Skip to content</a>
+  <!-- Logo intro: black screen, wordmark fades in, then the site fades up. Once per visit. -->
+  <script>try{if(sessionStorage.getItem('fhIntro'))document.documentElement.classList.add('wt-no-intro');sessionStorage.setItem('fhIntro','1')}catch(e){}</script>
+  <div class="wt-intro" aria-hidden="true"><span class="wordmark">flowhouse</span></div>
 {{> rd-header }}
 
 <main id="main">
@@ -53,10 +56,10 @@
   <!-- HERO — brand film, full width (Dec 2026). Schedule sits right underneath. -->
   <section class="rd-vhero" aria-labelledby="rd-hero-title">
     <h1 id="rd-hero-title" class="sr-only">flowhouse — high intensity reformer and barre in Rehoboth Beach</h1>
-    <video id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/video/hero-poster.jpg" aria-label="flowhouse brand film" disablepictureinpicture disableremoteplayback>
-      <source src="videos/flowhouse-hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
-      <source src="videos/flowhouse-hero.mp4" type="video/mp4">
-      <source src="videos/flowhouse-hero.webm" type="video/webm">
+    <video id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/video/hero-v2-poster.jpg" aria-label="flowhouse brand film" disablepictureinpicture disableremoteplayback>
+      <source src="videos/flowhouse-hero-v2-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
+      <source src="videos/flowhouse-hero-v2.mp4" type="video/mp4">
+      <source src="videos/flowhouse-hero-v2.webm" type="video/webm">
     </video>
     <!-- Caption over the film: serif line scrolling across + short intro + Book. Copy: content/home/redesign.yml (hero.sub, hero.body) -->
     <div class="wt-hero__foot">
@@ -95,7 +98,7 @@
   </a>{{/if}}
 
   <!-- THE LINEUP — live Mariana Tek schedule + class formats -->
-  <section class="rd-sec rd-lineup rd-lineup--top" id="lineup" aria-labelledby="rd-lineup-title">
+  <section class="rd-sec rd-lineup rd-lineup--top wt-lineup" id="lineup" aria-labelledby="rd-lineup-title">
     <div class="rd-wrap">
       <p class="rd-eyebrow" data-rv>{{ home.redesign.lineup.eyebrow }}</p>
       <h2 id="rd-lineup-title" class="rd-h2" data-rv>{{ home.redesign.lineup.headline }}</h2>
@@ -111,44 +114,74 @@
           </div>
           <p class="rd-lineup__note">{{ home.redesign.lineup.note }} <a href="{{ global.settings.app_store_url }}" target="_blank" rel="noopener">iOS app</a></p>
         </div>
-        <aside class="rd-lineup__side" aria-label="Class formats">
-          <p class="rd-eyebrow" data-rv>{{ home.redesign.lineup.side_eyebrow }}</p>
-          <div class="rd-acc" data-rd-acc>
-            {{#each home.redesign.lineup.formats}}<div class="rd-acc__item" data-rv>
-              <button type="button" class="rd-acc__btn" aria-expanded="false">
-                <img src="{{ this.image }}" alt="" loading="lazy">
-                <span class="rd-acc__txt"><span class="rd-acc__name">{{ this.name }}</span><span class="rd-acc__meta">{{ this.meta }}</span></span>
-                <i class="rd-acc__icon" aria-hidden="true"></i>
-              </button>
-              <div class="rd-acc__panel"><div>
-                <p>{{ this.body }}</p>
-                <p class="rd-acc__foot"><span>{{ this.foot }}</span><a href="{{ this.href }}">Learn more →</a></p>
-              </div></div>
-            </div>
-            {{/each}}
-          </div>
-          <a href="{{ home.redesign.lineup.more_href }}" class="rd-btn rd-btn--ghost" data-rv>{{ home.redesign.lineup.more_label }}</a>
-        </aside>
       </div>
     </div>
   </section>
 
-  <!-- PRICING -->
-  <section class="rd-sec rd-pricing rd-pricing--two" id="pricing" aria-labelledby="rd-pricing-title">
+  <!-- CLASS SPOTLIGHT — full-bleed photo + glass card, 01—05. Classes: content/home/redesign.yml (lineup.formats) -->
+  <section class="wt-spot" id="classes" aria-roledescription="carousel" aria-label="Our classes" data-wt-spot>
+    {{#each home.redesign.lineup.formats}}<div class="wt-spot__slide{{#if @first}} is-on{{/if}}" role="group" aria-roledescription="slide" aria-label="{{ @index1 }} of 5">
+      <img src="{{ this.image }}" alt="" style="object-position: {{ this.focus }}" loading="lazy">
+      <div class="wt-spot__card">
+        <p class="wt-spot__count"><span>0{{ @index1 }}</span><i></i><span>05</span></p>
+        <p class="wt-spot__meta">{{ this.meta }}</p>
+        <h3 class="wt-spot__name">{{ this.name }}</h3>
+        <p class="wt-spot__body">{{ this.body }}</p>
+        <p class="wt-spot__foot">{{ this.foot }}</p>
+        <div class="wt-spot__btns"><a href="schedule.html#book" class="rd-btn rd-btn--ghost">Book now</a><a href="{{ this.href }}" class="wt-spot__more">Learn more</a></div>
+      </div>
+    </div>
+    {{/each}}
+    <button type="button" class="wt-spot__nav wt-spot__nav--prev" data-wt-prev aria-label="Previous class"><span aria-hidden="true">&larr;</span> Prev</button>
+    <button type="button" class="wt-spot__nav wt-spot__nav--next" data-wt-next aria-label="Next class">Next <span aria-hidden="true">&rarr;</span></button>
+  </section>
+
+  <!-- NEW HERE — soft blob card with pills. Copy: content/home/redesign.yml (journey) -->
+  <section class="rd-sec wt-journey" aria-labelledby="wt-journey-title">
+    <div class="rd-wrap wt-journey__grid">
+      <h2 id="wt-journey-title" class="wt-journey__title" data-rv>{{ home.redesign.journey.title }}</h2>
+      <div class="wt-blob wt-blob--moss wt-journey__blob" data-rv>
+        <div class="wt-blob__pills">{{#each home.redesign.journey.pills}}<a href="{{ this.href }}" class="wt-pill">{{ this.label }} <span aria-hidden="true">&rarr;</span></a>{{/each}}</div>
+      </div>
+      <p class="wt-journey__body" data-rv>{{ home.redesign.journey.body }}</p>
+    </div>
+  </section>
+
+  <!-- PRICING — blurred colour tiles. Tiles: content/home/redesign.yml (tiles) -->
+  <section class="rd-sec wt-pricing" id="pricing" aria-labelledby="rd-pricing-title">
     <div class="rd-wrap">
-      <p class="rd-eyebrow" data-rv>{{ home.redesign.pricing.eyebrow }}</p>
-      <h2 id="rd-pricing-title" class="rd-h2" data-rv>{{ home.redesign.pricing.headline }}</h2>
-      <div class="rd-prices">
-        {{#each home.redesign.pricing.cards}}<article class="rd-price{{#if this.featured}} is-featured{{/if}}" data-rv>
-          <p class="rd-price__label">{{ this.label }}</p>
-          <h3 class="rd-price__name">{{ this.name }}</h3>
-          <p class="rd-price__fig">{{ this.price }}{{#if this.unit}} <small>/ {{ this.unit }}</small>{{/if}}</p>
-          <p class="rd-price__body">{{ this.body }}</p>
-          <a href="{{ this.href }}" class="rd-btn {{#if this.featured}}rd-btn--light{{/if}}{{#unless this.featured}}rd-btn--ghost{{/unless}}">{{ this.button }}</a>
-        </article>
+      <h2 id="rd-pricing-title" class="rd-h2 wt-center" data-rv>Pricing options</h2>
+      <p class="wt-center wt-sub" data-rv>{{ home.redesign.pricing.note_html | raw }}</p>
+      <div class="wt-tiles">
+        {{#each home.redesign.tiles}}<a href="{{ this.href }}" class="wt-blob wt-blob--{{ this.tone }} wt-tile" data-rv>
+          <span class="wt-pill">{{ this.name }} <span aria-hidden="true">&rarr;</span></span>
+          <span class="wt-tile__price">{{ this.price }}</span>
+        </a>
         {{/each}}
       </div>
-      <p class="rd-prices__note" data-rv>{{ home.redesign.pricing.note_html | raw }}</p>
+    </div>
+  </section>
+
+  <!-- GIFT CARDS — pick an amount, opens that Mariana Tek gift card. Amounts: content/global/giftcards.yml -->
+  <section class="rd-sec wt-gift" id="gift" aria-labelledby="wt-gift-title" data-wt-gift>
+    <div class="rd-wrap wt-gift__grid">
+      <div class="wt-gift__card" data-rv>
+        <img src="/images/v4/studio-gallery/tezza-0024.jpg" alt="" loading="lazy">
+        <span class="wordmark">flowhouse</span>
+        <span class="wt-gift__k">Gift card</span>
+        <span class="wt-gift__amt" data-wt-gift-amt>{{ global.giftcards.amounts.0.price }}</span>
+      </div>
+      <div class="wt-gift__copy" data-rv>
+        <p class="wt-tag">Gift card</p>
+        <h2 id="wt-gift-title" class="wt-gift__title">Give a little flowhouse.</h2>
+        <p class="wt-gift__body">{{ global.giftcards.body }}</p>
+        <p class="wt-gift__label">Amount</p>
+        <div class="wt-gift__amts" role="radiogroup" aria-label="Gift card amount">
+          {{#each global.giftcards.amounts}}<button type="button" role="radio" aria-checked="false" class="wt-amt" data-href="{{ this.href }}" data-price="{{ this.price }}" title="{{ this.note }}">{{ this.price }}</button>{{/each}}
+        </div>
+        <a href="{{ global.giftcards.amounts.0.href }}" class="wt-gift__send" data-wt-gift-send>Send the gift</a>
+        <p class="wt-gift__fine">{{ global.giftcards.details }}</p>
+      </div>
     </div>
   </section>
 
@@ -312,6 +345,26 @@
   </section>
 
   <!-- "The house, extended" section removed Dec 2026 (content kept in content/home/redesign.yml) -->
+
+  <!-- FAQ — questions: content/newhere/main.yml (faqs, ft_faqs_extra) -->
+  <section class="rd-sec wt-faq" id="faq" aria-labelledby="wt-faq-title">
+    <div class="rd-wrap wt-faq__grid">
+      <div class="wt-faq__side">
+        <h2 id="wt-faq-title" class="wt-faq__title">{{ home.redesign.faq_title }}</h2>
+        <div class="wt-faq__more">
+          <h3>{{ home.redesign.faq_more_title }}</h3>
+          <p>{{ home.redesign.faq_more_body }}</p>
+          <a href="mailto:{{ global.settings.email }}" class="rd-btn rd-btn--ghost">Contact us</a>
+        </div>
+      </div>
+      <div>
+        <p class="wt-faq__sub">{{ home.redesign.faq_sub }}</p>
+        {{#each newhere.main.faqs}}<details class="wt-q"><summary><span>{{ this.question }}</span><em>Read answer</em></summary><p>{{ this.answer }}</p></details>
+        {{/each}}{{#each newhere.main.ft_faqs_extra}}<details class="wt-q"><summary><span>{{ this.question }}</span><em>Read answer</em></summary><p>{{ this.answer }}</p></details>
+        {{/each}}
+      </div>
+    </div>
+  </section>
 
 </main>
 

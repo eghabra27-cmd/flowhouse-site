@@ -44,32 +44,70 @@ lineup:
       meta: FlowFormer · all levels
       body: The flagship class. Contemporary Pilates and modern strength on our custom FlowFormer.
       image: /images/uploads/Tezza-7995-2.jpg
+      focus: "50% 22%"
       href: class-menu.html#signature
       foot: 50 min · Grip socks required
     - name: flowbarre
       meta: Barre · all levels
       body: A modern barre class inspired by the original Lotte Berk method.
       image: /images/uploads/Tezza-3712-2.jpg
+      focus: "50% 55%"
       href: class-menu.html#barre
       foot: 45 min · Grip socks required
     - name: Fusion
       meta: Barre + FlowFormer
       body: The best of both worlds. Barre and FlowFormer in one full-body workout.
       image: /images/uploads/Tezza-4228.JPG
+      focus: "50% 60%"
       href: class-menu.html#fusion
       foot: 50 min · Grip socks required
     - name: Reformer Yin
       meta: FlowFormer · recovery
       body: A restorative reformer experience built on mobility, breath and release.
       image: /images/uploads/reformer-yin-hero.jpg
+      focus: "50% 30%"
       href: reformer-yin.html
       foot: 50 min · Grip socks required
     - name: Intro
       meta: FlowFormer · your first class
       body: Learn the FlowFormer, the springs and the foundations of a flowhouse class.
       image: /images/uploads/Tezza-0754.JPG
+      focus: "50% 40%"
       href: first-timers.html
       foot: 50 min · Start here
+
+# Wild Thing-style blocks (Dec 2026). All copy is from existing flowhouse pages.
+spotlight:
+  eyebrow: five classes, one house
+journey:
+  title: New to the house?
+  body: Your first class is $10. Come as you are. We'll set you up on the FlowFormer, walk you through the springs and move with you the whole way.
+  pills:
+    - label: First class for $10
+      href: first-timers.html
+    - label: 2 weeks unlimited for $69
+      href: first-timers.html
+tiles:
+  - name: Monthly Unlimited
+    price: "$189 / month"
+    href: "memberships.html?_mt=%2Fbuy%2F48717"
+    tone: sage
+  - name: 2 weeks unlimited
+    price: "$69 · first timers"
+    href: first-timers.html
+    tone: sky
+  - name: Drop-in
+    price: "$30 / class"
+    href: "memberships.html?_mt=%2Fbuy%2F48717"
+    tone: ember
+faq_title: Questions
+faq_sub: Have questions about our classes, memberships or studio? We've got you covered.
+faq_more_title: Still have questions?
+faq_more_body: We read everything.
+findus:
+  title: Find us in Rehoboth Beach
+  body: Reformer strength, barre burn and coastal calm, all under one house.
+  maps_href: "https://www.google.com/maps/search/?api=1&query=18585+Coastal+Highway+Unit+22+Rehoboth+Beach+DE+19971"
 
 workout:
   eyebrow: the workout

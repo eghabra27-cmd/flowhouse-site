@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css?v=20">
 <link rel="stylesheet" href="css/rd.css?v=32">
-<link rel="stylesheet" href="css/night.css?v=1">
+<link rel="stylesheet" href="css/night.css?v=3">
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="brand/favicon-180.png">
@@ -58,6 +58,9 @@
 </head>
 <body class="rd rd-dark" data-fh-no-fallback data-page="home">
   <a href="#main" class="skip-link">Skip to content</a>
+  <!-- Logo intro: black screen, wordmark fades in, then the site fades up. Once per visit. -->
+  <script>try{if(sessionStorage.getItem('fhIntro'))document.documentElement.classList.add('wt-no-intro');sessionStorage.setItem('fhIntro','1')}catch(e){}</script>
+  <div class="wt-intro" aria-hidden="true"><span class="wordmark">flowhouse</span></div>
 <div class="rd-banner" role="note"><span>Your first class is $10. <a href="first-timers.html">First timers start here</a></span><span class="rd-banner__gift"><i aria-hidden="true">·</i>Give the gift of movement. <a href="gift-cards.html">Shop gift cards</a></span></div>
 <header class="rd-nav" data-rd-nav>
   <div class="rd-nav__row">
@@ -107,10 +110,10 @@
   <!-- HERO — brand film, full width (Dec 2026). Schedule sits right underneath. -->
   <section class="rd-vhero" aria-labelledby="rd-hero-title">
     <h1 id="rd-hero-title" class="sr-only">flowhouse — high intensity reformer and barre in Rehoboth Beach</h1>
-    <video id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/video/hero-poster.jpg" aria-label="flowhouse brand film" disablepictureinpicture disableremoteplayback>
-      <source src="videos/flowhouse-hero-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
-      <source src="videos/flowhouse-hero.mp4" type="video/mp4">
-      <source src="videos/flowhouse-hero.webm" type="video/webm">
+    <video id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="images/video/hero-v2-poster.jpg" aria-label="flowhouse brand film" disablepictureinpicture disableremoteplayback>
+      <source src="videos/flowhouse-hero-v2-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
+      <source src="videos/flowhouse-hero-v2.mp4" type="video/mp4">
+      <source src="videos/flowhouse-hero-v2.webm" type="video/webm">
     </video>
     <!-- Caption over the film: serif line scrolling across + short intro + Book. Copy: content/home/redesign.yml (hero.sub, hero.body) -->
     <div class="wt-hero__foot">
@@ -149,7 +152,7 @@
   </a>
 
   <!-- THE LINEUP — live Mariana Tek schedule + class formats -->
-  <section class="rd-sec rd-lineup rd-lineup--top" id="lineup" aria-labelledby="rd-lineup-title">
+  <section class="rd-sec rd-lineup rd-lineup--top wt-lineup" id="lineup" aria-labelledby="rd-lineup-title">
     <div class="rd-wrap">
       <p class="rd-eyebrow" data-rv>this week</p>
       <h2 id="rd-lineup-title" class="rd-h2" data-rv>The lineup</h2>
@@ -165,95 +168,126 @@
           </div>
           <p class="rd-lineup__note">Tap a class to book. Times are Eastern. Prefer the app? <a href="https://apps.apple.com/app/flow-house/id6786468913" target="_blank" rel="noopener">iOS app</a></p>
         </div>
-        <aside class="rd-lineup__side" aria-label="Class formats">
-          <p class="rd-eyebrow" data-rv>Five classes, one house</p>
-          <div class="rd-acc" data-rd-acc>
-            <div class="rd-acc__item" data-rv>
-              <button type="button" class="rd-acc__btn" aria-expanded="false">
-                <img src="/images/uploads/Tezza-7995-2.jpg" alt="" loading="lazy">
-                <span class="rd-acc__txt"><span class="rd-acc__name">flowformer</span><span class="rd-acc__meta">FlowFormer · all levels</span></span>
-                <i class="rd-acc__icon" aria-hidden="true"></i>
-              </button>
-              <div class="rd-acc__panel"><div>
-                <p>The flagship class. Contemporary Pilates and modern strength on our custom FlowFormer.</p>
-                <p class="rd-acc__foot"><span>50 min · Grip socks required</span><a href="class-menu.html#signature">Learn more →</a></p>
-              </div></div>
-            </div>
-            <div class="rd-acc__item" data-rv>
-              <button type="button" class="rd-acc__btn" aria-expanded="false">
-                <img src="/images/uploads/Tezza-3712-2.jpg" alt="" loading="lazy">
-                <span class="rd-acc__txt"><span class="rd-acc__name">flowbarre</span><span class="rd-acc__meta">Barre · all levels</span></span>
-                <i class="rd-acc__icon" aria-hidden="true"></i>
-              </button>
-              <div class="rd-acc__panel"><div>
-                <p>A modern barre class inspired by the original Lotte Berk method.</p>
-                <p class="rd-acc__foot"><span>45 min · Grip socks required</span><a href="class-menu.html#barre">Learn more →</a></p>
-              </div></div>
-            </div>
-            <div class="rd-acc__item" data-rv>
-              <button type="button" class="rd-acc__btn" aria-expanded="false">
-                <img src="/images/uploads/Tezza-4228.JPG" alt="" loading="lazy">
-                <span class="rd-acc__txt"><span class="rd-acc__name">Fusion</span><span class="rd-acc__meta">Barre + FlowFormer</span></span>
-                <i class="rd-acc__icon" aria-hidden="true"></i>
-              </button>
-              <div class="rd-acc__panel"><div>
-                <p>The best of both worlds. Barre and FlowFormer in one full-body workout.</p>
-                <p class="rd-acc__foot"><span>50 min · Grip socks required</span><a href="class-menu.html#fusion">Learn more →</a></p>
-              </div></div>
-            </div>
-            <div class="rd-acc__item" data-rv>
-              <button type="button" class="rd-acc__btn" aria-expanded="false">
-                <img src="/images/uploads/reformer-yin-hero.jpg" alt="" loading="lazy">
-                <span class="rd-acc__txt"><span class="rd-acc__name">Reformer Yin</span><span class="rd-acc__meta">FlowFormer · recovery</span></span>
-                <i class="rd-acc__icon" aria-hidden="true"></i>
-              </button>
-              <div class="rd-acc__panel"><div>
-                <p>A restorative reformer experience built on mobility, breath and release.</p>
-                <p class="rd-acc__foot"><span>50 min · Grip socks required</span><a href="reformer-yin.html">Learn more →</a></p>
-              </div></div>
-            </div>
-            <div class="rd-acc__item" data-rv>
-              <button type="button" class="rd-acc__btn" aria-expanded="false">
-                <img src="/images/uploads/Tezza-0754.JPG" alt="" loading="lazy">
-                <span class="rd-acc__txt"><span class="rd-acc__name">Intro</span><span class="rd-acc__meta">FlowFormer · your first class</span></span>
-                <i class="rd-acc__icon" aria-hidden="true"></i>
-              </button>
-              <div class="rd-acc__panel"><div>
-                <p>Learn the FlowFormer, the springs and the foundations of a flowhouse class.</p>
-                <p class="rd-acc__foot"><span>50 min · Start here</span><a href="first-timers.html">Learn more →</a></p>
-              </div></div>
-            </div>
-            
-          </div>
-          <a href="class-menu.html" class="rd-btn rd-btn--ghost" data-rv>More about the classes</a>
-        </aside>
       </div>
     </div>
   </section>
 
-  <!-- PRICING -->
-  <section class="rd-sec rd-pricing rd-pricing--two" id="pricing" aria-labelledby="rd-pricing-title">
+  <!-- CLASS SPOTLIGHT — full-bleed photo + glass card, 01—05. Classes: content/home/redesign.yml (lineup.formats) -->
+  <section class="wt-spot" id="classes" aria-roledescription="carousel" aria-label="Our classes" data-wt-spot>
+    <div class="wt-spot__slide is-on" role="group" aria-roledescription="slide" aria-label="1 of 5">
+      <img src="/images/uploads/Tezza-7995-2.jpg" alt="" style="object-position: 50% 22%" loading="lazy">
+      <div class="wt-spot__card">
+        <p class="wt-spot__count"><span>01</span><i></i><span>05</span></p>
+        <p class="wt-spot__meta">FlowFormer · all levels</p>
+        <h3 class="wt-spot__name">flowformer</h3>
+        <p class="wt-spot__body">The flagship class. Contemporary Pilates and modern strength on our custom FlowFormer.</p>
+        <p class="wt-spot__foot">50 min · Grip socks required</p>
+        <div class="wt-spot__btns"><a href="schedule.html#book" class="rd-btn rd-btn--ghost">Book now</a><a href="class-menu.html#signature" class="wt-spot__more">Learn more</a></div>
+      </div>
+    </div>
+    <div class="wt-spot__slide" role="group" aria-roledescription="slide" aria-label="2 of 5">
+      <img src="/images/uploads/Tezza-3712-2.jpg" alt="" style="object-position: 50% 55%" loading="lazy">
+      <div class="wt-spot__card">
+        <p class="wt-spot__count"><span>02</span><i></i><span>05</span></p>
+        <p class="wt-spot__meta">Barre · all levels</p>
+        <h3 class="wt-spot__name">flowbarre</h3>
+        <p class="wt-spot__body">A modern barre class inspired by the original Lotte Berk method.</p>
+        <p class="wt-spot__foot">45 min · Grip socks required</p>
+        <div class="wt-spot__btns"><a href="schedule.html#book" class="rd-btn rd-btn--ghost">Book now</a><a href="class-menu.html#barre" class="wt-spot__more">Learn more</a></div>
+      </div>
+    </div>
+    <div class="wt-spot__slide" role="group" aria-roledescription="slide" aria-label="3 of 5">
+      <img src="/images/uploads/Tezza-4228.JPG" alt="" style="object-position: 50% 60%" loading="lazy">
+      <div class="wt-spot__card">
+        <p class="wt-spot__count"><span>03</span><i></i><span>05</span></p>
+        <p class="wt-spot__meta">Barre + FlowFormer</p>
+        <h3 class="wt-spot__name">Fusion</h3>
+        <p class="wt-spot__body">The best of both worlds. Barre and FlowFormer in one full-body workout.</p>
+        <p class="wt-spot__foot">50 min · Grip socks required</p>
+        <div class="wt-spot__btns"><a href="schedule.html#book" class="rd-btn rd-btn--ghost">Book now</a><a href="class-menu.html#fusion" class="wt-spot__more">Learn more</a></div>
+      </div>
+    </div>
+    <div class="wt-spot__slide" role="group" aria-roledescription="slide" aria-label="4 of 5">
+      <img src="/images/uploads/reformer-yin-hero.jpg" alt="" style="object-position: 50% 30%" loading="lazy">
+      <div class="wt-spot__card">
+        <p class="wt-spot__count"><span>04</span><i></i><span>05</span></p>
+        <p class="wt-spot__meta">FlowFormer · recovery</p>
+        <h3 class="wt-spot__name">Reformer Yin</h3>
+        <p class="wt-spot__body">A restorative reformer experience built on mobility, breath and release.</p>
+        <p class="wt-spot__foot">50 min · Grip socks required</p>
+        <div class="wt-spot__btns"><a href="schedule.html#book" class="rd-btn rd-btn--ghost">Book now</a><a href="reformer-yin.html" class="wt-spot__more">Learn more</a></div>
+      </div>
+    </div>
+    <div class="wt-spot__slide" role="group" aria-roledescription="slide" aria-label="5 of 5">
+      <img src="/images/uploads/Tezza-0754.JPG" alt="" style="object-position: 50% 40%" loading="lazy">
+      <div class="wt-spot__card">
+        <p class="wt-spot__count"><span>05</span><i></i><span>05</span></p>
+        <p class="wt-spot__meta">FlowFormer · your first class</p>
+        <h3 class="wt-spot__name">Intro</h3>
+        <p class="wt-spot__body">Learn the FlowFormer, the springs and the foundations of a flowhouse class.</p>
+        <p class="wt-spot__foot">50 min · Start here</p>
+        <div class="wt-spot__btns"><a href="schedule.html#book" class="rd-btn rd-btn--ghost">Book now</a><a href="first-timers.html" class="wt-spot__more">Learn more</a></div>
+      </div>
+    </div>
+    
+    <button type="button" class="wt-spot__nav wt-spot__nav--prev" data-wt-prev aria-label="Previous class"><span aria-hidden="true">&larr;</span> Prev</button>
+    <button type="button" class="wt-spot__nav wt-spot__nav--next" data-wt-next aria-label="Next class">Next <span aria-hidden="true">&rarr;</span></button>
+  </section>
+
+  <!-- NEW HERE — soft blob card with pills. Copy: content/home/redesign.yml (journey) -->
+  <section class="rd-sec wt-journey" aria-labelledby="wt-journey-title">
+    <div class="rd-wrap wt-journey__grid">
+      <h2 id="wt-journey-title" class="wt-journey__title" data-rv>New to the house?</h2>
+      <div class="wt-blob wt-blob--moss wt-journey__blob" data-rv>
+        <div class="wt-blob__pills"><a href="first-timers.html" class="wt-pill">First class for $10 <span aria-hidden="true">&rarr;</span></a><a href="first-timers.html" class="wt-pill">2 weeks unlimited for $69 <span aria-hidden="true">&rarr;</span></a></div>
+      </div>
+      <p class="wt-journey__body" data-rv>Your first class is $10. Come as you are. We'll set you up on the FlowFormer, walk you through the springs and move with you the whole way.</p>
+    </div>
+  </section>
+
+  <!-- PRICING — blurred colour tiles. Tiles: content/home/redesign.yml (tiles) -->
+  <section class="rd-sec wt-pricing" id="pricing" aria-labelledby="rd-pricing-title">
     <div class="rd-wrap">
-      <p class="rd-eyebrow" data-rv>pricing</p>
-      <h2 id="rd-pricing-title" class="rd-h2" data-rv>Choose your flow</h2>
-      <div class="rd-prices">
-        <article class="rd-price is-featured" data-rv>
-          <p class="rd-price__label">For regulars</p>
-          <h3 class="rd-price__name">Monthly Unlimited</h3>
-          <p class="rd-price__fig">$189 <small>/ month</small></p>
-          <p class="rd-price__body">Move with us as often as you'd like. Unlimited flowformer and flowbarre, every month.</p>
-          <a href="memberships.html?_mt=%2Fbuy%2F48717" class="rd-btn rd-btn--light">Join unlimited</a>
-        </article>
-        <article class="rd-price" data-rv>
-          <p class="rd-price__label">On your terms</p>
-          <h3 class="rd-price__name">Drop-in</h3>
-          <p class="rd-price__fig">$30 <small>/ class</small></p>
-          <p class="rd-price__body">One class, no commitment. Perfect for a spontaneous sweat.</p>
-          <a href="memberships.html?_mt=%2Fbuy%2F48717" class="rd-btn rd-btn--ghost">Buy a drop-in</a>
-        </article>
+      <h2 id="rd-pricing-title" class="rd-h2 wt-center" data-rv>Pricing options</h2>
+      <p class="wt-center wt-sub" data-rv>New here? Your first class is $10, or try two weeks unlimited for $69. <a href="first-timers.html">First timers start here</a> · <a href="memberships.html">See all pricing</a></p>
+      <div class="wt-tiles">
+        <a href="memberships.html?_mt=%2Fbuy%2F48717" class="wt-blob wt-blob--sage wt-tile" data-rv>
+          <span class="wt-pill">Monthly Unlimited <span aria-hidden="true">&rarr;</span></span>
+          <span class="wt-tile__price">$189 / month</span>
+        </a>
+        <a href="first-timers.html" class="wt-blob wt-blob--sky wt-tile" data-rv>
+          <span class="wt-pill">2 weeks unlimited <span aria-hidden="true">&rarr;</span></span>
+          <span class="wt-tile__price">$69 · first timers</span>
+        </a>
+        <a href="memberships.html?_mt=%2Fbuy%2F48717" class="wt-blob wt-blob--ember wt-tile" data-rv>
+          <span class="wt-pill">Drop-in <span aria-hidden="true">&rarr;</span></span>
+          <span class="wt-tile__price">$30 / class</span>
+        </a>
         
       </div>
-      <p class="rd-prices__note" data-rv>New here? Your first class is $10, or try two weeks unlimited for $69. <a href="first-timers.html">First timers start here</a> · <a href="memberships.html">See all pricing</a></p>
+    </div>
+  </section>
+
+  <!-- GIFT CARDS — pick an amount, opens that Mariana Tek gift card. Amounts: content/global/giftcards.yml -->
+  <section class="rd-sec wt-gift" id="gift" aria-labelledby="wt-gift-title" data-wt-gift>
+    <div class="rd-wrap wt-gift__grid">
+      <div class="wt-gift__card" data-rv>
+        <img src="/images/v4/studio-gallery/tezza-0024.jpg" alt="" loading="lazy">
+        <span class="wordmark">flowhouse</span>
+        <span class="wt-gift__k">Gift card</span>
+        <span class="wt-gift__amt" data-wt-gift-amt>$30</span>
+      </div>
+      <div class="wt-gift__copy" data-rv>
+        <p class="wt-tag">Gift card</p>
+        <h2 id="wt-gift-title" class="wt-gift__title">Give a little flowhouse.</h2>
+        <p class="wt-gift__body">For their first class, their favorite routine, or a little time for themselves.</p>
+        <p class="wt-gift__label">Amount</p>
+        <div class="wt-gift__amts" role="radiogroup" aria-label="Gift card amount">
+          <button type="button" role="radio" aria-checked="false" class="wt-amt" data-href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Demailgiftcard-14895" data-price="$30" title="One class, on us">$30</button><button type="button" role="radio" aria-checked="false" class="wt-amt" data-href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Demailgiftcard-14897" data-price="$60" title="Two classes, or a little merch">$60</button><button type="button" role="radio" aria-checked="false" class="wt-amt" data-href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Demailgiftcard-14899" data-price="$100" title="A month of four classes">$100</button><button type="button" role="radio" aria-checked="false" class="wt-amt" data-href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Demailgiftcard-14901" data-price="$150" title="Toward a month of unlimited">$150</button>
+        </div>
+        <a href="memberships.html?_mt=%2Fbuy%2F48717%3FactiveProduct%3Demailgiftcard-14895" class="wt-gift__send" data-wt-gift-send>Send the gift</a>
+        <p class="wt-gift__fine">Sent by email, with your own note. Schedule it for the right day, or send it right away. Good for classes, memberships and in-studio merch.</p>
+      </div>
     </div>
   </section>
 
@@ -504,11 +538,46 @@
 
   <!-- "The house, extended" section removed Dec 2026 (content kept in content/home/redesign.yml) -->
 
+  <!-- FAQ — questions: content/newhere/main.yml (faqs, ft_faqs_extra) -->
+  <section class="rd-sec wt-faq" id="faq" aria-labelledby="wt-faq-title">
+    <div class="rd-wrap wt-faq__grid">
+      <div class="wt-faq__side">
+        <h2 id="wt-faq-title" class="wt-faq__title">Questions</h2>
+        <div class="wt-faq__more">
+          <h3>Still have questions?</h3>
+          <p>We read everything.</p>
+          <a href="mailto:info@flowhouserb.com" class="rd-btn rd-btn--ghost">Contact us</a>
+        </div>
+      </div>
+      <div>
+        <p class="wt-faq__sub">Have questions about our classes, memberships or studio? We've got you covered.</p>
+        <details class="wt-q"><summary><span>Where should I start?</span><em>Read answer</em></summary><p>Pick the class that sounds good to you. flowformer is all levels: our instructors give modifications and progressions throughout, and there's standing work built in. Arrive about ten minutes early your first time and your instructor will walk you through the FlowFormer, the springs and the straps.</p></details>
+        <details class="wt-q"><summary><span>I've never done pilates. Is this for me?</span><em>Read answer</em></summary><p>Yes — and especially yes. Reformer pilates is one of the most beginner-friendly strength practices because the machine supports you while it challenges you.</p></details>
+        <details class="wt-q"><summary><span>How fit do I need to be to start?</span><em>Read answer</em></summary><p>Not fit at all. We program for every body — including people coming back from injury, post-partum, or who haven't moved in years. Just tell your instructor at check-in.</p></details>
+        <details class="wt-q"><summary><span>Can I take class with an injury or after surgery?</span><em>Read answer</em></summary><p>We program for every body, including people coming back from injury, and modifications are always available. Always let your instructor know at the start of class about any injuries or recent surgeries — your safety is our priority. If you have a recent injury or a pre-existing medical condition, please check with your physician before starting a new exercise program.</p></details>
+        <details class="wt-q"><summary><span>Can I take class while pregnant or post-partum?</span><em>Read answer</em></summary><p>Our classes welcome every body, including post-partum. If you're pregnant, please check with your physician before starting a new exercise program, and always let your instructor know at the start of class so they can offer modifications throughout. Your safety is our priority.</p></details>
+        <details class="wt-q"><summary><span>Is flowformer suitable for beginners?</span><em>Read answer</em></summary><p>Yes. flowformer is an all-levels class — our instructors offer modifications and progressions throughout, and there's standing work built in, so you can meet the class wherever you are.</p></details>
+        <details class="wt-q"><summary><span>What should I wear to class?</span><em>Read answer</em></summary><p>Comfortable, fitted movement clothing you can move freely in. Grip socks are required for safety and hygiene, and they're available for purchase in the studio if you need a pair.</p></details>
+        <details class="wt-q"><summary><span>What should I bring?</span><em>Read answer</em></summary><p>Water and your grip socks. Phones stay silent and stored away so the room stays calm.</p></details>
+        <details class="wt-q"><summary><span>What time should I arrive before my first class?</span><em>Read answer</em></summary><p>About ten minutes early. That gives us time for a short orientation and FlowFormer setup. Your instructor will walk you through the carriage, platform, springs, straps and safety features.</p></details>
+        
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="rd-foot">
-  <div class="rd-wrap rd-foot__top">
-    <div class="rd-foot__news">
+  <div class="rd-wrap wt-foot__cards">
+    <div class="wt-find">
+      <h2>Find us in Rehoboth Beach</h2>
+      <p>Reformer strength, barre burn and coastal calm, all under one house.</p>
+      <div class="wt-find__bottom">
+        <div><b>Rehoboth Beach</b><span>18585 Coastal Highway, Unit 22, Rehoboth Beach, DE 19971</span></div>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=18585+Coastal+Highway+Unit+22+Rehoboth+Beach+DE+19971" class="rd-btn rd-btn--ghost" target="_blank" rel="noopener">View in maps</a>
+      </div>
+    </div>
+    <div class="rd-foot__news wt-news">
       <h2>Join the house list</h2>
       <p>Class news, new formats and first looks.</p>
       <form class="rd-foot__form" action="https://formspree.io/f/xnjyngdw" method="POST" data-fh-form novalidate>
@@ -523,6 +592,8 @@
       <p>Book, buy and manage your classes in the app.</p>
       <a href="https://apps.apple.com/app/flow-house/id6786468913" class="rd-appbadge" target="_blank" rel="noopener" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg><span><small>Download on the</small>App Store</span></a>
     </div>
+  </div>
+  <div class="rd-wrap rd-foot__top">
     <div class="rd-foot__col">
       <h3>Visit</h3>
       <p>18585 Coastal Highway, Unit 22<br>Rehoboth Beach, DE 19971</p>
@@ -551,6 +622,7 @@
     </div>
   </div>
   <p class="rd-wrap rd-foot__statement">Find your<br>flow.</p>
+  <div class="rd-wrap wt-foot__mark" aria-hidden="true"><span class="wordmark">flowhouse</span></div>
   <div class="rd-wrap rd-foot__bottom">
     <span>© 2026 flowhouse · Rehoboth Beach, DE</span>
     <nav aria-label="Legal"><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="sms-terms.html">SMS Terms</a> · <a href="policies.html">Policies</a></nav>
@@ -620,6 +692,7 @@
 
 <script src="js/site.js?v=5"></script>
 <script src="js/rd.js?v=3"></script>
+<script src="js/wt.js?v=1"></script>
 <!-- Mariana Tek Web Integrations loader (tenant: flowhouse) -->
 <script>
   (function () {
