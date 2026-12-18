@@ -478,3 +478,4 @@ body.rd .rd-ft-hero .rd-page-hero__shade { background: linear-gradient(90deg, rg
 body.rd .rd-ft-hero--stack { padding: 0 0 clamp(56px, 7vw, 96px); }
 body.rd .rd-ft-hero--stack > img { position: static; display: block; width: 100%; height: auto; aspect-ratio: 2400 / 1140; object-fit: cover; margin-bottom: clamp(44px, 6vw, 80px); }
 body.rd .rd-ft-hero--stack .rd-page-hero__shade { display: none; }
+@media (max-width: 767px) { body.rd .rd-ft-hero > img { object-position: 30% 50% !important; } body.rd .rd-ft-hero .rd-page-hero__shade { background: linear-gradient(180deg, rgba(12,12,12,.55), rgba(12,12,12,.7)); } }
