@@ -462,3 +462,11 @@ body.rd .ft-lib__grid .ft-lib__panel[hidden] { display: none; }
 @media (max-width: 560px) { body.rd .ft-lib__grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 80%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; } }
 /* email popup sits on a cream card — keep its headline dark */
 html body.rd .nl-pop .nl-pop__title { color: #1e1509 !important; }
+
+/* Brand band — full-bleed photo + big wordmark (replaces class slideshow) */
+.wt-band { position: relative; height: min(86svh, 860px); min-height: 520px; overflow: hidden; background: #2b3542; display: grid; place-items: center; }
+.wt-band picture, .wt-band img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.wt-band img { object-fit: cover; object-position: center; }
+.wt-band::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(20,24,30,.18), transparent 60%); pointer-events: none; }
+.wt-band__mark { position: relative; z-index: 2; height: auto; width: min(72vw, 980px); aspect-ratio: 6.4 / 1; background-position: center; filter: invert(1) drop-shadow(0 2px 24px rgba(10,14,20,.25)); opacity: .96; }
+@media (max-width: 767px) { .wt-band { height: 78svh; min-height: 480px; } .wt-band__mark { width: 84vw; } }

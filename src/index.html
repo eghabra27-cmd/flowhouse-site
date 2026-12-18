@@ -118,22 +118,13 @@
     </div>
   </section>
 
-  <!-- CLASS SPOTLIGHT — full-bleed photo + glass card, 01—05. Classes: content/home/redesign.yml (lineup.formats) -->
-  <section class="wt-spot" id="classes" aria-roledescription="carousel" aria-label="Our classes" data-wt-spot>
-    {{#each home.redesign.lineup.formats}}<div class="wt-spot__slide{{#if @first}} is-on{{/if}}" role="group" aria-roledescription="slide" aria-label="{{ @index1 }} of 5">
-      <img src="{{ this.image }}" alt="" style="object-position: {{ this.focus }}" loading="lazy">
-      <div class="wt-spot__card">
-        <p class="wt-spot__count"><span>0{{ @index1 }}</span><i></i><span>05</span></p>
-        <p class="wt-spot__meta">{{ this.meta }}</p>
-        <h3 class="wt-spot__name">{{ this.name }}</h3>
-        <p class="wt-spot__body">{{ this.body }}</p>
-        <p class="wt-spot__foot">{{ this.foot }}</p>
-        <div class="wt-spot__btns"><a href="schedule.html#book" class="rd-btn rd-btn--ghost">Book now</a><a href="{{ this.href }}" class="wt-spot__more">Learn more</a></div>
-      </div>
-    </div>
-    {{/each}}
-    <button type="button" class="wt-spot__nav wt-spot__nav--prev" data-wt-prev aria-label="Previous class"><span aria-hidden="true">&larr;</span> Prev</button>
-    <button type="button" class="wt-spot__nav wt-spot__nav--next" data-wt-next aria-label="Next class">Next <span aria-hidden="true">&rarr;</span></button>
+  <!-- BRAND BAND — one full-bleed photo with the wordmark over it (replaced the class slideshow, Dec 2026). Class slideshow markup is in git history. -->
+  <section class="wt-band" id="classes" aria-label="flowhouse">
+    <picture>
+      <source media="(max-width: 767px)" srcset="images/home/brand-band-tall.jpg">
+      <img src="images/home/brand-band-wide.jpg" alt="Two women in slate leggings moving through a deep lunge in soft blue studio light" loading="lazy" width="1672" height="941">
+    </picture>
+    <span class="wordmark wt-band__mark">flowhouse</span>
   </section>
 
   <!-- NEW HERE — soft blob card with pills. Copy: content/home/redesign.yml (journey) -->
@@ -246,45 +237,7 @@
 
   <!-- "More than a workout" section removed Dec 2026 (content kept in content/home/redesign.yml) -->
 
-  <!-- THE MUSIC -->
-  <section class="rd-music" id="music" aria-labelledby="rd-music-title">
-    <img class="rd-music__img" src="{{ home.redesign.music.image }}" alt="{{ home.redesign.music.image_alt }}" loading="lazy">
-    <div class="rd-music__shade" aria-hidden="true"></div>
-    <div class="rd-wrap rd-music__copy">
-      <p class="rd-eyebrow rd-eyebrow--light"><span class="rd-bars is-live" aria-hidden="true"><i></i><i></i><i></i></span>{{ home.redesign.music.eyebrow }}</p>
-      <h2 id="rd-music-title" class="rd-h2" data-rv>{{ home.redesign.music.headline }}</h2>
-      <p class="rd-music__body" data-rv>{{ home.redesign.music.body }}</p>
-      <a href="{{ home.redesign.music.cta_href }}" class="rd-btn rd-btn--light" data-rv>{{ home.redesign.music.cta_label }}</a>
-    </div>
-  </section>
-
-  <!-- MEET THE HOUSE — instructor lookbook. Instructors: content/home/house.yml -->
-  <section class="rd-sec rd-house" id="meet-the-house" aria-labelledby="rd-house-title">
-    <div class="rd-wrap rd-house__head">
-      <div>
-        <p class="rd-eyebrow" data-rv>{{ home.house.sub }}</p>
-        <h2 id="rd-house-title" class="rd-h2" data-rv>{{ home.house.headline }}</h2>
-      </div>
-      <div class="rd-house__nav">
-        <button type="button" class="rd-arrow" data-house-prev aria-label="Previous instructors">&larr;</button>
-        <button type="button" class="rd-arrow" data-house-next aria-label="Next instructors">&rarr;</button>
-      </div>
-    </div>
-    <div class="rd-house__rail" data-house-rail tabindex="0" aria-label="Instructor lookbook — scroll sideways">
-      {{#each home.house.instructors}}<figure class="rd-look house-card">
-        <div class="rd-look__photo"><img src="{{ this.image }}" alt="{{ this.name }}, flowhouse {{ this.role }}" loading="lazy"><span class="rd-look__no">{{ @index1 }}</span></div>
-        <figcaption>
-          <span class="rd-look__role">{{ this.role }}</span>
-          <h3 class="rd-look__name">{{ this.name }}</h3>
-          <p class="rd-look__classes">{{ this.classes }}</p>
-          {{#if this.detail}}<p class="rd-look__detail">{{ this.detail }}</p>{{/if}}
-          <p class="rd-look__links">{{#if this.playlist}}<a href="{{ this.playlist }}" target="_blank" rel="noopener">Playlist ↗</a>{{/if}}{{#if this.instagram}}<a href="{{ this.instagram }}" target="_blank" rel="noopener">Instagram ↗</a>{{/if}}</p>
-        </figcaption>
-      </figure>
-      {{/each}}
-    </div>
-    <div class="rd-wrap"><a href="{{ home.house.cta_href }}" class="rd-btn rd-btn--ghost">{{ home.house.cta_label }}</a></div>
-  </section>
+  <!-- "The music" and "Meet the house" sections removed Dec 2026; content kept in content/home/house.yml and music.html -->
 
   <!-- THE APP -->
   <section class="rd-sec rd-app" id="app" aria-labelledby="rd-app-title">
