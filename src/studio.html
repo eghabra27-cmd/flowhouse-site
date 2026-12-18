@@ -3,11 +3,14 @@
 <head>
   <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#f9f5f0" />
+<meta name="theme-color" content="#131112" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css?v=20">
+<link rel="stylesheet" href="css/rd.css?v=32">
+<link rel="stylesheet" href="css/night.css?v=4">
+<link rel="stylesheet" href="css/night-pages.css?v=1">
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="brand/favicon-180.png">
@@ -18,55 +21,10 @@
   <meta property="og:image" content="https://flowhouserb.com/images/v4/studio.png">
   <link rel="canonical" href="https://flowhouserb.com/studio.html">
 </head>
-<body>
+<body class="rd rd-dark rd-legacy" data-page="studio">
   <a href="#main" class="skip-link">Skip to content</a>
-{{> gift-bar }}
-<header class="site-header">
-  <div class="container site-header__row">
-    <a href="index.html" class="wordmark" aria-label="flowhouse home">flowhouse</a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="schedule.html" data-nav="schedule">Schedule</a>
-      <a href="class-menu.html" data-nav="classes">Classes</a>
-      <a href="memberships.html" data-nav="pricing">Pricing</a>
-      <a href="music.html" data-nav="music">Music</a>
-      <a href="about.html" data-nav="about">About</a>
-      <a href="first-timers.html" data-nav="first-timers">First timers</a>
-      <a href="the-club.html" data-nav="club">The Club</a>
-    </nav>
-    <div class="header-actions">
-      <a href="account.html" class="header-login" data-nav="account">Login</a>
-      <a href="schedule.html" class="btn btn--ghost btn--sm" data-nav-cta>Book</a>
-      <a href="schedule.html#book" class="btn btn--primary btn--sm">Book a class</a>
-      <button class="nav-toggle" data-drawer-toggle aria-label="Open menu">
-        <svg viewBox="0 0 30 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><line x1="1" y1="2" x2="29" y2="2"/><line x1="1" y1="10" x2="29" y2="10"/><line x1="1" y1="18" x2="29" y2="18"/></svg>
-      </button>
-    </div>
-  </div>
-</header>
-
-<aside class="mobile-drawer" data-drawer aria-label="Mobile navigation">
-  <div class="drawer-head">
-    <span class="wordmark">flowhouse</span>
-    <button class="nav-toggle" data-drawer-toggle aria-label="Close menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
-    </button>
-  </div>
-  <nav>
-    <a href="schedule.html">Schedule</a>
-    <a href="class-menu.html">Classes</a>
-    <a href="memberships.html">Pricing</a>
-    <a href="music.html">Music</a>
-    <a href="about.html">About</a>
-    <a href="first-timers.html">First timers</a>
-    <a href="the-club.html">The Club</a>
-  </nav>
-  <div class="drawer-cta">
-    <a href="account.html" class="btn btn--ghost btn--full">Login</a>
-    <a href="schedule.html#book" class="btn btn--primary btn--full">Book a class</a>
-  </div>
-</aside>
-
-  <main id="main">
+{{> rd-header }}
+<main id="main">
     <section class="section" style="padding-top: clamp(var(--s-10), 6vw, var(--s-16));">
       <div class="container">
 
@@ -162,50 +120,7 @@
 
   </main>
 
-  <footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-col footer-col--brand">
-        <span class="wordmark">flowhouse</span>
-        <p style="margin-top:1.25rem; max-width: 42ch; color: rgba(249,245,240,0.7);">{{ global.settings.footer_tagline }}</p>
-        <p style="margin-top: 1.25rem; font-size: 0.85rem; color: rgba(249,245,240,0.6);">{{ global.settings.footer_address }}</p>
-      </div>
-      <div class="footer-col">
-        <h5>Studio</h5>
-        <a href="about.html">About</a>
-        <a href="studio.html">The studio</a>
-        <a href="new-here.html">New here</a>
-        <a href="class-menu.html">The workout</a>
-        <a href="class-menu.html#flowformer">The FlowFormer</a>
-        <a href="reformer-yin.html">Reformer Yin</a>
-      </div>
-      <div class="footer-col">
-        <h5>Visit</h5>
-        <a href="schedule.html">Schedule &amp; booking</a>
-        <a href="memberships.html">Memberships</a>
-        <a href="gift-cards.html">Gift cards</a>
-        <a href="private-events.html">Private events</a>
-        <a href="team.html">Team</a>
-        <a href="franchising.html">Franchising</a>
-        <a href="schedule.html#book">Book a class</a>
-      </div>
-      <div class="footer-col">
-        <h5>Connect</h5>
-        <a href="{{ global.settings.instagram_url }}" target="_blank" rel="noopener">{{ global.settings.instagram_handle }}</a>
-        <a href="mailto:{{ global.settings.email }}">{{ global.settings.email }}</a>
-        <a href="tel:{{ global.settings.phone_tel }}">{{ global.settings.phone_display }}</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
-        <a href="sms-terms.html">SMS Terms</a>
-        <a href="policies.html">Studio Policies</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>{{ global.settings.copyright }}</span>
-      <span>{{ global.settings.status }}</span>
-    </div>
-  </div>
-</footer>
+  {{> rd-footer }}
 
 <div class="book-bar" role="region" aria-label="Booking">
   <div class="book-bar__text">
@@ -215,7 +130,5 @@
   <a href="{{ global.settings.sticky_cta_href }}" class="btn btn--pink">{{ global.settings.sticky_cta_label }}</a>
 </div>
 
-{{> newsletter-popup }}
-<script src="js/site.js?v=5"></script>
 </body>
 </html>
