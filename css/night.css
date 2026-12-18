@@ -470,5 +470,5 @@ html body.rd .nl-pop .nl-pop__title { color: #1e1509 !important; }
 .wt-band::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(20,24,30,.18), transparent 60%); pointer-events: none; }
 .wt-band__mark { position: relative; z-index: 2; height: auto; width: min(72vw, 980px); aspect-ratio: 6.4 / 1; background-position: center; filter: invert(1) drop-shadow(0 2px 24px rgba(10,14,20,.25)); opacity: .96; }
 @media (max-width: 767px) { .wt-band { height: 78svh; min-height: 480px; } .wt-band__mark { width: 84vw; } }
-.wt-band--banner { height: auto; min-height: 0; aspect-ratio: 2 / 1; background: #8a8a8a; }
+.wt-band--banner { height: auto; min-height: 0; aspect-ratio: 2400 / 1140; background: #8a8a8a; }
 .wt-band--banner::after { display: none; }
