@@ -1,0 +1,61 @@
+/* ============================================================
+   NIGHT THEME for the older site.css pages (Dec 2026).
+   These pages now use the shared rd header + footer; this file flips their
+   site.css content to the near-black / cream / olive palette.
+   Linked only on pages with body.rd-legacy.
+   ============================================================ */
+body.rd-legacy {
+  --c-bg: #131112; --c-bg-soft: #181516; --c-surface: #1b1819; --c-card: #1d1a1b;
+  --c-ink: #fef8eb; --c-ink-soft: rgba(254,248,235,.78); --c-muted: rgba(254,248,235,.56);
+  --c-divider: rgba(254,248,235,.12); --c-divider-strong: rgba(254,248,235,.2);
+  --c-walnut: #0d0b0c; --c-walnut-soft: #1d1a1b; --c-walnut-deep: #0d0b0c;
+  --c-oxblood: #303119; --c-oxblood-hover: #45462a; --c-clay: #303119;
+  --c-pink: #d8693f; --c-pink-soft: rgba(216,105,63,.16);
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.3); --shadow-md: 0 10px 32px rgba(0,0,0,.35); --shadow-lg: 0 28px 80px rgba(0,0,0,.5);
+  background: #131112; color: #fef8eb;
+}
+body.rd-legacy main { background: transparent; }
+
+/* type: thin serif headings, mono labels */
+html body.rd.rd-legacy main :is(h1, h2, h3, .h1, .h2, .h3, .display, .section-title) {
+  font-family: 'Instrument Serif', Georgia, serif !important; font-weight: 400 !important; text-transform: none !important; letter-spacing: -.01em !important; color: #fef8eb;
+}
+body.rd-legacy main :is(h1, .h1, .display) { line-height: 1; }
+body.rd-legacy main :is(h2, .h2) { line-height: 1.02; }
+html body.rd.rd-legacy main :is(.eyebrow, .btn, .badge, .tag, .pill, .chip, .label) {
+  font-family: 'DM Mono', ui-monospace, Menlo, monospace !important; text-transform: uppercase; letter-spacing: .05em;
+}
+body.rd-legacy main .eyebrow { font-size: .72rem; font-weight: 400; color: rgba(254,248,235,.5); }
+body.rd-legacy main :is(p, li, dd, dt, label, summary) { color: inherit; }
+body.rd-legacy main a:not(.btn):not([class*="card"]) { color: #fef8eb; }
+
+/* buttons: soft pills with a + */
+body.rd-legacy main .btn { border-radius: 999px; font-size: .72rem; font-weight: 400; gap: .7em; }
+body.rd-legacy main .btn::after { content: "+"; font-size: 1.05rem; line-height: 0; font-weight: 300; }
+body.rd-legacy main :is(.btn--primary, .btn--dark, .btn--clay) { background: #303119 !important; color: #fef8eb !important; border: 1px solid rgba(254,248,235,.14) !important; }
+body.rd-legacy main :is(.btn--primary, .btn--dark, .btn--clay):hover { background: #45462a !important; }
+body.rd-legacy main :is(.btn--ghost, .btn--outline, .btn--light, .btn--white) { background: rgba(254,248,235,.06) !important; color: #fef8eb !important; border: 1px solid rgba(254,248,235,.16) !important; }
+
+/* cards + surfaces */
+body.rd-legacy main :is(.card, [class$="-card"], [class*="-card "], .tile, .panel) { border-color: rgba(254,248,235,.12); }
+body.rd-legacy main img { border-radius: inherit; }
+
+/* forms */
+body.rd-legacy main :is(input, select, textarea) { background: rgba(254,248,235,.05); color: #fef8eb; border-color: rgba(254,248,235,.2); }
+body.rd-legacy main :is(input, textarea)::placeholder { color: rgba(254,248,235,.45); }
+
+/* Mariana Tek embeds sit in a cream card so the widget stays readable */
+body.rd-legacy .mt-embed-wrap { background: #fbf6ec; color: #131112; border-radius: 22px; padding: clamp(10px, 1.6vw, 22px); }
+body.rd-legacy .mt-embed-wrap :is(p, a, span) { color: #131112; }
+
+/* the old book bar */
+body.rd-legacy .book-bar { background: rgba(19,17,18,.94); }
+
+/* leftover light bands → night surfaces */
+body.rd-legacy main .section--clay { background: radial-gradient(120% 140% at 20% 0%, #4a4b2a 0%, #303119 55%, #1f200f 100%) !important; color: #fef8eb !important; }
+body.rd-legacy main :is(.pe-inc, .ry-why) { background: #1b1819 !important; color: #fef8eb !important; }
+body.rd-legacy main :is(.section--clay, .pe-inc, .ry-why) :is(h1,h2,h3,h4,p,li,span,label,dt,dd,a:not(.btn)) { color: #fef8eb !important; }
+body.rd-legacy main :is(.section--clay, .pe-inc, .ry-why) .eyebrow { color: rgba(254,248,235,.6) !important; }
+html body.rd-legacy main :is(input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]), select, textarea) { background: rgba(254,248,235,.06) !important; color: #fef8eb !important; border: 1px solid rgba(254,248,235,.22) !important; }
+body.rd-legacy main select option { color: #131112; }
+body.rd-legacy main .roster-card__photo { background: #1d1a1b; }
