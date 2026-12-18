@@ -460,3 +460,5 @@ body.rd .ft-lib__grid .ft-lib__panel { display: contents; }
 body.rd .ft-lib__grid .ft-lib__panel[hidden] { display: none; }
 @media (max-width: 960px) { body.rd .ft-lib__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { body.rd .ft-lib__grid { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 80%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; } }
+/* email popup sits on a cream card — keep its headline dark */
+html body.rd .nl-pop .nl-pop__title { color: #131112 !important; }
