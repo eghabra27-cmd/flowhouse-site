@@ -185,61 +185,29 @@
     </div>
   </section>
 
-  <!-- FRIENDS OF FLOWHOUSE — editorial referral feature. Copy: content/home/club.yml. Links to The Club. -->
-  <section class="rd-sec club-feature" aria-labelledby="club-feature-title">
-    <div class="rd-wrap club-feature__grid">
-      <figure class="club-feature__photo" data-rv><img src="{{ home.club.image }}" alt="{{ home.club.image_alt }}" loading="lazy"></figure>
-      <div class="club-feature__copy" data-rv>
-        <p class="club-kicker">{{ home.club.eyebrow }}</p>
-        <h2 id="club-feature-title" class="club-title">{{ home.club.title }}</h2>
-        <p class="club-feature__give">{{ home.club.featured }}</p>
-        <p class="club-body">{{ home.club.body }}</p>
-        <a href="{{ home.club.cta_href }}" class="club-link">{{ home.club.cta_label }}<span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-  </section>
+  <!-- "Good things flow together" (Friends of Flowhouse) removed Dec 2026; copy kept in content/home/club.yml -->
 
   <!-- Brand film video section removed Dec 2026 (videos kept in /videos) -->
 
   <!-- Editorial photo spread section removed Dec 2026 (content kept in content/home/redesign.yml) -->
 
-  <!-- MEET THE FOUNDER — black and white. Copy: content/home/redesign.yml (founder) -->
-  <section class="rd-sec rd-split rd-founder" id="founder" aria-labelledby="rd-founder-title">
-    <div class="rd-wrap rd-split__grid">
-      <figure class="rd-split__img rd-bw" data-rv><img src="{{ home.redesign.founder.image }}" alt="{{ home.redesign.founder.image_alt }}" loading="lazy"></figure>
-      <div class="rd-split__copy">
-        <p class="rd-eyebrow" data-rv>{{ home.redesign.founder.eyebrow }}</p>
-        <h2 id="rd-founder-title" class="rd-h2" data-rv>{{ home.redesign.founder.headline_html | raw }}</h2>
-        <p class="rd-founder__role" data-rv>{{ home.redesign.founder.role }}</p>
-        {{#each home.redesign.founder.paras}}<p data-rv>{{ this }}</p>
+  <!-- FOLLOW US — scrolling @myflowhouse strip. Photos: content/home/redesign.yml (follow) -->
+  <section class="wt-follow" aria-labelledby="wt-follow-title">
+    <h2 id="wt-follow-title" class="wt-follow__title">{{ home.redesign.follow.title }}</h2>
+    <div class="wt-follow__track">
+      <ul class="wt-follow__row" role="list">
+        {{#each home.redesign.follow.posts}}<li><a href="{{ this.href }}" target="_blank" rel="noopener" aria-label="View on Instagram: {{ this.alt }}"><img src="{{ this.src }}" alt="{{ this.alt }}" width="640" height="800" loading="lazy" decoding="async"><span class="wt-follow__cap">{{ this.alt }}</span></a></li>
         {{/each}}
-        <a href="{{ home.redesign.founder.cta_href }}" class="rd-btn rd-btn--ghost" data-rv>{{ home.redesign.founder.cta_label }}</a>
-      </div>
+      </ul>
+      <ul class="wt-follow__row" role="list" aria-hidden="true">
+        {{#each home.redesign.follow.posts}}<li><a href="{{ this.href }}" target="_blank" rel="noopener" tabindex="-1"><img src="{{ this.src }}" alt="" width="640" height="800" loading="lazy" decoding="async"><span class="wt-follow__cap">{{ this.alt }}</span></a></li>
+        {{/each}}
+      </ul>
     </div>
+    <p class="wt-follow__handle"><a href="{{ global.settings.instagram_url }}" target="_blank" rel="noopener">{{ home.redesign.follow.handle }}</a></p>
   </section>
 
-  <!-- COMMUNITY — copy + @myflowhouse posts: content/home/redesign.yml (community) -->
-  <section class="rd-sec rd-community-sec" id="community" aria-labelledby="rd-community-title">
-    <div class="rd-wrap">
-      <div class="rd-community">
-        <div class="rd-founder__grid">
-          <div>
-            <p class="rd-eyebrow" data-rv>{{ home.redesign.community.eyebrow }}</p>
-            <h3 id="rd-community-title" class="rd-h2" data-rv>{{ home.redesign.community.headline_html | raw }}</h3>
-          </div>
-          <div class="rd-founder__copy">
-            {{#each home.redesign.community.paras}}<p data-rv>{{ this }}</p>
-            {{/each}}
-            <a href="{{ global.settings.instagram_url }}" class="rd-btn rd-btn--ghost" target="_blank" rel="noopener" data-rv>{{ home.redesign.community.cta_label }}</a>
-          </div>
-        </div>
-        <ul class="rd-community__grid" role="list">
-          {{#each home.redesign.community.posts}}<li><a href="{{ this.href }}" target="_blank" rel="noopener" aria-label="View on Instagram: {{ this.alt }}"><img src="{{ this.src }}" alt="{{ this.alt }}" width="640" height="800" loading="lazy" decoding="async"></a></li>
-          {{/each}}
-        </ul>
-      </div>
-    </div>
-  </section>
+  <!-- "Meet Sam" and "Look what we've built" removed Dec 2026; copy kept in content/home/redesign.yml (founder, community) -->
 
   <!-- MARQUEE -->
   <div class="rd-marquee" aria-label="flowhouse classes and terms">

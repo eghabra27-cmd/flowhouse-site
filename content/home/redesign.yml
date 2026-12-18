@@ -258,3 +258,42 @@ footer:
 # Paste a studio playlist ID here (the part after open.spotify.com/playlist/) to show the real Spotify player.
 # While it's empty, the card links to instructor playlists instead.
 spotify_playlist_id: "7GmFZ2zMVQaijIj5O4i1qI"
+
+# Follow Us strip (Wild Thing style) — sits after the gift cards. Each photo links to its @myflowhouse post.
+follow:
+  title: Follow Us
+  handle: "@myflowhouse"
+  posts:
+    - src: /images/ig/ig-04-Dd9laAKsqqR.jpg
+      href: https://www.instagram.com/p/Dd9laAKsqqR/
+      alt: The flowhouse crew on a vintage TV screen
+    - src: /images/ig/ig-05-Dd2Dcf-lkBn.jpg
+      href: https://www.instagram.com/p/Dd2Dcf-lkBn/
+      alt: A member tossing a weighted ball by the walnut wall
+    - src: /images/ig/ig-09-DdUI9XwRQyx.jpg
+      href: https://www.instagram.com/p/DdUI9XwRQyx/
+      alt: A smiling member carrying a stack of cork blocks in the studio
+    - src: /images/ig/ig-01-Dej5cUaxukA.jpg
+      href: https://www.instagram.com/p/Dej5cUaxukA/
+      alt: A flowhouse cork block and weighted balls on a shelf
+    - src: /images/ig/ig-06-DdrPHVkkdEL.jpg
+      href: https://www.instagram.com/p/DdrPHVkkdEL/
+      alt: Life at the house lately, a member at the barre mirror
+    - src: /images/ig/ig-08-DdXBkXYMqvb.jpg
+      href: https://www.instagram.com/p/DdXBkXYMqvb/
+      alt: The flowhouse storefront window listing reformer, high intensity, barre and yin
+    - src: /images/ig/ig-10-DdMlt_JkSgc.jpg
+      href: https://www.instagram.com/p/DdMlt_JkSgc/
+      alt: FlowFormers lined up in the studio
+    - src: /images/ig/ig-12-DczhLkqtydM.jpg
+      href: https://www.instagram.com/p/DczhLkqtydM/
+      alt: The flowhouse logo on a white brick wall
+    - src: /images/ig/ig-11-Dc59C9eRSI3.jpg
+      href: https://www.instagram.com/p/Dc59C9eRSI3/
+      alt: The post-class ritual, Pressed Juicery bottles in a bag
+    - src: /images/ig/ig-03-DeE_4ThRkir.jpg
+      href: https://www.instagram.com/p/DeE_4ThRkir/
+      alt: The flowhouse storefront in Rehoboth Beach
+    - src: /images/ig/ig-07-DdZQ0F-RWAI.jpg
+      href: https://www.instagram.com/p/DdZQ0F-RWAI/
+      alt: The flowhouse logo printed on fabric

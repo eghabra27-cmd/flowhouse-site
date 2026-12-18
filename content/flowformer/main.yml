@@ -41,3 +41,33 @@ video:
   poster: /images/v4/flowformer-real.jpg
   poster_alt: The matte-black FlowFormer reformer against the walnut wood-slat wall.
 
+
+# Meet the FlowFormer page (Dec 2026 redesign)
+machine:
+  eyebrow: the machine
+  title: Four parts, one flow.
+  parts:
+    - name: Carriage
+      body: The moving bed you lie, kneel, sit or stand on. It glides with you, and against you.
+    - name: Platform
+      body: The fixed end of the FlowFormer, used for standing work, lunges and balance.
+    - name: Springs
+      body: They set the resistance. Your instructor will cue every spring change, so you always know where to be.
+    - name: Straps
+      body: Overhead cable straps for long-lever upper-body work, and handles for arms and legs.
+taught:
+  eyebrow: taught on the FlowFormer
+  title: Find your class.
+  classes:
+    - name: flowformer
+      meta: FlowFormer · all levels
+      href: class-menu.html#signature
+    - name: Fusion
+      meta: Barre + FlowFormer
+      href: class-menu.html#fusion
+    - name: Reformer Yin
+      meta: FlowFormer · recovery
+      href: reformer-yin.html
+    - name: Intro
+      meta: FlowFormer · your first class
+      href: first-timers.html

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{> rd-head }}
+  <title>Meet the FlowFormer — our custom reformer · flowhouse Rehoboth Beach</title>
+  <meta name="description" content="Every reformer class at flowhouse is taught on the FlowFormer, our custom reformer, developed specifically for the way we teach.">
+  <meta property="og:title" content="Meet the FlowFormer · flowhouse">
+  <meta property="og:image" content="https://flowhouserb.com/images/v4/flowformer-real.jpg">
+  <link rel="canonical" href="https://flowhouserb.com/flowformer.html">
+</head>
+<body class="rd rd-dark" data-fh-no-fallback data-page="flowformer">
+  <a href="#main" class="skip-link">Skip to content</a>
+{{> rd-header }}
+<main id="main">
+
+  <!-- HERO — copy: content/flowformer/main.yml (hero) -->
+  <section class="ff-hero" aria-labelledby="ff-title">
+    <img src="{{ flowformer.main.hero.image }}" alt="{{ flowformer.main.hero.image_alt }}">
+    <div class="ff-hero__shade" aria-hidden="true"></div>
+    <div class="rd-wrap ff-hero__copy">
+      <p class="rd-eyebrow">{{ flowformer.main.hero.eyebrow }}</p>
+      <h1 id="ff-title" class="ff-hero__title">Meet the FlowFormer.</h1>
+      <p class="ff-hero__sub">{{ flowformer.main.hero.subtitle }}</p>
+    </div>
+    <div class="ff-hero__foot">
+      <div class="rd-wrap ff-hero__row">
+        <p>{{ flowformer.main.hero.body }}</p>
+        <a href="{{ flowformer.main.hero.button_href }}" class="rd-btn rd-btn--ghost">{{ flowformer.main.hero.button_label }}</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEN REFORMERS, ONE METHOD — copy: content/flowformer/main.yml (about) -->
+  <section class="rd-sec ff-about" aria-labelledby="ff-about-title">
+    <div class="rd-wrap ff-about__grid">
+      <figure class="ff-about__img" data-rv><img src="{{ flowformer.main.about.image }}" alt="{{ flowformer.main.about.image_alt }}" loading="lazy"></figure>
+      <div class="ff-about__copy">
+        <p class="rd-eyebrow" data-rv>{{ flowformer.main.about.eyebrow }}</p>
+        <h2 id="ff-about-title" class="rd-h2" data-rv>{{ flowformer.main.about.title | raw }}</h2>
+        <p class="ff-lead" data-rv>{{ flowformer.main.about.intro }}</p>
+        <div class="ff-stats">
+          {{#each flowformer.main.about.parts}}<div class="ff-stat" data-rv>
+            <b>{{ this.num }}</b><span class="ff-stat__k">{{ this.label }}</span>
+            <h3>{{ this.title }}</h3>
+            <p>{{ this.body }}</p>
+          </div>
+          {{/each}}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE MACHINE — copy: content/flowformer/main.yml (machine) -->
+  <section class="rd-sec ff-machine" aria-labelledby="ff-machine-title">
+    <div class="rd-wrap">
+      <p class="rd-eyebrow wt-center" data-rv>{{ flowformer.main.machine.eyebrow }}</p>
+      <h2 id="ff-machine-title" class="rd-h2 wt-center" data-rv>{{ flowformer.main.machine.title }}</h2>
+      <div class="ff-parts">
+        {{#each flowformer.main.machine.parts}}<article class="ff-part" data-rv>
+          <span class="ff-part__n">0{{ @index1 }}</span>
+          <h3>{{ this.name }}</h3>
+          <p>{{ this.body }}</p>
+        </article>
+        {{/each}}
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO — shows "coming soon" until video.src is filled in content/flowformer/main.yml -->
+  <section class="rd-sec ff-video" aria-labelledby="ff-video-title">
+    <div class="rd-wrap ff-video__grid">
+      <div class="ff-video__copy">
+        <p class="rd-eyebrow" data-rv>{{ flowformer.main.video.eyebrow }}</p>
+        <h2 id="ff-video-title" class="rd-h3" data-rv>{{ flowformer.main.video.title }}</h2>
+        <p data-rv>{{ flowformer.main.video.body }}</p>
+      </div>
+      <div class="ff-video__frame" data-rv>
+        {{#if flowformer.main.video.src}}<video src="{{ flowformer.main.video.src }}" poster="{{ flowformer.main.video.poster }}" controls playsinline preload="metadata"></video>{{/if}}
+        {{#unless flowformer.main.video.src}}<img src="{{ flowformer.main.video.poster }}" alt="{{ flowformer.main.video.poster_alt }}" loading="lazy"><span class="ff-video__badge">{{ flowformer.main.video.badge }}</span>{{/unless}}
+      </div>
+    </div>
+  </section>
+
+  <!-- CLASSES ON THE FLOWFORMER — copy: content/flowformer/main.yml (taught) -->
+  <section class="rd-sec ff-taught" aria-labelledby="ff-taught-title">
+    <div class="rd-wrap">
+      <p class="rd-eyebrow" data-rv>{{ flowformer.main.taught.eyebrow }}</p>
+      <h2 id="ff-taught-title" class="rd-h2" data-rv>{{ flowformer.main.taught.title }}</h2>
+      <ul class="ff-list" role="list">
+        {{#each flowformer.main.taught.classes}}<li data-rv><a href="{{ this.href }}"><span class="ff-list__name">{{ this.name }}</span><span class="ff-list__meta">{{ this.meta }}</span><span class="ff-list__go" aria-hidden="true">&rarr;</span></a></li>
+        {{/each}}
+      </ul>
+    </div>
+  </section>
+
+  <!-- FIRST TIME -->
+  <section class="rd-sec ff-first" aria-labelledby="ff-first-title">
+    <div class="rd-wrap">
+      <div class="wt-blob wt-blob--moss ff-first__card" data-rv>
+        <div class="ff-first__inner">
+          <h2 id="ff-first-title" class="ff-first__title">New to the reformer?</h2>
+          <p>{{ flowformer.main.about.closing }}</p>
+          <div class="wt-blob__pills ff-first__pills"><a href="first-timers.html" class="wt-pill">First time? Start here <span aria-hidden="true">&rarr;</span></a><a href="schedule.html#book" class="wt-pill">Book a class <span aria-hidden="true">&rarr;</span></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+{{> rd-footer }}
+</body>
+</html>
