@@ -1,9 +1,12 @@
 # Class Menu page — one detailed row per class. Descriptions from the flowhouse Mariana Tek schedule (November 2026).
+# tone: the glow colour behind each class card on the Classes page
+intro_title: Our classes.
 aside: New to the reformer or years in, there's a starting point here for you. Read about each class, then head to the schedule to book.
 book_label: Book this class
 book_href: "schedule.html#book"
 classes:
   - id: intro
+    tone: "#5f7a3c"
     format_badge: Beginner
     name: Intro
     badge: First class
@@ -19,6 +22,7 @@ classes:
     focus: Setup & form
     level: Beginner
   - id: signature
+    tone: "#d65a20"
     format_badge: All levels
     name: flowformer
     badge: The full method
@@ -34,6 +38,7 @@ classes:
     focus: Full-body strength
     level: All levels
   - id: barre
+    tone: "#b9bb84"
     format_badge: All levels
     name: flowbarre
     badge: All levels
@@ -49,6 +54,7 @@ classes:
     focus: Posture & endurance
     level: All levels
   - id: fusion
+    tone: "#5f93c8"
     format_badge: All levels
     name: Fusion
     badge: Barre + FlowFormer
@@ -64,6 +70,7 @@ classes:
     focus: Barre & reformer
     level: All levels
   - id: yin
+    tone: "#8a6a9e"
     format_badge: Recovery
     name: Reformer Yin
     badge: Recovery

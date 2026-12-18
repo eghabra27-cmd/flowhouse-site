@@ -88,6 +88,35 @@
     </div>
   </section>
 
+  <!-- EXERCISE LIBRARY — moved from the Classes page Dec 2026. Exercises: content/workout/main.yml (library) -->
+  <section class="rd-sec ft-lib" id="exercises" aria-labelledby="ft-lib-title">
+    <div class="rd-wrap">
+      <div class="ft-lib__head">
+        <div>
+          <p class="rd-eyebrow" data-rv>The exercise library</p>
+          <h2 id="ft-lib-title" class="rd-h2" data-rv>{{ workout.main.library.title }}</h2>
+        </div>
+        <p class="ft-lib__intro" data-rv>A few of the moves you'll meet in your first class. Your instructor will set you up for each one, so there's nothing to memorize.</p>
+      </div>
+      <div class="ft-lib__tabs" role="tablist" aria-label="Exercise groups">
+        <button class="ft-lib__tab" type="button" role="tab" aria-selected="true" data-ft-tab="all">All <span data-ft-count></span></button>
+        {{#each workout.main.library.groups}}<button class="ft-lib__tab" type="button" role="tab" id="ft-tab-{{ this.id }}" aria-controls="ft-panel-{{ this.id }}" aria-selected="false" data-ft-tab="{{ this.id }}">{{ this.label }} <span data-ft-count></span></button>
+        {{/each}}
+      </div>
+      <div class="ft-lib__grid">
+      {{#each workout.main.library.groups}}<div class="ft-lib__panel" role="tabpanel" id="ft-panel-{{ this.id }}" aria-labelledby="ft-tab-{{ this.id }}" data-ft-panel="{{ this.id }}" hidden>
+        {{#each this.exercises}}<article class="ft-ex">
+          <figure><img src="{{ this.image }}" alt="{{ this.name }} on the FlowFormer" loading="lazy" width="960" height="720"></figure>
+          <h3>{{ this.name }}</h3>
+          <p>{{ this.body }}</p>
+        </article>
+        {{/each}}
+      </div>
+      {{/each}}
+      </div>
+    </div>
+  </section>
+
   <!-- WHAT TO KNOW -->
   <section class="rd-sec rd-split" aria-labelledby="ft-before">
     <div class="rd-wrap rd-split__grid">
@@ -137,5 +166,29 @@
   </section>
 </main>
 {{> rd-footer }}
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('[data-ft-tab]'));
+  if(!tabs.length) return;
+  function show(id, focus){
+    tabs.forEach(function(t){
+      var tid=t.getAttribute('data-ft-tab'), on=tid===id;
+      t.setAttribute('aria-selected', on?'true':'false'); t.tabIndex=on?0:-1;
+      var p=document.querySelector('[data-ft-panel="'+tid+'"]');
+      if(p) p.hidden=!(on||id==='all');
+      if(on&&focus) t.focus();
+    });
+  }
+  tabs.forEach(function(t,i){
+    var p=document.querySelector('[data-ft-panel="'+t.getAttribute('data-ft-tab')+'"]');
+    var c=t.querySelector('[data-ft-count]'); if(c) c.textContent=(p||document).querySelectorAll('.ft-ex').length;
+    t.addEventListener('click',function(){show(t.getAttribute('data-ft-tab'))});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];show(n.getAttribute('data-ft-tab'),true);}
+    });
+  });
+  show('all');
+})();
+</script>
 </body>
 </html>

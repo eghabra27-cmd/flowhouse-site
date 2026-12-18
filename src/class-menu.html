@@ -9,15 +9,15 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css?v=20">
 <link rel="stylesheet" href="css/rd.css?v=32">
-<link rel="stylesheet" href="css/night.css?v=4">
+<link rel="stylesheet" href="css/night.css?v=6">
 <link rel="stylesheet" href="css/night-pages.css?v=1">
 <link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="brand/favicon-180.png">
-  <title>The Workout — FlowFormer, Exercises &amp; Classes · flowhouse Rehoboth Beach</title>
-  <meta name="description" content="Meet the FlowFormer, learn the core, lower body, oblique and upper body exercises, and explore every flowhouse class: Intro, flowformer, flowbarre, Fusion and Reformer Yin.">
-  <meta property="og:title" content="The Workout · flowhouse Rehoboth Beach">
-  <meta property="og:description" content="The FlowFormer, the exercises and the classes behind every flowhouse session.">
+  <title>Classes — Intro, flowformer, flowbarre, Fusion &amp; Reformer Yin · flowhouse Rehoboth Beach</title>
+  <meta name="description" content="Every flowhouse class, explained: Intro, flowformer, flowbarre, Fusion and Reformer Yin.">
+  <meta property="og:title" content="Classes · flowhouse Rehoboth Beach">
+  <meta property="og:description" content="Intro, flowformer, flowbarre, Fusion and Reformer Yin.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://flowhouserb.com/class-menu.html">
   <meta property="og:image" content="https://flowhouserb.com/images/v4/workout-hero.jpg">
@@ -29,120 +29,42 @@
 
   <main id="main">
 
-    <!-- THE WORKOUT — copy: content/workout/main.yml, classes: content/classmenu/classes.yml, FlowFormer: content/flowformer/main.yml -->
-    <section class="wk-hero" aria-labelledby="wk-title">
-      <div class="wk-hero__copy">
-        <h1 id="wk-title" class="wk-hero__title">{{ workout.main.hero.title }}</h1>
-        <p class="wk-hero__body">{{ workout.main.hero.body }}</p>
-      </div>
-      <div class="wk-hero__media"><img src="{{ workout.main.hero.image }}" alt="{{ workout.main.hero.image_alt }}" fetchpriority="high"></div>
-    </section>
-
-    <section class="wk-lib" id="exercises" aria-labelledby="wk-lib-title">
-      <div class="wk-wrap">
-        <h2 id="wk-lib-title" class="wk-h2">{{ workout.main.library.title }}</h2>
-        <div class="wk-tabs" role="tablist" aria-label="Exercise groups">
-          {{#each workout.main.library.groups}}<button class="wk-tab" type="button" role="tab" id="wk-tab-{{ this.id }}" aria-controls="wk-panel-{{ this.id }}" aria-selected="false" data-wk-tab="{{ this.id }}">{{ this.label }} <span data-wk-count></span></button>
+    <!-- CLASSES — one stacked card per class. Copy + photos + tone colour: content/classmenu/classes.yml -->
+    <section class="cl-head" aria-labelledby="cl-title">
+      <div class="rd-wrap">
+        <p class="cl-eyebrow">The classes</p>
+        <h1 id="cl-title" class="cl-title">{{ classmenu.classes.intro_title }}</h1>
+        <p class="cl-aside">{{ classmenu.classes.aside }}</p>
+        <nav class="cl-index" aria-label="Jump to a class">
+          {{#each classmenu.classes.classes}}<a href="#{{ this.id }}"><span>0{{ @index1 }}</span>{{ this.name }}</a>
           {{/each}}
-        </div>
-        {{#each workout.main.library.groups}}<div class="wk-panel" role="tabpanel" id="wk-panel-{{ this.id }}" aria-labelledby="wk-tab-{{ this.id }}" data-wk-panel="{{ this.id }}" hidden>
-          {{#each this.exercises}}<article class="wk-card">
-            <img src="{{ this.image }}" alt="{{ this.name }} on the FlowFormer" loading="lazy" width="960" height="720">
-            <h3>{{ this.name }}</h3>
-            <p>{{ this.body }}</p>
-          </article>
+        </nav>
+      </div>
+    </section>
+
+    <section class="cl-stack" aria-label="Class types">
+      {{#each classmenu.classes.classes}}<article class="cl-card" id="{{ this.id }}" style="--tone: {{ this.tone }}; --i: {{ @index1 }}">
+        <div class="cl-card__glow" aria-hidden="true"></div>
+        <figure class="cl-card__img"><img src="{{ this.image }}" alt="{{ this.alt }}" loading="lazy"></figure>
+        <div class="cl-card__copy">
+          <div class="cl-card__top"><span class="cl-card__n">0{{ @index1 }}</span><span class="cl-card__badge">{{ this.format_badge }}</span></div>
+          <h2 class="cl-card__name">{{ this.name }}</h2>
+          <p class="cl-card__lead">{{ this.lead }}</p>
+          {{#each this.paragraphs}}<p class="cl-card__p">{{ this }}</p>
           {{/each}}
-        </div>
-        {{/each}}
-      </div>
-    </section>
-
-    <section class="wk-formats" id="classes" aria-labelledby="wk-formats-title">
-      <div class="wk-wrap wk-split">
-        <div>
-          <h2 id="wk-formats-title" class="wk-h2">{{ workout.main.formats.title }}</h2>
-          <div class="wk-acc">
-            {{#each classmenu.classes.classes}}<details class="wk-acc__item" id="{{ this.id }}">
-              <summary><span class="wk-acc__name">{{ this.name }}</span><span class="wk-badge">{{ this.format_badge }}</span><span class="wk-acc__icon" aria-hidden="true"></span></summary>
-              <div class="wk-acc__body">
-                <p class="wk-acc__lead">{{ this.lead }}</p>
-                {{#each this.paragraphs}}<p>{{ this }}</p>
-                {{/each}}
-                <p class="wk-acc__meta">{{ this.length }} · {{ this.focus }} · Best for {{ this.best_for }}</p>
-                <a class="wk-acc__book" href="{{ classmenu.classes.book_href }}">{{ classmenu.classes.book_label }} →</a>
-              </div>
-            </details>
-            {{/each}}
-          </div>
-        </div>
-        <figure class="wk-split__media"><img src="{{ workout.main.formats.image }}" alt="{{ workout.main.formats.image_alt }}" loading="lazy"></figure>
-      </div>
-    </section>
-
-    <section class="wk-ff" id="flowformer" aria-labelledby="wk-ff-title">
-      <div class="wk-wrap wk-split wk-split--flip">
-        <figure class="wk-split__media"><img src="{{ flowformer.main.hero.image }}" alt="{{ flowformer.main.hero.image_alt }}" loading="lazy"></figure>
-        <div>
-          <h2 id="wk-ff-title" class="wk-h2">{{ workout.main.flowformer.title }}</h2>
-          <p class="wk-ff__sub">{{ workout.main.flowformer.subtitle }}</p>
-          <p class="wk-ff__body">{{ flowformer.main.hero.body }}</p>
-          <p class="wk-ff__body">{{ flowformer.main.about.intro }}</p>
-          <dl class="wk-terms">
-            {{#each flowformer.main.about.parts}}<div><dt>{{ this.title }}</dt><dd>{{ this.body }}</dd></div>
-            {{/each}}
+          <dl class="cl-card__facts">
+            <div><dt>Length</dt><dd>{{ this.length }}</dd></div>
+            <div><dt>Focus</dt><dd>{{ this.focus }}</dd></div>
+            <div><dt>Best for</dt><dd>{{ this.best_for }}</dd></div>
           </dl>
-          <a class="wk-link" href="{{ workout.main.flowformer.link_href }}">{{ workout.main.flowformer.link_label }} →</a>
+          <a class="rd-btn rd-btn--ghost cl-card__book" href="{{ classmenu.classes.book_href }}">{{ classmenu.classes.book_label }}</a>
         </div>
-      </div>
-    </section>
-
-    <section class="wk-termsec" id="terms" aria-labelledby="wk-terms-title">
-      <div class="wk-wrap wk-split">
-        <div>
-          <h2 id="wk-terms-title" class="wk-h2">{{ workout.main.terms.title }}</h2>
-          <dl class="wk-terms">
-            {{#each workout.main.terms.items}}<div><dt>{{ this.name }}</dt><dd>{{ this.body }}</dd></div>
-            {{/each}}
-          </dl>
-        </div>
-        <figure class="wk-split__media"><img src="{{ workout.main.terms.image }}" alt="{{ workout.main.terms.image_alt }}" loading="lazy"></figure>
-      </div>
-    </section>
-
-    <section class="wk-cta">
-      <h2 class="wk-cta__title">{{ workout.main.cta.title }}</h2>
-      <a href="{{ workout.main.cta.button_href }}" class="wk-cta__btn">{{ workout.main.cta.button_label }}</a>
+      </article>
+      {{/each}}
     </section>
 
   </main>
 
 {{> rd-footer }}
-<script>
-(function(){
-  var tabs=[].slice.call(document.querySelectorAll('[data-wk-tab]'));
-  if(!tabs.length) return;
-  function show(id, focus){
-    tabs.forEach(function(t){
-      var on=t.getAttribute('data-wk-tab')===id;
-      t.setAttribute('aria-selected', on?'true':'false'); t.tabIndex=on?0:-1;
-      var p=document.querySelector('[data-wk-panel="'+t.getAttribute('data-wk-tab')+'"]');
-      if(p) p.hidden=!on;
-      if(on&&focus) t.focus();
-    });
-  }
-  tabs.forEach(function(t,i){
-    var p=document.querySelector('[data-wk-panel="'+t.getAttribute('data-wk-tab')+'"]');
-    var c=t.querySelector('[data-wk-count]'); if(p&&c) c.textContent='('+p.querySelectorAll('.wk-card').length+')';
-    t.addEventListener('click',function(){show(t.getAttribute('data-wk-tab'))});
-    t.addEventListener('keydown',function(e){
-      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];show(n.getAttribute('data-wk-tab'),true);}
-    });
-  });
-  show(tabs[0].getAttribute('data-wk-tab'));
-  // Open a class row when linked directly, e.g. class-menu.html#fusion
-  var h=(location.hash||'').slice(1), d=h&&document.getElementById(h);
-  if(d&&d.tagName==='DETAILS'){d.open=true;}
-})();
-</script>
 </body>
 </html>
