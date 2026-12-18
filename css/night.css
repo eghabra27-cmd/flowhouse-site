@@ -472,3 +472,5 @@ html body.rd .nl-pop .nl-pop__title { color: #1e1509 !important; }
 @media (max-width: 767px) { .wt-band { height: 78svh; min-height: 480px; } .wt-band__mark { width: 84vw; } }
 .wt-band--banner { height: auto; min-height: 0; aspect-ratio: 2400 / 1140; background: #8a8a8a; }
 .wt-band--banner::after { display: none; }
+/* First timers hero — black and white photo, neutral shade so it stays monochrome */
+body.rd .rd-ft-hero .rd-page-hero__shade { background: linear-gradient(90deg, rgba(12,12,12,.74) 0%, rgba(12,12,12,.42) 55%, rgba(12,12,12,.12) 100%); }
